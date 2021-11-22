@@ -108,7 +108,7 @@ Git is one amongst the foremost favorable tools for ASCII text file contributors
 ​
 Currently, BitBucket and GitHub are two standard Git repo hosting services. BitBucket offers unlimited personal repositories for a team of up to five members, whereas GitHub offers free access to public repositories solely.
 
-​### Key features of Git
+### Key features of Git
 ​
 Enables distributed development
 ​
