@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "9 Reasons Why Your Customers are Abandoning Cart"
-author: Harpreet
+author: harpreet
 categories: [ eCommerce, tech, web ]
 tags: [ eCommerce, webdesign ]
 image: assets/images/2022/5/cart-abandonment.jpg
@@ -68,7 +68,7 @@ Button placement should be very clear and hard to miss.  ​
 ​
 ### Bottom Lines
 ​
-Find these basic issues and solve them as early as possible. Often almost the devil lies in the details. 
+Find these basic issues and solve them as early as possible. Often almost the devil lies in the details.
 
 
 
