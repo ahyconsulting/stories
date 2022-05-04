@@ -4,7 +4,7 @@ title:  "9 Reasons Why Your Customers are Abandoning Cart"
 author: harpreet
 categories: [ eCommerce, tech, web ]
 tags: [ eCommerce, webdesign ]
-image: assets/images/2022/5/cart-abandonment.jpg
+image: assets/images/2022/05/cart-abandonment.jpg
 featured: false
 hidden: false
 
