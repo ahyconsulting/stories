@@ -71,6 +71,9 @@ Button placement should be very clear and hard to miss.  ​
 Find these basic issues and solve them as early as possible. Often almost the devil lies in the details.
 
 
+<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:6898865322007285760" height="798" width="504" frameborder="0" allowfullscreen="" title="Embedded post"></iframe>
+
+
 
 
 Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
