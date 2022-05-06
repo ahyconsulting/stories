@@ -9,7 +9,7 @@ featured: false
 hidden: false
 
 ---
-According to [Baymard](https://baymard.com/lists/cart-abandonment-rate), 69.23% is the cart abandonment rate for the average online store. Despite the high number, it is possible to recover abandoned carts effectively and affordably. [85.65%](https://www.barilliance.com/cart-abandonment-rate-statistics/) of cart abandonments occur on mobile phones
+According to [Baymard](https://baymard.com/lists/cart-abandonment-rate){:target="_blank"}, 69.23% is the cart abandonment rate for the average online store. Despite the high number, it is possible to recover abandoned carts effectively and affordably. [85.65%](https://www.barilliance.com/cart-abandonment-rate-statistics/){:target="_blank"} of cart abandonments occur on mobile phones
 
 This post will talk about how you should recover abandoned carts with effective cart abandonment recovery methods.
 
@@ -21,7 +21,7 @@ An abandoned cart occurs when a customer adds an item to their cart and doesn't 
 Cart Abandonment Reasons
 ------------------------
 
-There are numerous reasons why a customer might add an item to their cart without buying. Maybe they're curious and are checking the total price with shipping and taxes. Or they've added the item to their cart with the intention of purchasing, but became distracted and never got around to making the purchase. There's a separate post that talks about [9 Reasons Why Your Customers are Abandoning Cart](https://stories.ahyconsulting.com/nine-reasons-why-your-customers-are-abandoning-the-cart/).
+There are numerous reasons why a customer might add an item to their cart without buying. Maybe they're curious and are checking the total price with shipping and taxes. Or they've added the item to their cart with the intention of purchasing, but became distracted and never got around to making the purchase. There's a separate post that talks about [9 Reasons Why Your Customers are Abandoning Cart](https://stories.ahyconsulting.com/nine-reasons-why-your-customers-are-abandoning-the-cart/){:target="_blank"}.
 
 Why You Should Recover Abandoned Carts?
 ---------------------------------------
@@ -45,7 +45,7 @@ Email is a great way to recover abandoned carts, however, especially in India, b
 
 ### 3\. Retargeting Ads
 
-Retargeting ads can help boost your abandoned cart recovery by presenting customers with the exact product(s) that they've abandoned. You'll need to add a Facebook pixel or [Google RSLA](https://support.google.com/adwords/answer/2701222?hl=en) on your store so that you present each individual customer the exact item they've abandoned. Retargeting ads are effective at recovering abandoned carts, and you don't need any advanced marketing skills for them to work well.
+Retargeting ads can help boost your abandoned cart recovery by presenting customers with the exact product(s) that they've abandoned. You'll need to add a Facebook pixel or [Google RSLA](https://support.google.com/adwords/answer/2701222?hl=en){:target="_blank"} on your store so that you present each individual customer the exact item they've abandoned. Retargeting ads are effective at recovering abandoned carts, and you don't need any advanced marketing skills for them to work well.
 
 ### 4\. Push Notifications
 
