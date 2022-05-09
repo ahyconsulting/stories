@@ -1,56 +1,70 @@
 ---
 layout: post
-title:  "How to Recover Abandoned Carts for your Online Store"
+title:  "Top 10 mistakes that eCommerce brands make"
 author: harpreet
 categories: [ eCommerce, tech, web ]
 tags: [ eCommerce, growth ]
-image: assets/images/2022/05/recover-carts.jpg
+image: assets/images/2022/05/mistakes-stories.jpg
 featured: false
 hidden: false
 
 ---
-According to [Baymard](https://baymard.com/lists/cart-abandonment-rate){:target="_blank"}, 69.23% is the cart abandonment rate for the average online store. Despite the high number, it is possible to recover abandoned carts effectively and affordably. [85.65%](https://www.barilliance.com/cart-abandonment-rate-statistics/){:target="_blank"} of cart abandonments occur on mobile phones
+Pandemic has seen an exponential rise in online buying and buying trends. The thought of buying online has not only been liberated but also welcomed in recent times.
 
-This post will talk about how you should recover abandoned carts with effective cart abandonment recovery methods.
+If you have the right product, then there's a very good possibility of you making millions, right from the first year.
 
-What Is an Abandoned Cart?
---------------------------
+However, quite a few emerging eCommerce brands might find themselves struggling in their first year.
 
-An abandoned cart occurs when a customer adds an item to their cart and doesn't follow through with a purchase. For example, a customer may have intended to purchase but a high shipping cost may have stopped them from following through. Thus, resulting in cart abandonment.
+We've put together a list to help you learn from others' mistakes so that you don't have to learn them the hard way:
 
-Cart Abandonment Reasons
-------------------------
+10 Mistakes Emerging Ecommerce Brands Make 
+-------------------------------------------
 
-There are numerous reasons why a customer might add an item to their cart without buying. Maybe they're curious and are checking the total price with shipping and taxes. Or they've added the item to their cart with the intention of purchasing, but became distracted and never got around to making the purchase. There's a separate post that talks about [9 Reasons Why Your Customers are Abandoning Cart](https://stories.ahyconsulting.com/nine-reasons-why-your-customers-are-abandoning-the-cart/){:target="_blank"}.
+### 1\. Not understanding your audience. 
 
-Why You Should Recover Abandoned Carts?
----------------------------------------
+The question bigger than what you are selling is, who you are selling to, or rather, who is going to buy from you. Your entire brand revolves around the kind of customer you are going to engage with. Your entire marketing strategy revolves around your customer. Not spending enough time to understand the customer is one of the biggest mistakes that e-commerce brands make.
 
-There are numerous benefits to recovering abandoned carts. First, it helps *increase sales*. By recovering your abandoned carts, you can boost your store's revenue and profit by following up with a customer and encouraging them to complete their purchase. Getting a customer into your sales funnel is cheaper than trying to find a new customer to market to. Retargeting ads tend to be affordable and cart abandonment emails are another cost-effective solution to boost your sales.
+### 2\. Reinventing the wheel.
 
-Second, when you recover abandoned carts you become better able to determine the cause of lower sales. If a product discount is effective at recovering abandoned carts your product pricing might be too high for the average consumer. If customers from the same region keep abandoning their cart then your shipping costs may be too high. You may need to offer a free shipping threshold to make it more affordable. By working to recover abandoned carts, you become a better store owner, as you start realizing areas you can improve your business. It allows you to better optimize your store for conversions so you can increase sales.
+New e-commerce brands often fall into the trap of always doing something someone has not done before. The obsession with being unique sometimes drives them to do everything from scratch and build something unique for every simple thing.
 
-Keep in mind that the customer showed interest in the product, even if it resulted in cart abandonment. If a customer abandoned their cart but were planning to buy your product, they'll be happy to complete their purchase. A mistake that store owners make is assuming customers made the decision to not buy their product. Even offering a small discount to recover abandoned carts can prove to be profitable for your store.
+For instance, you absolutely should not be wasting your time, effort and energy on building your own eCommerce framework if you are starting up. Use an existing e-commerce platform like WooCommerce, Shopify or Magento so you can use the abundance of resources that the marketplace already provides. So you don't spend time building small things from the ground up.
 
-How to Recover Abandoned Carts
-------------------------------
+### 3\. Ignoring Mobile Designs / Responsive Website
 
-### 1\. Email Automation
+Mobile phones are becoming powerful devices and with the availability of better network bandwidth and improving infrastructure, more and more people use mobile devices to access any website. For most of our clients, an average of 85% of users come from mobile phones, and less than 15% from tablets and desktops combined.
 
-Email is popularly used to improve your cart abandonment rate. To create an effective abandoned cart email focus on creating an amazing subject line. You should test several different subject lines as this will encourage the most opens possible, and encourage customers to purchase your product. To improve the effectiveness of your abandoned cart email, you'll need to devote time to testing different copy, offers and layouts to boost your abandoned cart recovery rate.
+In fact, responsive designs should be mobile-first and mobile-focused. Build your new campaign landing page for mobile-first and then scale it up to desktop and higher screen sizes.
 
-### 2\. Whatsapp Automation
+### 4\. Empty links and Pages
 
-Email is a great way to recover abandoned carts, however, especially in India, brand communication is slowly moving away from Emails and heading towards Whatsapp. Users are not checking their emails as frequently as they used to, and the noise in the inbox, especially if your email is as old as the internet is going to be alarmingly high. In this day and age, where almost every internet user of India, uses WhatsApp, using this medium is the most effective way to communicate with your customer.
+I came to this new website, a beautiful design, I like the products, but before buying I clicked their About us page, only to find out the page is empty, or even worse, has dummy 'Lorem Ipsum' text. Or, I click on the social media links in the footer, and they do nothing. Dead and empty links make me think that this website is not yet ready to sell, so I am not ready to buy yet.
 
-### 3\. Retargeting Ads
+### 5\. Complicated User Journey
 
-Retargeting ads can help boost your abandoned cart recovery by presenting customers with the exact product(s) that they've abandoned. You'll need to add a Facebook pixel or [Google RSLA](https://support.google.com/adwords/answer/2701222?hl=en){:target="_blank"} on your store so that you present each individual customer the exact item they've abandoned. Retargeting ads are effective at recovering abandoned carts, and you don't need any advanced marketing skills for them to work well.
+The only reason why a user is visiting your website is because they have an intention to make the purchase. Your primary menu, categorisation of products, the process of purchasing, and post-purchase communication are all part of the user journey, and this must be as simple as it can be. One of the most terrible mistakes, if not the most, is to ignore the user journey and make the entire workflow extremely confusing and complicated.
 
-### 4\. Push Notifications
+### 6\. Using a cheap shared hosting solution.
 
-Sometimes when you visit a website, a button pops up asking if you'd like to subscribe to push notifications. If a customer clicks 'allow' then you can remarket to them through push notifications. You can improve your abandoned cart recovery rate by sending personalized push notifications to customers who've abandoned carts. You can even offer special discounts to those customers to encourage them to recover any cart abandonment. You're free to set reminders a few minutes after shopping cart abandonment though ideally reminders should be sent within the first 24 hours. Push notifications may be a double-edged sword, where many customers may not like them, however, some may find them very effective.
+Shared hosting is great for small static pages, and campaigns, however, if you are collecting and storing customer information in a database then you must use a dedicated cloud solution which is properly managed. There are many inexpensive and stable cloud solutions which will help you to start small and allow you to have control when you scale big.
 
+Would you share the hosting space of your new website with 50 other applications, where you don't know what their security is, and what malware they may attract?
+
+### 7\. Improper or Incomplete Product Details
+
+Multiple product images, and if possible, a video of product use adds a ton of credibility from a customer's standpoint. The product page should contain ample product information that allows a curious buyer to understand everything they need to know leaving no room for any questions. Not spending enough time structuring the product details is one of the biggest mistakes an e-commerce brand can make.
+
+### 8\. No way to contact customer support
+
+An e-commerce website is a virtual interface and knowing someone is there on the other side, backs up your credibility. There are customers I've seen sending questions to the customer support team to gauge the brand's operational strength by response time. If there's no way a customer can contact the brand, either via, live chat or contact form, then the brand made a huge mistake, that needs an immediate resolution.
+
+### 9\. Only relying on Word-of-Mouth and Organic Traffic
+
+A great website with proper SEO still will need time to build an organic footprint. That too requires constant on-page and content efforts. Although these steps are super necessary, only relying on organic traffic acquisition, can be disastrous for an online business. Engaging, retargeting existing visitors and reaching out to new customers using advertisements and marketing efforts are extremely important. Not creating a good campaign strategy for ads and marketing can be a lethal mistake for any online business.
+
+### 10\. Trying to do everything by yourself
+
+An online business has many facets. Marketing, PR, Tech, Customer Support, Operations, Logistics etc. Having the right partners for these facets so you can focus only on your business and growth is imperative in running a successful e-commerce business. As a business owner if you are focussing on anything apart from your product(s) and customers, then you are making a terrible use of your time. Trying to do everything by yourself is a mistake that can kill your business.
 
 Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
 
