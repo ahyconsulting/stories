@@ -48,11 +48,11 @@ If you start to see this metric gradual increase over time, this should be a war
 
 #### 7\. Shopping Cart Abandonment Rate 
 
-It hurts to see potential buyers load up a shopping cart, then abandon it before finalizing a purchase. There are a variety of possible reasons for why this could be happening, this article has listed down [9 Reasons Why Your Customers are Abandoning Cart](https://stories.ahyconsulting.com/nine-reasons-why-your-customers-are-abandoning-the-cart/)
+It hurts to see potential buyers load up a shopping cart, then abandon it before finalizing a purchase. There are a variety of possible reasons for why this could be happening, this article has listed down <a href="https://stories.ahyconsulting.com/nine-reasons-why-your-customers-are-abandoning-the-cart/" target="\_blank">9 Reasons Why Your Customers are Abandoning Cart</a>
 
 This is an essential metric for eCommerce business owners to track and can point to greater problems that are occurring on your site. To calculate cart abandonment, divide the number of completed cart checkouts during a given period by the total number of carts initiated during that same period, then multiply the result by 100.
 
-Related resources: [Intelligent Ways to Recover Abandoned Cart](https://stories.ahyconsulting.com/how-to-recover-abandoned-carts/)
+Related resources: <a href="https://stories.ahyconsulting.com/how-to-recover-abandoned-carts/" target="\_blank">Intelligent Ways to Recover Abandoned Cart</a>
 
 #### 8\. Bounce Rate
 
