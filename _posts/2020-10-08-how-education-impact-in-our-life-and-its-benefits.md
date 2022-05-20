@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "How Education Impact in our life and its benefits"
-author: naobikay
+author: naobi
 categories: [ ui, web ]
 tags: [ web, ui ]
 image: assets/images/2020/10/suad-kamardeen-8PyNdtGL4Bg-unsplash.jpg
