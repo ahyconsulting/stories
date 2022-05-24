@@ -11,7 +11,7 @@ hidden: false
 ---
 There are times when you are not in the mood to read business / self-help books or podcasts to expand your knowledge about business and the skills imperative to be a successful business owner.
 
-In those times, you can watch or revisit following 11 Bollywood movies which will motivate you or leave you with a new perspective about business or the skills needed for running a business.
+In those times, you can watch or revisit following 10 Bollywood movies which will motivate you or leave you with a new perspective about business or the skills needed for running a business.
 
 
 #### 1\. Guru
