@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "How we increased the conversion rate of one of UKs largest retailers by over 35%?"
+title:  "How we increased the conversion rate of one of UKs largest retailers by over 35 percent?"
 author: harpreet
 categories: [ business, eCommerce ]
 tags: [ growth, business, ecommerce, ROI ]
