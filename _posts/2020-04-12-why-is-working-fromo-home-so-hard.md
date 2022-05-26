@@ -5,8 +5,8 @@ author: harpreet
 categories: [ tech, web ]
 tags: [ efficiency, reviews ]
 image: assets/images/2020/04/work-from-home-exhausting-ahyconsulting.jpg
-featured: true
-hidden: true
+featured: false
+hidden: false
 
 ---
 
