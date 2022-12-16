@@ -5,7 +5,7 @@ author: harpreet
 categories: [ awards, web ]
 tags: [ efficiency, awards ]
 image: assets/images/2020/04/yahoo-featured-ahyconsulting-as-top-magento-firm.jpg
-featured: true
+featured: false
 hidden: true
 
 ---
