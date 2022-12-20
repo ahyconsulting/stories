@@ -5,8 +5,8 @@ author: harpreet
 categories: [ business, eCommerce ]
 tags: [ growth, business, ecommerce, ROI ]
 image: assets/images/2022/11/checkout-performance.png
-featured: false
-hidden: false
+featured: true
+hidden: true
 
 ---
 If you run an online business, you know how important is your checkout experience. There are several posts that were written about the importance of how to build your website checkout and how to keep it simple and effective.
