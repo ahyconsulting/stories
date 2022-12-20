@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Is TailwindCSS better than Bootstrap?"
+title:  "Can AlpineJs replace jQuery?"
 author: harpreet
 categories: [ technology, eCommerce ]
 tags: [ technology, comparison ]
@@ -24,7 +24,7 @@ If you need expert consultation on which technology to use for your project, rea
 #### Fun Fact
 
 This post was made using ChatGPT
- 
+
 
 
 Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
