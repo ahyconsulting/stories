@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "What is the difference between Content Writing and Copywrighting?"
+title:  "What is the difference between Content Writing and Copywriting?"
 author: naobi
 categories: [ business, growth ]
 tags: [ business, content ]
