@@ -20,7 +20,7 @@ Some of the key factors that can influence the cost of developing a custom e-com
 - The design and branding elements, including custom graphics and images
 - The type of platform or technology used to build the site
 - The level of integration with other systems or platforms
-- The level of customization and flexibility that is required
+- The level of customization and flexibility that is required s
 - The size and complexity of the product catalog
 - The number of third-party integrations, such as payment gateways or shipping carriers
 - The development team's hourly rate or project rate
@@ -40,7 +40,7 @@ Keep in mind that these are just rough estimates and the actual cost of a projec
 
 #### Pro Tip
 
-You can save up to 20-30% on your project costs by hiring a good development agency from India. Just make sure it is easy to communicate with them, evaluate their proof of delivery and speak with one or two of their past / existing clients to gain deeper insights. 
+You can save up to 20-30% on your project costs by hiring a good development agency from India. Just make sure it is easy to communicate with them, evaluate their proof of delivery and speak with one or two of their past / existing clients to gain deeper insights.
 
 
 Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
