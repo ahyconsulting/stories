@@ -10,7 +10,7 @@ hidden: false
 
 ---
 
-# sTips for creating an easy-to-use and navigable website for ecommerce
+# Tips for creating an easy-to-use and navigable website for ecommerce
 
 A website that is easy to use and navigate is crucial for the success of an ecommerce business. If customers can't find what they're looking for or have a difficult time using the website, they are likely to leave and shop elsewhere. On the other hand, a well-designed website can help increase conversions and customer satisfaction.
 
