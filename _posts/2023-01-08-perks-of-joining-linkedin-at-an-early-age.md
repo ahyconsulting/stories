@@ -1,10 +1,10 @@
 ---
 layout: post
-title:  "Create amazing Navigation for your eCommerce Website?"
+title:  "Amazing advantages of joining LinkedIn at an early age"
 author: harpreet
 categories: [ ecommerce, growth ]
 tags: [ ecommerce, growth ]
-image: assets/images/2023/01/whyjoinlinkedin.jpg
+image: assets/images/2023/01/whyjoinlinkedin.png
 featured: false
 hidden: false
 
