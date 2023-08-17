@@ -16,10 +16,6 @@ Decoding the 2023 Data Protection Act: A Primer for eCommerce Businesses
 
 The digital age has propelled the significance of data to unprecedented heights. Every transaction, every click, every form filled out online leaves a trail of data that can be invaluable for businesses. But with great power comes great responsibility, and this necessitates robust data protection laws. Enter the "Digital Personal Data Protection Act, 2023" of India. As an eCommerce development specialist, it's imperative for us and our clients to be abreast of this new legislation. Here’s a quick, 6-minute read on what this Act entails:
 
-## Why is SEO Important for eCommerce?
-
-SEO is an important element of running a successful eCommerce website. SEO helps to increase visibility of your online store and drive more organic traffic to your website. It is important to optimize your eCommerce site for search engine algorithms, as this will help to improve your website’s ranking on search engines. By optimizing your eCommerce site for SEO, you can increase your website’s visibility and drive more organic traffic to your online store.
-
 
 ### 1\. The Heart of the Act: Data Privacy and Protection
 
