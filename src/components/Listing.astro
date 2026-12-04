@@ -12,7 +12,7 @@ const title = current === 1 ? SITE.title : `All stories, page ${current}`;
 <Base title={title} description={SITE.description}>
   {current === 1 ? (
     <>
-      <h1>Stories by Ahy Consulting</h1>
+      <h1>{SITE.title}</h1>
       <p class="lede">{SITE.description}</p>
       {featured.length > 0 && (
         <section aria-labelledby="featured">

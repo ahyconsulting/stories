@@ -1,7 +1,7 @@
 // Site-wide settings (ported from the old Jekyll _config.yml).
 export const SITE = {
   url: 'https://stories.ahyconsulting.com',
-  title: 'Stories by Ahy Consulting',
+  title: 'Stories by Ahy',
   shortTitle: 'Stories by Ahy',
   description:
     'Research, case studies and practical guides on commerce, AI and the platforms businesses sell on, from the team at Ahy Consulting.',
