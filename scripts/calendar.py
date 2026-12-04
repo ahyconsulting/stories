@@ -4,7 +4,7 @@
 Posts publish at PUBLISH_HOUR_UTC on their date (see src/lib/posts.ts). Run after adding or moving a post:
   python3 scripts/calendar.py
 """
-import glob, os, re
+import glob, html, os, re
 from datetime import datetime, timedelta, timezone
 
 PUBLISH_HOUR_UTC = 14  # keep in sync with src/lib/posts.ts
@@ -24,7 +24,7 @@ def us_eastern(dt):
     return dt.astimezone(timezone(timedelta(hours=off))), name
 
 
-rows, now = [], datetime.now(timezone.utc)
+rows, items, now = [], [], datetime.now(timezone.utc)
 for f in sorted(glob.glob("src/content/posts/*.md")):
     m = re.match(r"(\d{4})-(\d{1,2})-(\d{1,2})-(.+)\.md$", os.path.basename(f))
     if not m:
@@ -41,6 +41,7 @@ for f in sorted(glob.glob("src/content/posts/*.md")):
         pub = datetime.fromisoformat(exact[1].replace("Z", "+00:00"))
     et, etname = us_eastern(pub)
     status = "draft (not scheduled)" if draft else ("live" if pub <= now else "scheduled")
+    items.append((day, f"{et:%-I:%M %p} {etname} / {pub.astimezone(IST):%-I:%M %p} IST", status, title, f"https://stories.ahyconsulting.com/{m[4]}/", os.path.basename(f)))
     rows.append(f"| {day} | {et:%-I:%M %p} {etname} / {pub.astimezone(IST):%-I:%M %p} IST | {status} | [{title}](https://stories.ahyconsulting.com/{m[4]}/) | `{os.path.basename(f)}` |")
 
 os.makedirs("_editorial", exist_ok=True)
@@ -50,4 +51,29 @@ with open(OUT, "w", encoding="utf-8") as o:
             f"Each post goes live at {PUBLISH_HOUR_UTC}:00 UTC on its date. GitHub Actions rebuilds the site daily at "
             f"{PUBLISH_HOUR_UTC}:05 UTC; scheduled runs can start a few minutes to an hour late.\n\n"
             "| Date | Goes live | Status | Post | File |\n|---|---|---|---|---|\n" + "\n".join(rows) + "\n")
+
+# Same calendar as a page to open in a browser
+H = "_editorial/calendar.html"
+trs = "".join(
+    f'<tr class="{st.split()[0]}"><td>{d}</td><td>{t}</td><td><span class="pill">{st}</span></td>'
+    f'<td><a href="{u}" target="_blank" rel="noopener">{html.escape(ti)}</a></td><td><code>{fn}</code></td></tr>'
+    for d, t, st, ti, u, fn in items)
+with open(H, "w", encoding="utf-8") as o:
+    o.write(f"""<!doctype html><html lang="en"><meta charset="utf-8"><title>Stories publishing calendar</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{{font:16px/1.5 -apple-system,system-ui,sans-serif;color:#0b0c0c;margin:2rem auto;max-width:72rem;padding:0 1rem}}
+h1{{margin:0 0 .25rem}} p{{color:#505a5f;margin:.25rem 0 1.5rem}}
+table{{border-collapse:collapse;width:100%}} th,td{{text-align:left;padding:.6rem .75rem;border-bottom:1px solid #b1b4b6;vertical-align:top}}
+th{{font-size:.9rem;color:#505a5f}} td:first-child{{white-space:nowrap;font-weight:600}} td:nth-child(2){{white-space:nowrap}}
+a{{color:#0f4c81}} code{{font-size:.8rem;color:#505a5f}}
+.pill{{display:inline-block;padding:.1rem .5rem;font-size:.85rem;font-weight:600;border-radius:3px;background:#e8f1f8;color:#0f4c81}}
+tr.live .pill{{background:#cce2d8;color:#005a30}} tr.draft .pill{{background:#f3f2f1;color:#505a5f}}
+tr.live td:first-child::after{{content:" (live)";font-weight:400;color:#005a30}}
+</style>
+<h1>Stories publishing calendar</h1>
+<p>Generated {now:%d %b %Y, %H:%M} UTC. Each post goes live at {PUBLISH_HOUR_UTC}:00 UTC on its date. To move a post, rename its file to the new date and run <code>python3 scripts/calendar.py</code>.</p>
+<table><thead><tr><th>Date</th><th>Goes live</th><th>Status</th><th>Post</th><th>File</th></tr></thead><tbody>{trs}</tbody></table>
+</html>""")
 print(open(OUT).read())
+print("Wrote", H)
