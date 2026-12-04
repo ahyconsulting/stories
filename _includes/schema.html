@@ -1,0 +1,123 @@
+{%- comment -%}
+  _includes/schema.html — single JSON-LD @graph for every page.
+  Pure Liquid + core Jekyll filters (jsonify, absolute_url, date_to_xmlschema,
+  number_of_words). No plugins needed beyond the GitHub Pages defaults.
+{%- endcomment -%}
+{%- assign org = site.organization -%}
+{%- assign org_id = org.url | append: '#organization' -%}
+{%- assign site_id = site.url | append: '/#website' -%}
+{%- assign page_url = page.url | absolute_url -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": {{ org_id | jsonify }},
+      "name": {{ org.name | jsonify }},
+      "legalName": {{ org.legal_name | default: org.name | jsonify }},
+      "url": {{ org.url | jsonify }},
+      "logo": {
+        "@type": "ImageObject",
+        "@id": {{ org.url | append: '#logo' | jsonify }},
+        "url": {{ org.logo | absolute_url | jsonify }},
+        "width": {{ org.logo_width | default: 225 }},
+        "height": {{ org.logo_height | default: 225 }}
+      },
+      "description": {{ org.description | jsonify }},
+      {%- if org.founding_date %}
+      "foundingDate": {{ org.founding_date | jsonify }},
+      {%- endif %}
+      "email": {{ org.email | jsonify }},
+      "sameAs": {{ org.same_as | jsonify }}
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ site_id | jsonify }},
+      "url": {{ site.url | append: '/' | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "inLanguage": "en",
+      "publisher": { "@id": {{ org_id | jsonify }} }
+    }
+{%- if page.layout == 'post' -%}
+  {%- assign author = site.authors[page.author] -%}
+  {%- assign author_key = page.author | default: 'team' | slugify -%}
+  {%- assign person_id = site.url | append: '/#/schema/person/' | append: author_key -%}
+  {%- if page.image contains '://' -%}
+    {%- assign post_image = page.image -%}
+  {%- else -%}
+    {%- assign post_image = page.image | absolute_url -%}
+  {%- endif -%}
+  {%- assign post_desc = page.description | default: page.excerpt | strip_html | strip_newlines | strip | truncate: 300 -%}
+    ,
+    {
+      "@type": "Person",
+      "@id": {{ person_id | jsonify }},
+      "name": {{ author.full_name | default: author.display_name | default: page.author | jsonify }},
+      {%- if author.job_title %}
+      "jobTitle": {{ author.job_title | jsonify }},
+      {%- endif %}
+      {%- if author.knows_about %}
+      "knowsAbout": {{ author.knows_about | jsonify }},
+      {%- endif %}
+      {%- if author.description %}
+      "description": {{ author.description | jsonify }},
+      {%- endif %}
+      {%- if author.gravatar %}
+      "image": {{ "https://www.gravatar.com/avatar/" | append: author.gravatar | append: "?s=250" | jsonify }},
+      {%- endif %}
+      "url": {{ author.url | default: author.web | default: org.url | jsonify }},
+      {%- if author.same_as %}
+      "sameAs": {{ author.same_as | jsonify }},
+      {%- endif %}
+      "worksFor": { "@id": {{ org_id | jsonify }} }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": {{ page_url | append: '#article' | jsonify }},
+      "mainEntityOfPage": { "@type": "WebPage", "@id": {{ page_url | jsonify }} },
+      "url": {{ page_url | jsonify }},
+      "headline": {{ page.title | strip | truncate: 110 | jsonify }},
+      "description": {{ post_desc | jsonify }},
+      "image": [ {{ post_image | jsonify }} ],
+      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+      "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
+      "author": { "@id": {{ person_id | jsonify }} },
+      "publisher": { "@id": {{ org_id | jsonify }} },
+      "isPartOf": { "@id": {{ site_id | jsonify }} },
+      "articleSection": {{ page.categories | first | jsonify }},
+      "keywords": {{ page.tags | join: ', ' | jsonify }},
+      "wordCount": {{ page.content | strip_html | number_of_words }},
+      "inLanguage": "en",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [".posttitle", ".article-post > p:first-of-type"]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": {{ page_url | append: '#breadcrumb' | jsonify }},
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Stories", "item": {{ site.url | append: '/' | jsonify }} },
+        { "@type": "ListItem", "position": 2, "name": {{ page.title | strip | jsonify }}, "item": {{ page_url | jsonify }} }
+      ]
+    }
+  {%- if page.faq -%}
+    ,
+    {
+      "@type": "FAQPage",
+      "@id": {{ page_url | append: '#faq' | jsonify }},
+      "isPartOf": { "@id": {{ page_url | append: '#article' | jsonify }} },
+      "mainEntity": [
+      {%- for qa in page.faq %}
+        { "@type": "Question", "name": {{ qa.q | jsonify }},
+          "acceptedAnswer": { "@type": "Answer", "text": {{ qa.a | jsonify }} } }{% unless forloop.last %},{% endunless %}
+      {%- endfor %}
+      ]
+    }
+  {%- endif -%}
+{%- endif %}
+  ]
+}
+</script>

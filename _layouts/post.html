@@ -5,49 +5,6 @@ archive: false
 post_class: post-template
 ---
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "url": "{{ site.url }}{{ page.url }}",
-  "name": {{ page.title | jsonify }},
-  "headline": {{ page.title | jsonify }},
-  "keywords": {{ page.tags | join: ',' | jsonify }},
-  "description": {{ page.excerpt | strip_newlines | strip | jsonify }},
-  "articleBody": {{ page.content | strip_html | jsonify }},
-  "datePublished": {{ page.date | jsonify }},
-  "dateModified": {{ page.last_modified_at | default: page.date | jsonify }},
-  "author": {
-    "@type": "Person",
-    "name": {{ site.author_name | jsonify }},
-    "givenName": {{ site.author_first_name | jsonify }},
-    "familyName": {{ site.author_last_name | jsonify }},
-    "email": {{ site.email | jsonify }}
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Ahy Consulting",
-    "url": "{{ site.url }}",
-    "logo": {
-      "@type": "ImageObject",
-      "width": 32,
-      "height": 32,
-      "url": "{{ site.url }}/icon/favicon.ico"
-    }
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "{{ site.url }}{{ page.url }}"
-  },
-  "image": {
-    "@type": "ImageObject",
-    "width": 150,
-    "height": 150,
-    "url": "{% if page.image contains "://" %}{{ page.image }}{% else %}{{ site.baseurl }}/{{ page.image }}{% endif %}"
-  }
-}
-</script>
-
 <!-- Begin Article
 ================================================== -->
 <div class="container">
@@ -197,29 +154,3 @@ post_class: post-template
 {% endif %}
 <!--End Comments
 ================================================== -->
-
-<!-- Review with LD-JSON, adapt it for your needs if you like, but make sure you test the generated HTML source code first:
-https://search.google.com/structured-data/testing-tool/u/0/
-================================================== -->
-{% if page.rating %}
-<script type="application/ld+json">
-{
-  "@context": "http://schema.org/",
-  "@type": "Review",
-  "itemReviewed": {
-    "@type": "Thing",
-    "name": "{{ page.title }}"
-  },
-  "author": {
-    "@type": "Person",
-    "name": "{{ author.display_name }}"
-  },
-  "datePublished": "{{ page.date | date:"%Y-%m-%d" }}",
-  "reviewRating": {
-    "@type": "Rating",
-    "ratingValue": "{{ page.rating }}",
-    "bestRating": "5"
-  }
-}
-</script>
-{% endif %}

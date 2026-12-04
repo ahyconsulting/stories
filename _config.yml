@@ -7,7 +7,8 @@ favicon: 'assets/images/favicon.png'
 footerlogo: 'assets/images/favicon.png'
 baseurl:
 url: 'https://stories.ahyconsulting.com'
-google_analytics: 'UA-72482257-2'
+# GA4: paste your measurement ID (G-XXXXXXX) to enable analytics. The old UA-72482257-2 stopped working in July 2023.
+ga4_measurement_id:
 disqus: 'storiesahyconsulting'
 mailchimp-list: 'https://us11.admin.mailchimp.com/lists/members?id=426353'
 include: ["_pages"]
@@ -20,7 +21,7 @@ authors:
     display_name: Mona
     gravatar: 1399f23088c67fe5fbae164f39a5d5c8
     email: info@ahyconsulting.com
-    web: https://www.ahyconsulting.com
+    web: https://www.linkedin.com/company/ahyconsulting
     twitter: https://twitter.com/ahyconsulting
     description: "Author of Ahy, Designer, UX Expert, Gamer, Cat Lover"
   harpreet:
@@ -28,7 +29,7 @@ authors:
     display_name: Harpreet
     gravatar: 9112c8cc363a514e33024548f2b761ce
     email: harpreet@ahyconsulting.com
-    web: https://www.ahyconsulting.com
+    web: https://www.linkedin.com/company/ahyconsulting
     twitter: https://twitter.com/ahyharpreet
     description: "Author, Founder, Developer, Gamer, Dog Lover, Biker, Wanderer"
   ameer:
@@ -36,18 +37,51 @@ authors:
     display_name: Ameer
     gravatar: f92146ec82b8e58c761da4aa4ec7e38d
     email: ameer.potrik@ahytech.com
-    web: https://www.ahyconsulting.com
+    web: https://www.linkedin.com/company/ahyconsulting
     twitter: https://twitter.com/ahyconsulting
     description: "Father, Developer, Gamer, Wanderer"
-    description: "Author, Founder, Developer, Gamer, Dog Lover, Biker, Wanderer"
   naobi:
     name: NaobiKay
     display_name: Naobi Kay
     gravatar: 70fd084bd4166756e2139da1790a4e5d
     email: accounts@ahytech.com
-    web: https://www.ahyconsulting.com
+    web: https://www.linkedin.com/company/ahyconsulting
     twitter: https://twitter.com/ahyconsulting
     description: "Full Time Thinker, Part Time Writer"
+
+  # Authors below were used in posts but never defined. Fill in full_name, description and same_as (LinkedIn).
+  Anand:
+    name: Anand
+    display_name: Anand
+    web: https://www.linkedin.com/company/ahyconsulting
+  Aditya:
+    name: Aditya
+    display_name: Aditya
+    web: https://www.linkedin.com/company/ahyconsulting
+  Sayli:
+    name: Sayli
+    display_name: Sayli
+    web: https://www.linkedin.com/company/ahyconsulting
+  ashutosh:
+    name: Ashutosh
+    display_name: Ashutosh
+    web: https://www.linkedin.com/company/ahyconsulting
+
+# Organization entity used by _includes/schema.html (JSON-LD)
+organization:
+  name: "Ahy Consulting"
+  url: "https://www.ahyconsulting.com/"
+  logo: "/assets/images/favicon.png"
+  logo_width: 225
+  logo_height: 225
+  email: "info@ahyconsulting.com"
+  description: "Ahy Consulting is an eCommerce and web development and design firm specialising in Magento, WordPress and modern-stack development."
+  same_as:
+    - "https://www.linkedin.com/company/ahyconsulting"
+    - "https://x.com/ahyconsulting"
+    - "https://www.facebook.com/ahyconsulting"
+    - "https://www.instagram.com/ahyconsulting/"
+    - "https://clutch.co/profile/ahy-consulting"
 
 # Plugins
 plugins:

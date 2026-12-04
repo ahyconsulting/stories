@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Design thinking: A 5 stage process"
-author: Mona
+author: mona
 categories: [ ui, web ]
 tags: [ web, ui ]
 image: assets/images/2020/06/thinking.jpg
