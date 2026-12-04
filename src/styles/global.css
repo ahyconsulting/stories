@@ -121,14 +121,19 @@ h1 { font-size: 2rem; font-weight: 700; margin: 0.5rem 0 1rem; letter-spacing: -
 .toc summary::-webkit-details-marker { display: none; }
 .toc summary::after { content: '+'; font-size: 1.4rem; font-weight: 400; }
 .toc[open] summary::after { content: '−'; }
-.toc ol { margin: 0; padding: 0 1rem 1rem 2.25rem; }
-.toc li { margin: 0.15rem 0; }
-.toc a { display: block; padding: 0.35rem 0; }
+/* Numbers are drawn inside the box (not as outside list markers), so "10." is never clipped by overflow. */
+.toc ol { margin: 0; padding: 0 1rem 1rem; list-style: none; counter-reset: toc; }
+.toc li { margin: 0.15rem 0; display: grid; grid-template-columns: 3ch 1fr; column-gap: 0.4rem; counter-increment: toc; }
+.toc li::before { content: counter(toc) "."; padding: 0.35rem 0; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+/* Headings that already carry their own numbers ("1. Kubernetes") get no second number. */
+.toc ol.plain li { display: block; }
+.toc ol.plain li::before { content: none; }
+.toc a { display: block; padding: 0.35rem 0; min-width: 0; overflow-wrap: anywhere; }
 @media (min-width: 64rem) {
   .toc { position: sticky; top: 1rem; border: 0; border-top: 3px solid var(--brand); max-height: calc(100vh - 2rem); overflow: auto; }
   .toc summary { padding: 0.5rem 0; pointer-events: none; }
   .toc summary::after { content: none; }
-  .toc ol { padding: 0 0 0 1.25rem; }
+  .toc ol { padding: 0 0.5rem 0 0; }
 }
 
 /* ---------- Article body ---------- */

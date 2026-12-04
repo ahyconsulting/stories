@@ -104,7 +104,7 @@ const initial = author.name.charAt(0);
       {showToc && (
         <details class="toc" open data-toc data-pagefind-ignore>
           <summary>Contents</summary>
-          <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+          <ol class:list={{ plain: toc.some((h) => /^\d+[.)]\s/.test(h.text)) }}>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
         </details>
       )}
 
