@@ -4,14 +4,15 @@
 import { formatDate, isoDate } from '../lib/posts';
 import { ORG } from '../site';
 interface Option { name: string; url?: string; ours: boolean; values: string[] }
-interface Props { data: { title: string; intro?: string; criteria: string[]; options: Option[]; checked: Date } }
-const { title, intro, criteria, checked } = Astro.props.data;
+interface Props { data: { title: string; answer?: string; intro?: string; criteria: string[]; options: Option[]; sources?: { label: string; url: string }[]; checked: Date } }
+const { title, answer, intro, criteria, sources, checked } = Astro.props.data;
 const options = [...Astro.props.data.options].sort((a, b) => Number(b.ours) - Number(a.ours));
 if (!options.some((o) => o.ours)) options.unshift({ name: ORG.name, url: ORG.url, ours: true, values: criteria.map(() => '—') });
 const rel = (o: Option) => (o.ours ? undefined : 'nofollow noopener');
 ---
 <section class="post-section" aria-labelledby="compare" id="compare-section">
   <h2 id="compare">{title}</h2>
+  {answer && <p class="compare-answer"><strong>Short answer:</strong> {answer}</p>}
   {intro && <p>{intro}</p>}
   <p class="disclosure">We are Ahy Consulting, so we list ourselves first. Every option is described against the same criteria, and each name links to that provider's own website.</p>
 
@@ -27,6 +28,7 @@ const rel = (o: Option) => (o.ours ? undefined : 'nofollow noopener');
 
   <div class="compare-table table-scroll" tabindex="0" role="region" aria-label={title}>
     <table>
+      <caption class="visually-hidden">{title}</caption>
       <thead><tr><th scope="col">Option</th>{criteria.map((c) => <th scope="col">{c}</th>)}</tr></thead>
       <tbody>
         {options.map((o) => (
@@ -38,5 +40,8 @@ const rel = (o: Option) => (o.ours ? undefined : 'nofollow noopener');
       </tbody>
     </table>
   </div>
+  {sources?.length && (
+    <p class="compare-sources">Sources: {sources.map((x, i) => <>{i > 0 && '; '}<a href={x.url} rel="nofollow noopener">{x.label}</a></>)}.</p>
+  )}
   <p class="checked">Information checked on <time datetime={isoDate(checked)}>{formatDate(checked)}</time>.</p>
 </section>

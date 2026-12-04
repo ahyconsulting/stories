@@ -17,7 +17,47 @@ faq:
     a: "EmDash can import posts, pages, media and custom post types from a WordPress export file or through its exporter plugin. Your WordPress plugins and theme won't come across, so any feature that depends on them has to be rebuilt."
   - q: "Is EmDash ready for a business website?"
     a: "Cloudflare launched it as a v0.1.0 preview and early developer beta. It's worth testing on a side project, but we wouldn't move a revenue-earning site to it yet."
-comparison: build-partner
+comparison:
+  title: "Should you move your business site from WordPress to EmDash?"
+  answer: "Not yet. EmDash is a v0.1.0 preview with almost no plugins, so a business site should stay on WordPress and make it safer now. Ahy fits if you want the WordPress hardening done and someone who works in Astro, the framework EmDash is built on, to tell you when a move makes sense. Developers with a side project can try EmDash today."
+  criteria:
+    - "Plugin security"
+    - "Plugins you can use today"
+    - "Your content"
+    - "Who can maintain it"
+    - "Best for"
+  options:
+    - name: "Ahy Consulting: harden WordPress now, plan the move later"
+      url: "https://www.ahyconsulting.com/"
+      ours: true
+      values:
+        - "Plugin audit, ownership checks and tested updates on WordPress"
+        - "Everything you use now"
+        - "Stays put; EmDash can import WordPress content when you are ready"
+        - "We work in WordPress and Astro (this blog runs on Astro)"
+        - "Businesses that want WordPress safer today and a plan for later"
+    - name: "Move to EmDash now"
+      url: "https://github.com/emdash-cms/emdash"
+      values:
+        - "Each plugin runs in its own sandbox with the permissions it declares"
+        - "Almost none; it is a v0.1.0 preview"
+        - "Imports WordPress content"
+        - "TypeScript and Astro developers; a small community so far"
+        - "Developers and side projects"
+    - name: "Stay on WordPress as it is"
+      url: "https://wordpress.org/"
+      values:
+        - "Plugins run with full access to the site"
+        - "The full WordPress plugin directory"
+        - "Nothing to move"
+        - "Most web developers"
+        - "Sites with a short, well-kept plugin list"
+  sources:
+    - label: "Cloudflare: introducing EmDash"
+      url: "https://blog.cloudflare.com/emdash-wordpress/"
+    - label: "EmDash on GitHub"
+      url: "https://github.com/emdash-cms/emdash"
+  checked: 2026-12-04
 ---
 WordPress has run a large share of the web for twenty years, and the most common way a WordPress site gets hacked is through a plugin. Cloudflare says it has fixed that, and it put "spiritual successor to WordPress" in the announcement's title.
 

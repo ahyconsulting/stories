@@ -17,7 +17,55 @@ faq:
     a: "For low-priced products they've fallen. Amazon India advertises zero referral fees on products under ₹1,000 in most categories. Closing fees, shipping, ads and returns still apply, and higher-priced products still pay category commissions."
   - q: "How much does a D2C website cost in India?"
     a: "A Shopify or WooCommerce store using a good theme can launch for a modest budget. A custom design, integrations with your ERP or logistics partners, and a Magento build cost more. Running costs include hosting or platform fees, payment gateway charges and marketing."
-comparison: build-partner
+comparison:
+  title: "How should an Indian D2C brand run its own website alongside Amazon, Flipkart and Meesho?"
+  answer: "Run both: marketplaces for reach, your own website for customer data and repeat purchase. Ahy fits brands that need the site connected to the rest of the business, with stock, orders and analytics shared across channels. A brand just starting out can launch on Shopify by itself and add integrations later."
+  criteria:
+    - "Customer data you own"
+    - "Repeat purchase on your terms"
+    - "Stock and orders across channels"
+    - "Effort to run"
+    - "Best for"
+  options:
+    - name: "Ahy Consulting"
+      url: "https://www.ahyconsulting.com/"
+      ours: true
+      values:
+        - "All of it"
+        - "Email, offers and bundles you control"
+        - "Connected through integrations with your ERP and inventory systems"
+        - "We build it; you run the brand"
+        - "Brands selling on marketplaces that want their own channel"
+    - name: "Marketplaces only"
+      url: "https://sell.amazon.in/fees-and-pricing/fee-schedule"
+      values:
+        - "Almost none"
+        - "On the marketplace's rules"
+        - "Each marketplace on its own"
+        - "Low, until the rules change"
+        - "Testing demand for a new product"
+    - name: "Shopify on your own"
+      url: "https://www.shopify.com/in/pricing"
+      values:
+        - "All of it"
+        - "Yes, with Shopify's tools and apps"
+        - "Through apps you choose and configure"
+        - "You set up and run it"
+        - "New brands with a small catalogue"
+    - name: "A freelancer from a marketplace such as Upwork"
+      url: "https://www.upwork.com/"
+      values:
+        - "All of it"
+        - "Depends on the build"
+        - "Depends on the person"
+        - "Ends with the contract"
+        - "A first version on a tight budget"
+  sources:
+    - label: "Amazon India fee schedule"
+      url: "https://sell.amazon.in/fees-and-pricing/fee-schedule"
+    - label: "Shopify India pricing"
+      url: "https://www.shopify.com/in/pricing"
+  checked: 2026-12-04
 ---
 If you sell on Amazon India, this year's fee news looked like a gift. Amazon's seller site now advertises "Zero Referral Fees on products under ₹1,000", which it says covers more than 12.5 crore products across 1,800+ categories. Meesho has built its seller pitch on zero commission for years.
 

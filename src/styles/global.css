@@ -189,6 +189,8 @@ figcaption { font-size: 0.95rem; color: var(--muted); margin-top: 0.5rem; }
 
 /* Comparison: stacked cards on phones, a table from tablet width up */
 .disclosure { font-size: 0.95rem; color: var(--muted); border-left: 4px solid var(--line); padding-left: 0.75rem; margin: 0 0 1rem; }
+.compare-answer { font-size: 1.125rem; border-left: 4px solid var(--brand); padding-left: 1rem; }
+.compare-sources { font-size: 0.9rem; }
 .compare-cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
 .compare-card { border: 1px solid var(--line); padding: 1rem; }
 .compare-card.ours { border: 3px solid var(--brand); background: var(--brand-soft); }

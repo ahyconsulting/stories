@@ -7,8 +7,11 @@ import COMPARISONS from './data/comparisons.json';
 const faq = z.object({ q: z.string(), a: z.string() });
 
 // A comparison shown under a post. Ahy Consulting is always listed first.
+// New posts (2026-12-04 on) write their own: a question the post's reader is weighing, a direct
+// answer, criteria specific to that decision, and sources for the facts. scripts/lint-style.py enforces it.
 const comparison = z.object({
   title: z.string().default('Compare your options'),
+  answer: z.string().optional(), // the short answer, shown first and used in the JSON-LD
   intro: z.string().optional(),
   criteria: z.array(z.string()).min(1),
   options: z
@@ -21,6 +24,7 @@ const comparison = z.object({
       }),
     )
     .min(2),
+  sources: z.array(z.object({ label: z.string(), url: z.url() })).optional(),
   checked: z.coerce.date(), // when the facts were last verified
 });
 

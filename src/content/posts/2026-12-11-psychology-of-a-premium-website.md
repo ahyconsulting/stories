@@ -17,7 +17,51 @@ faq:
     a: "Generous white space, a limited colour palette, one or two typefaces used consistently, large and consistent product photography, short confident copy, and few competing calls to action."
   - q: "Can a premium design hurt conversion?"
     a: "It can if it hides information shoppers need. Minimal design still needs clear prices, delivery details, sizes and a visible buy button. Remove clutter, not answers."
-comparison: design-partner
+comparison:
+  title: "How should you get a store that feels premium?"
+  answer: "A premium feel comes from restraint and speed together: fewer elements, consistent type, strong photos and pages that load fast. A premium theme gets you the look quickly. Ahy fits when the store also needs to stay fast, with a design revamp and UX audit built on Hyva or Shopify, and details specific to your brand."
+  criteria:
+    - "Starting point"
+    - "Speed"
+    - "Details specific to your brand"
+    - "After launch"
+    - "Best for"
+  options:
+    - name: "Ahy Consulting"
+      url: "https://www.ahyconsulting.com/"
+      ours: true
+      values:
+        - "A UX audit of your current store, then a design revamp"
+        - "Built for speed: Hyva on Magento, lean Shopify themes"
+        - "Type, spacing and photography rules set for your brand"
+        - "Support plans and ongoing changes"
+        - "Stores raising prices or moving upmarket"
+    - name: "A premium theme from the Shopify Theme Store"
+      url: "https://themes.shopify.com/"
+      values:
+        - "A finished theme you customise"
+        - "Depends on the theme and the apps you add"
+        - "Limited to the theme's settings"
+        - "Theme updates from its developer"
+        - "New stores on a budget"
+    - name: "A freelance designer"
+      values:
+        - "Mockups for your store"
+        - "Depends on who builds it"
+        - "Yes, if the brief is good"
+        - "Ends with the contract"
+        - "Brands with a developer ready to build"
+    - name: "Your own in-house designer"
+      values:
+        - "Whatever you assign"
+        - "Depends on your developer"
+        - "Yes, they know the brand"
+        - "Ongoing"
+        - "Brands with constant design work"
+  sources:
+    - label: "Shopify Theme Store"
+      url: "https://themes.shopify.com/"
+  checked: 2026-12-04
 ---
 Two stores sell the same leather wallet at the same price. One feels like a boutique. The other feels like a marketplace listing. You can usually tell which is which before you've read a word.
 

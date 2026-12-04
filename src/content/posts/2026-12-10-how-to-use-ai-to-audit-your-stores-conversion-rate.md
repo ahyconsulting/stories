@@ -17,7 +17,50 @@ faq:
     a: "A funnel report from your analytics (sessions, product views, add to cart, checkout started, orders, by device), screenshots of your home, category, product, cart and checkout pages on mobile and desktop, and your delivery and returns policy."
   - q: "Is it safe to paste my store data into an AI tool?"
     a: "Aggregate numbers and screenshots of public pages are generally fine. Don't paste customer names, emails, addresses or order details. Check your AI tool's data settings and your obligations under privacy laws like India's DPDP Act."
-comparison: growth-partner
+comparison:
+  title: "Should you run an AI conversion audit yourself or have someone run it?"
+  answer: "Run it yourself if you have a few hours, access to your analytics and the discipline to check every finding. Have Ahy run it when you want the findings checked against your data and the changes built and tested on your store. An AI assistant on its own will miss what it doesn't know: your customers, margins and past tests."
+  criteria:
+    - "Inputs"
+    - "Who checks the AI's claims"
+    - "Turns findings into tests"
+    - "Your time"
+    - "Best for"
+  options:
+    - name: "Ahy Consulting"
+      url: "https://www.ahyconsulting.com/"
+      ours: true
+      values:
+        - "Your analytics exports, screenshots and past tests"
+        - "We do, against your data, before anything reaches you"
+        - "Yes, built and tested on Magento, Shopify or WooCommerce"
+        - "A kickoff call and a review"
+        - "Stores that want the audit done and acted on"
+    - name: "You with an AI assistant, using this method"
+      values:
+        - "What you collect"
+        - "You"
+        - "You plan the tests; your developer builds them"
+        - "A few hours a week"
+        - "Owners with time and analytics access"
+    - name: "An AI assistant without checks"
+      values:
+        - "Whatever you paste in"
+        - "Nobody"
+        - "No"
+        - "Minutes"
+        - "Nobody; unchecked findings are often wrong"
+    - name: "A freelance CRO specialist"
+      values:
+        - "Your analytics and their own tools"
+        - "They do"
+        - "Usually recommendations for your developer"
+        - "Briefing and reviews"
+        - "Stores with enough traffic for A/B tests"
+  sources:
+    - label: "Google Analytics help: funnel exploration"
+      url: "https://support.google.com/analytics/answer/9327974"
+  checked: 2026-12-04
 ---
 Your team has looked at your product page so often that nobody sees it any more. They don't notice the delivery cost hidden two taps down, or the "Add to cart" button that drops below the fold on a small phone. An AI assistant hasn't seen any of it before, and that's the main reason it's useful here.
 

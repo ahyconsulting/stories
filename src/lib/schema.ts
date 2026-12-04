@@ -65,5 +65,18 @@ export function postGraph(post: Post, path: string, cats: string[] = postCategor
       mainEntity: post.data.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })),
     });
   }
+  const c = post.data.comparison;
+  if (c && c.answer) {
+    // Plain ItemList: one entry per option, each criterion spelled out, so answer engines can quote a row.
+    const opts = [...c.options].sort((a, b) => Number(b.ours) - Number(a.ours));
+    graph.push({
+      '@type': 'ItemList', '@id': url + '#compare', name: c.title, description: c.answer,
+      isPartOf: { '@id': url + '#article' }, numberOfItems: opts.length,
+      itemListElement: opts.map((o, i) => ({
+        '@type': 'ListItem', position: i + 1, name: o.name, ...(o.url && { url: o.url }),
+        description: c.criteria.map((k, j) => `${k}: ${o.values[j] ?? 'n/a'}`).join('. '),
+      })),
+    });
+  }
   return graph;
 }

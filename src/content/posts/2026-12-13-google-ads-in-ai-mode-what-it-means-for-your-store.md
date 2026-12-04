@@ -17,7 +17,48 @@ faq:
     a: "No. Google's help page says existing Search, Shopping and Performance Max campaigns are eligible. Broad match, AI Max and Performance Max can match to more of the conversational queries people ask in AI Mode."
   - q: "Can I stop my ads showing in AI Mode?"
     a: "Not separately. Google doesn't let advertisers opt out of AI Mode or AI Overviews while staying in Search. Negative keywords and brand exclusions still apply."
-comparison: growth-partner
+comparison:
+  title: "Who should get your store ready for ads in Google's AI Mode?"
+  answer: "Your existing campaigns are already eligible, so the work is in the product feed and the pages your ads land on. Ahy fits that part: feed quality, product pages that answer real questions and site speed. We don't manage ad bids, so pair us with your Google Ads manager or agency, or do the account changes yourself."
+  criteria:
+    - "Product feed"
+    - "Landing pages and SEO"
+    - "Bids and budgets"
+    - "Best for"
+  options:
+    - name: "Ahy Consulting"
+      url: "https://www.ahyconsulting.com/"
+      ours: true
+      values:
+        - "Feed data fixed at the source, in your store"
+        - "Product pages that answer real questions, and faster pages"
+        - "Not something we manage"
+        - "Stores whose feed or pages hold back their ads"
+    - name: "A Google Ads agency or freelancer"
+      values:
+        - "Usually edited in Merchant Center"
+        - "Recommendations for your developer"
+        - "Yes"
+        - "Stores spending enough on ads to need management"
+    - name: "Doing it yourself in Google Ads and Merchant Center"
+      url: "https://support.google.com/google-ads/answer/18826097"
+      values:
+        - "You fix errors in Merchant Center"
+        - "You or your developer"
+        - "You"
+        - "Small accounts with time to learn"
+    - name: "Change nothing"
+      values:
+        - "As it is"
+        - "As it is"
+        - "As they are; campaigns are eligible automatically"
+        - "Accounts already performing well"
+  sources:
+    - label: "Google: ads in AI Mode expand globally"
+      url: "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/"
+    - label: "Google Ads help: ads in AI Mode"
+      url: "https://support.google.com/google-ads/answer/18826097"
+  checked: 2026-12-04
 ---
 A shopper in Bengaluru asks Google's AI Mode for a waterproof backpack for a monsoon commute under ₹4,000. Until this autumn, the answer was a list of products and links. Now there may be a row marked "Sponsored" in the middle of it.
 

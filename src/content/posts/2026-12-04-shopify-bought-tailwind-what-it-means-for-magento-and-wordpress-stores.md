@@ -18,7 +18,52 @@ faq:
     a: "Tailwind Labs says nothing changes with Tailwind CSS or its other open-source projects and that everything will always be MIT-licensed. Even if that changed later, the MIT licence lets anyone keep using and forking the existing code."
   - q: "Does my Magento store on Hyvä need changes because of this?"
     a: "No. Hyvä themes are built on Tailwind CSS, which stays MIT-licensed and maintained. Keep your build pinned to a tested Tailwind version and upgrade on your own schedule."
-comparison: build-partner
+comparison:
+  title: "Your store uses Tailwind CSS. What should you do after the Shopify deal?"
+  answer: "Nothing urgent: Tailwind CSS stays MIT-licensed, so your site keeps working. Pin your Tailwind version and list any paid Tailwind Plus components you depend on. Ahy is the right call if you run Magento on Hyva or a custom WordPress theme and want that check done properly; a site with one developer who knows the build can do it in-house."
+  criteria:
+    - "What you do now"
+    - "Effort"
+    - "Finds paid Tailwind Plus dependencies"
+    - "Covers Magento on Hyva"
+    - "Best for"
+  options:
+    - name: "Ahy Consulting"
+      url: "https://www.ahyconsulting.com/"
+      ours: true
+      values:
+        - "Audit where Tailwind and Tailwind Plus are used across the theme and plugins, pin versions, plan upgrades"
+        - "A short review, then normal maintenance"
+        - "Yes, listed with what replaces each one if needed"
+        - "Yes, we build Magento storefronts on Hyva, which is built on Tailwind"
+        - "Magento (Hyva) and WordPress stores with a custom theme"
+    - name: "Your own developer"
+      values:
+        - "Pin Tailwind in package.json and follow the release notes"
+        - "An hour or two if one person knows the build"
+        - "Only if they know where each component came from"
+        - "Yes, if they know Hyva's build setup"
+        - "Small sites with one maintainer"
+    - name: "Wait and see"
+      values:
+        - "Nothing; the MIT licence keeps existing code usable"
+        - "None"
+        - "No"
+        - "No"
+        - "Sites that don't use Tailwind Plus"
+    - name: "Rebuild without Tailwind"
+      values:
+        - "Rewrite the styles in plain CSS or another framework"
+        - "A full frontend rewrite"
+        - "Not needed"
+        - "Means leaving Hyva's standard stack"
+        - "Almost nobody; the licence already protects you"
+  sources:
+    - label: "Tailwind Labs: Tailwind is joining Shopify"
+      url: "https://tailwindcss.com/blog/tailwind-is-joining-shopify"
+    - label: "Hyva Themes"
+      url: "https://www.hyva.io/"
+  checked: 2026-12-04
 ---
 If your Magento store runs on Hyvä, September's news probably raised a question you didn't expect to ask: does my shop now depend on Shopify? Hyvä is built on Tailwind CSS, and the company behind Tailwind had just announced it was joining Shopify.
 

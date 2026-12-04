@@ -86,11 +86,34 @@ def check(path):
     return errors, warnings
 
 
+def check_comparison(path):
+    """New posts need their own comparison: inline (not a shared key), with a short answer,
+    at least 3 options, Ahy marked ours, sources and a checked date."""
+    text = open(path, encoding="utf-8").read()
+    fm = text.split("---", 2)[1] if text.startswith("---") else ""
+    m = re.search(r"^comparison:(.*)$", fm, re.M)
+    if not m:
+        return ["no comparison"]
+    if m[1].strip():
+        return [f"comparison uses the shared set \"{m[1].strip()}\"; new posts write their own"]
+    block = re.split(r"^\S", fm[m.end():], maxsplit=1, flags=re.M)[0]
+    errs = []
+    for key in ("title", "answer", "criteria", "options", "sources", "checked"):
+        if not re.search(rf"^\s+{key}:", block, re.M):
+            errs.append(f"comparison has no {key}")
+    if len(re.findall(r"^\s+- name:", block, re.M)) < 3:
+        errs.append("comparison needs at least 3 options")
+    if not re.search(r"^\s+ours: true", block, re.M):
+        errs.append("comparison has no option marked ours: true")
+    return errs
+
+
 def main():
     files = files_to_check(sys.argv[1:])
     failed = False
     for f in files:
         errors, warnings = check(f)
+        errors += [(0, "comparison: " + e) for e in check_comparison(f)]
         for n, msg in errors:
             print(f"ERROR {f}:{n} {msg}")
         for n, msg in warnings:

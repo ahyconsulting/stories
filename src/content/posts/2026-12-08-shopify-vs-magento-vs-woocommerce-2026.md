@@ -17,7 +17,55 @@ faq:
     a: "For large catalogues, multiple storefronts, B2B pricing and complex rules, yes. For a small or simple store, Magento usually costs more to build and run than the business needs."
   - q: "Can I move from one platform to another later?"
     a: "Yes. Products, customers and orders can be migrated between all three. The expensive part is rebuilding the theme, integrations and custom features, and keeping old URLs working so you don't lose search traffic."
-comparison: build-partner
+comparison:
+  title: "Who should help you choose and build on Shopify, WooCommerce or Magento?"
+  answer: "Pick someone who builds on all three, so the advice isn't tied to the one platform they sell. Ahy builds on Shopify, WooCommerce and Magento and handles replatforming, so it fits stores unsure which platform fits or outgrowing the one they have. If you've already chosen Shopify and the catalogue is simple, Shopify's own tools get you live fastest."
+  criteria:
+    - "Platforms"
+    - "Whose interest the platform advice serves"
+    - "Moving from another platform"
+    - "After launch"
+    - "Best for"
+  options:
+    - name: "Ahy Consulting"
+      url: "https://www.ahyconsulting.com/"
+      ours: true
+      values:
+        - "Shopify, WooCommerce, Magento (Adobe Commerce), plus WordPress"
+        - "Yours: we build on all three"
+        - "Replatforming that keeps the features you rely on"
+        - "Support plans; integrations with ERP, BI and analytics"
+        - "Stores choosing a platform or outgrowing the one they have"
+    - name: "A Shopify-only partner agency"
+      url: "https://www.shopify.com/partners/directory"
+      values:
+        - "Shopify"
+        - "Shopify, the platform they work on"
+        - "Moves into Shopify"
+        - "Shopify theme and app work"
+        - "Stores already decided on Shopify"
+    - name: "Shopify on your own"
+      url: "https://www.shopify.com/pricing"
+      values:
+        - "Shopify"
+        - "Shopify's"
+        - "Shopify's import tools for products and customers"
+        - "Shopify's own support"
+        - "Simple catalogues that need to launch fast"
+    - name: "A freelancer from a marketplace such as Upwork"
+      url: "https://www.upwork.com/"
+      values:
+        - "Whatever they know"
+        - "Usually the platform they know"
+        - "Depends on the person"
+        - "Ends with the contract unless you agree more"
+        - "Defined tasks on an existing store"
+  sources:
+    - label: "Shopify pricing"
+      url: "https://www.shopify.com/pricing"
+    - label: "Shopify Partner Directory"
+      url: "https://www.shopify.com/partners/directory"
+  checked: 2026-12-04
 ---
 Most store owners who ask us "Shopify, Magento or WooCommerce?" have already read five comparison tables. They all list features. The decision usually comes down to a different question: who will run this store every day, and how much will they need to change?
 

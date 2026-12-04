@@ -23,6 +23,11 @@ schedules and publishes 7 posts (one a day) on stories.ahyconsulting.com. Set up
    sources, writes posts (writing-voice + humanizer, house style), dates them into the 7 days after the newest
    post, and writes `_editorial/runs/<date>.md`, `_editorial/learnings.md` and `_editorial/backlog.md`.
    It has no git access and no MCP connectors; budget cap `WEEKLY_BUDGET_USD` (default 25).
+   Each post gets its own comparison (question, short answer, criteria for that decision, Ahy plus real
+   alternatives, sources). Ahy's row may only use claims listed in `_editorial/ahy-strengths.md`.
+   `lint:style` fails a post dated 2026-12-04 or later that uses a shared comparison key or lacks an
+   answer, sources, 3+ options or an option marked `ours`. The page shows the short answer first and adds
+   an ItemList to the JSON-LD so answer engines can quote a row.
 3. `weekly.sh` re-checks: new posts only, none dated before tomorrow, no other files changed, then
    `lint:style`, `build`, `check:urls`. Only then it commits the new posts and pushes to master. The daily
    14:05 UTC deploy publishes each post on its date.

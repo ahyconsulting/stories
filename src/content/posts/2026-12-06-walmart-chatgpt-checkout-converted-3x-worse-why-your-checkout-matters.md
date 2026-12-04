@@ -17,7 +17,52 @@ faq:
     a: "Make your products easy for AI assistants to find and describe, and send those visitors to a checkout you control. Walmart's results suggest shoppers still prefer a full basket and a checkout they recognise."
   - q: "What makes a checkout convert better?"
     a: "Speed, few steps, guest checkout, clear delivery costs and dates, and familiar payment options. Most abandoned carts come from surprise costs, forced account creation and slow or confusing forms."
-comparison: magento-partner
+comparison:
+  title: "Should you sell through AI chat checkouts or fix your own checkout first?"
+  answer: "Fix your own checkout first. Walmart found shoppers sent to its website converted three times better than those buying inside ChatGPT. Ahy fits stores on Magento, Shopify or WooCommerce whose checkout loses people they have already won; AI chat checkouts are worth a test only for simple, single-item products."
+  criteria:
+    - "Where the shopper pays"
+    - "Multi-item basket"
+    - "What Walmart's numbers showed"
+    - "Work for you"
+    - "Best for"
+  options:
+    - name: "Ahy Consulting: fix your own checkout"
+      url: "https://www.ahyconsulting.com/"
+      ours: true
+      values:
+        - "On your website"
+        - "Yes"
+        - "Click-through to the website converted 3x better than in-chat"
+        - "Checkout review against your funnel data, then fixes on Magento, Shopify or WooCommerce"
+        - "Stores whose checkout loses shoppers at the last steps"
+    - name: "ChatGPT Instant Checkout"
+      values:
+        - "Inside ChatGPT"
+        - "Single items when Walmart tested it"
+        - "Converted at a third of the website's rate"
+        - "Product feed setup"
+        - "Testing reach with simple, single-item products"
+    - name: "Your own assistant inside ChatGPT"
+      values:
+        - "In your assistant, with your basket"
+        - "Yes"
+        - "Walmart's next step; no public numbers yet"
+        - "An app to build and maintain"
+        - "Large retailers with their own tech team"
+    - name: "Leave things as they are"
+      values:
+        - "On your website"
+        - "Yes"
+        - "Not applicable"
+        - "None"
+        - "Stores already converting above their industry benchmark"
+  sources:
+    - label: "WIRED: Walmart and OpenAI's agentic shopping deal"
+      url: "https://www.wired.com/story/ai-lab-walmart-openai-shaking-up-agentic-shopping-deal/"
+    - label: "PPC Land: Walmart's ChatGPT checkout"
+      url: "https://ppc.land/walmarts-chatgpt-checkout-flopped-heres-what-comes-next/"
+  checked: 2026-12-04
 ---
 Walmart had about 200,000 products available to buy without leaving ChatGPT. No website, no cart page, no checkout form. On paper, that should have been the easiest purchase ever designed.
 

@@ -17,7 +17,54 @@ faq:
     a: "In the 2026 benchmark, median mobile conversion was slightly higher than desktop. Mobile checkouts with saved wallets like Apple Pay and Google Pay have become fast. If your mobile rate is much lower than desktop, check mobile page speed and checkout first."
   - q: "How is ecommerce conversion rate calculated?"
     a: "Orders divided by sessions, for the same period, usually shown as a percentage. 140 orders from 10,000 sessions is a 1.4% conversion rate. Check whether your analytics counts sessions or users, because the two give different numbers."
-comparison: growth-partner
+comparison:
+  title: "Your conversion rate is below the benchmark. Who should find out why?"
+  answer: "Start by comparing against stores in your own industry and device mix. If you are still below the median, someone needs to look at the funnel data and the site together. Ahy fits when the cause is likely the website itself, speed, product pages or checkout, and you want it fixed as well as reported. GA4 alone is enough to find where people drop off."
+  criteria:
+    - "What they look at"
+    - "What you get"
+    - "Fixes the site"
+    - "Cost"
+    - "Best for"
+  options:
+    - name: "Ahy Consulting"
+      url: "https://www.ahyconsulting.com/"
+      ours: true
+      values:
+        - "Your funnel data and the site: speed, product pages, checkout, forms"
+        - "Findings tied to evidence, then changes and tests"
+        - "Yes, on Magento, Shopify or WooCommerce"
+        - "Quoted per project, with the estimate broken down"
+        - "Stores below the median for their industry"
+    - name: "Littledata's benchmark"
+      url: "https://www.littledata.io/ecommerce-conversion-rate"
+      values:
+        - "Shopify stores' conversion rates by industry and device"
+        - "Where your number sits"
+        - "No"
+        - "Benchmark page is free to read"
+        - "Knowing where you stand"
+    - name: "Google Analytics 4 on your own"
+      url: "https://support.google.com/analytics/answer/9327974"
+      values:
+        - "Funnel explorations in GA4"
+        - "The step where people drop off"
+        - "No"
+        - "Free"
+        - "Owners comfortable in GA4"
+    - name: "A freelance CRO specialist"
+      values:
+        - "Pages and A/B tests"
+        - "Test results and recommendations"
+        - "Usually through your developer"
+        - "Agreed per contract"
+        - "Stores with enough traffic to run A/B tests"
+  sources:
+    - label: "Littledata: ecommerce conversion rate benchmarks"
+      url: "https://www.littledata.io/ecommerce-conversion-rate"
+    - label: "Google Analytics help: funnel exploration"
+      url: "https://support.google.com/analytics/answer/9327974"
+  checked: 2026-12-04
 methodology: "Figures are from Littledata's public benchmark (littledata.io), generated 2 December 2026 from 458 Shopify stores that send data to Google Analytics 4, over 90 days from 31 August to 28 November 2026. Stores needed at least 1,000 sessions and 90 purchases to be included."
 ---
 A store owner tells you their conversion rate is 1.5%. Is that bad?

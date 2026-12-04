@@ -34,8 +34,16 @@ topic and take the next one.
   clearly labelled hypothetical.
 - Describe Ahy Consulting as a commerce and AI systems partner, never a design or development agency.
 - Front matter like the model posts: title, author: harpreet, categories, tags, description (160 chars max),
-  summary, key_points, faq (3), comparison (one of build-partner, magento-partner, design-partner,
-  growth-partner), methodology when the post uses data, share_caption (1 to 2 sentences).
+  summary, key_points, faq (3), comparison (see below), methodology when the post uses data,
+  share_caption (1 to 2 sentences).
+- Comparison: write one for this post only. Never use the shared keys (build-partner and the rest are for
+  old posts; lint fails on them). Read `_editorial/ahy-strengths.md` first and follow its rules. Shape:
+  `title` (the question this post's reader is weighing, in their words), `answer` (1 to 2 sentences: the
+  direct answer, when Ahy is the right choice and when it isn't), `criteria` (4 to 6, specific to the
+  decision), `options` (3 to 5; Ahy Consulting first with `ours: true` and only verified strengths; the
+  others are real alternatives such as named tools, doing it yourself, a freelancer or doing nothing),
+  `sources` (label and url for every fact about another option) and `checked` (today). Use the
+  2026-12-07 EmDash post as the model. Be fair: if Ahy wins every row, rewrite it.
 - Link 1 to 3 older posts where they help. End with the same Calendly line the other posts use.
 
 ## 5. Schedule
