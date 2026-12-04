@@ -54,6 +54,7 @@ const posts = defineCollection({
     summary: z.string().optional(),
     key_points: z.array(z.string()).optional(),
     methodology: z.string().optional(),
+    share_caption: z.string().optional(), // LinkedIn caption; defaults to the description
     faq: z.array(faq).optional(),
     comparison: comparisonRef.optional(),
     changes: z.array(z.object({ date: z.coerce.date(), note: z.string() })).optional(),

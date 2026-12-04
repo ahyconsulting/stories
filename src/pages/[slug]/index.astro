@@ -3,13 +3,14 @@ import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Comparison from '../../components/Comparison.astro';
 import Feedback from '../../components/Feedback.astro';
+import Share from '../../components/Share.astro';
 import {
   allPosts, listedPosts, postUrl, postDate, postUpdated, postDescription, formatDate, isoDate,
   readingMinutes, imageUrl, postCategories, categoryName, type Post,
 } from '../../lib/posts';
 import { postGraph } from '../../lib/schema';
 import { dimensions } from '../../lib/images.mjs';
-import { getAuthor, ORG } from '../../site';
+import { getAuthor, ORG, SITE } from '../../site';
 
 export async function getStaticPaths() {
   const posts = await allPosts();
@@ -50,11 +51,12 @@ const related = [
 
 const cta = d.cta ?? {
   title: 'Need help with your website or store?',
-  text: 'Ahy Consulting designs, builds and improves eCommerce and business websites.',
+  text: 'Ahy Consulting is a commerce and AI systems partner. We plan, build and improve the platforms businesses sell on.',
   url: ORG.contactUrl,
   label: 'Talk to Ahy Consulting',
 };
 const initial = author.name.charAt(0);
+const share = { url: SITE.url + encodeURI(path), title: d.title.trim(), caption: d.share_caption ?? postDescription(post) };
 ---
 <Base
   title={d.title.trim()}
@@ -85,6 +87,7 @@ const initial = author.name.charAt(0);
         <div><dt>Reading time</dt><dd>{readingMinutes(post)} {readingMinutes(post) === 1 ? "minute" : "minutes"}</dd></div>
       </dl>
     </div>
+    <Share {...share} where="top" />
 
     {(d.summary || d.key_points) && (
       <section class="summary" id="summary" aria-labelledby="summary-h">
@@ -143,6 +146,8 @@ const initial = author.name.charAt(0);
             </ul>
           </section>
         )}
+
+        <Share {...share} where="end" />
 
         <section class="post-section author-box" aria-label="About the author" data-pagefind-ignore>
           <div class="avatar" aria-hidden="true">{initial}</div>

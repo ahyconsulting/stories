@@ -1,0 +1,35 @@
+---
+// Copy the post's link, or open LinkedIn with a post already written: caption, title and link.
+// LinkedIn builds the link preview card itself from the page's og: tags (title, description, image).
+// The prefilled text is also copied to the clipboard, in case LinkedIn opens with an empty box.
+interface Props { url: string; title: string; caption: string; where: string }
+const { url, title, caption, where } = Astro.props;
+const text = `${caption}\n\n${title}\n${url}`;
+const linkedin = `https://www.linkedin.com/feed/?shareActive=true&text=${encodeURIComponent(text)}`;
+---
+<div class="share" data-share data-url={url} data-text={text} data-pagefind-ignore>
+  <span class="share-label" id={`share-${where}`}>Share this article</span>
+  <ul aria-labelledby={`share-${where}`}>
+    <li><button type="button" class="share-btn" data-copy-link hidden>Copy link</button></li>
+    <li><a class="share-btn" href={linkedin} target="_blank" rel="noopener" data-linkedin>Share on LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+  </ul>
+  <p class="share-status" role="status" aria-live="polite"></p>
+</div>
+
+<script>
+  const copy = async (text: string) => {
+    try { await navigator.clipboard.writeText(text); return true; } catch { return false; }
+  };
+  for (const box of document.querySelectorAll<HTMLElement>('[data-share]')) {
+    const status = box.querySelector<HTMLElement>('.share-status')!;
+    const say = (msg: string) => { status.textContent = msg; setTimeout(() => (status.textContent = ''), 6000); };
+    const btn = box.querySelector<HTMLButtonElement>('[data-copy-link]')!;
+    if (navigator.clipboard) btn.hidden = false;
+    btn.addEventListener('click', async () => {
+      say((await copy(box.dataset.url!)) ? 'Link copied.' : 'Copy failed. Copy the address from your browser bar.');
+    });
+    box.querySelector('[data-linkedin]')!.addEventListener('click', async () => {
+      if (await copy(box.dataset.text!)) say('Caption copied too. If LinkedIn opens with an empty box, paste it in.');
+    });
+  }
+</script>
