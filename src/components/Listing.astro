@@ -14,11 +14,6 @@ const title = current === 1 ? SITE.title : `All stories, page ${current}`;
     <>
       <h1>Stories by Ahy Consulting</h1>
       <p class="lede">{SITE.description}</p>
-      <form class="header-search" action="/search/" method="get" role="search">
-        <label class="visually-hidden" for="q">Search articles</label>
-        <input id="q" name="q" type="search" placeholder="Search articles" />
-        <button type="submit">Search</button>
-      </form>
       {featured.length > 0 && (
         <section aria-labelledby="featured">
           <h2 class="section-title" id="featured">Featured</h2>

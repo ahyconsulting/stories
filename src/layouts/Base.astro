@@ -65,9 +65,13 @@ const prod = import.meta.env.PROD;
       <a class="brand" href="/">Stories <span>by Ahy Consulting</span></a>
       <nav class="site-nav" aria-label="Main">
         <a href="/categories">Topics</a>
-        <a href="/search/">Search</a>
         <a class="nav-optional" href="/about">About</a>
       </nav>
+      <form class="site-search" action="/search/" method="get" role="search">
+        <label class="visually-hidden" for="site-q">Search articles</label>
+        <input id="site-q" name="q" type="search" placeholder="Search articles" autocomplete="off" />
+        <button type="submit">Search</button>
+      </form>
     </div>
   </header>
   <main id="main" class="wrap">

@@ -7,12 +7,14 @@ import Base from '../../layouts/Base.astro';
   <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
   <div class="search-page"><div id="search"></div></div>
   <noscript><p>Search needs JavaScript. You can <a href="/categories">browse by topic</a> instead.</p></noscript>
-  <script is:inline src="/pagefind/pagefind-ui.js"></script>
-  <script is:inline>
-    window.addEventListener('DOMContentLoaded', () => {
+  <script is:inline data-cfasync="false" src="/pagefind/pagefind-ui.js"></script>
+  <script is:inline data-cfasync="false">
+    // Runs whether or not DOMContentLoaded has already fired (Cloudflare Rocket Loader delays scripts until after it).
+    (function start() {
+      if (typeof PagefindUI === 'undefined') return setTimeout(start, 50);
       const ui = new PagefindUI({ element: '#search', showSubResults: true, showImages: false, resetStyles: false, autofocus: true });
       const q = new URLSearchParams(location.search).get('q');
-      if (q) ui.triggerSearch(q);
-    });
+      if (q) { ui.triggerSearch(q); const h = document.getElementById('site-q'); if (h) h.value = q; }
+    })();
   </script>
 </Base>
