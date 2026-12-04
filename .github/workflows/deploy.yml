@@ -1,10 +1,14 @@
-# Builds the Astro site and deploys it to GitHub Pages on every push to master.
+# Builds the Astro site and deploys it to GitHub Pages on every push to master,
+# and daily at 14:05 UTC (9:05am US Eastern in winter) to publish scheduled posts.
+# Posts dated in the future stay hidden until 14:00 UTC on their date (src/lib/posts.ts).
 # Repo setting required once: Settings → Pages → Build and deployment → Source: "GitHub Actions".
 name: Deploy to GitHub Pages
 
 on:
   push:
     branches: [master]
+  schedule:
+    - cron: '5 14 * * *'
   workflow_dispatch:
 
 permissions:
@@ -26,6 +30,8 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
+      - name: House style check for new posts
+        run: npm run lint:style
       - run: npm run build
       - name: Check every legacy URL still resolves
         run: npm run check:urls

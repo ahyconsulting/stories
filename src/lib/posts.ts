@@ -8,9 +8,23 @@ export const postUrl = (p: Post) => `/${p.id}/`;
 export const postDate = (p: Post) => p.data.date ?? parseFilename(p.filePath!).date;
 export const postUpdated = (p: Post) => p.data.updated ?? postDate(p);
 
-/** Every built post (drafts excluded), newest first. */
+/**
+ * Scheduled publishing: a post dated in the future stays out of the build until
+ * PUBLISH_HOUR_UTC on its date. 14:00 UTC is 9am US Eastern in winter (10am in summer).
+ * The deploy workflow rebuilds the site daily just after this hour.
+ */
+export const PUBLISH_HOUR_UTC = 14;
+export function publishAt(p: Post): Date {
+  const d = postDate(p);
+  // A date with a time (e.g. `date: 2026-12-04T11:00:00Z`) publishes at that exact time.
+  if (d.getUTCHours() || d.getUTCMinutes()) return d;
+  return new Date(+d + PUBLISH_HOUR_UTC * 3_600_000);
+}
+export const isPublished = (p: Post, now = new Date()) => +publishAt(p) <= +now;
+
+/** Every built post (drafts and scheduled posts excluded), newest first. */
 export async function allPosts(): Promise<Post[]> {
-  const posts = await getCollection('posts', (p) => !p.data.draft);
+  const posts = await getCollection('posts', (p) => !p.data.draft && isPublished(p));
   return posts.sort((a, b) => +postDate(b) - +postDate(a));
 }
 

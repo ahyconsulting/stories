@@ -14,5 +14,7 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
+      - name: House style check for new posts
+        run: npm run lint:style
       - run: npm run build
       - run: npm run check:urls

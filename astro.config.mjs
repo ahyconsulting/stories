@@ -7,6 +7,8 @@ export default defineConfig({
   // "preserve" keeps Jekyll's output shape: about.astro -> /about (about.html), [slug]/index.astro -> /slug/
   build: { format: 'preserve' },
   markdown: {
+    // Keep straight quotes and plain hyphens as written (house style: no curly quotes, no em dashes).
+    smartypants: false,
     rehypePlugins: [rehypeContent],
     shikiConfig: { theme: 'github-light' },
   },

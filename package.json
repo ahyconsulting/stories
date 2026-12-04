@@ -9,7 +9,8 @@
     "dev": "astro dev",
     "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
-    "check:urls": "node scripts/check-urls.mjs"
+    "check:urls": "node scripts/check-urls.mjs",
+    "lint:style": "python3 scripts/lint-style.py"
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.3.10",
