@@ -176,8 +176,8 @@ def main():
         for name, fn in PLATFORMS.items():
             if fn is None:
                 continue
-            if "NEED_LOGIN" in status.get(name, ""):
-                continue  # don't hit a login wall for every query
+            if "NEED_LOGIN" in status.get(name, "") or len(fails.get(name, [])) >= 2:
+                continue  # stop after a login wall or two failures, rather than timing out on every query
             try:
                 found = fn(q)
                 ok[name] = ok.get(name, 0) + 1
