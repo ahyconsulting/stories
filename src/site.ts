@@ -4,7 +4,7 @@ export const SITE = {
   title: 'Stories by Ahy Consulting',
   shortTitle: 'Stories by Ahy',
   description:
-    'Research, case studies and practical guides on eCommerce, web development and design from the team at Ahy Consulting.',
+    'Research, case studies and practical guides on commerce, AI and the platforms businesses sell on, from the team at Ahy Consulting.',
   ga4: 'G-J8KH4MV1YG',
   perPage: 6, // keep 6: the old /page2/ … /page32/ URLs must still exist
   privacyUrl: 'https://www.ahyconsulting.com/privacy-policy',
@@ -19,7 +19,7 @@ export const ORG = {
   email: 'info@ahyconsulting.com',
   contactUrl: 'https://www.ahyconsulting.com/contact',
   description:
-    'Ahy Consulting is an eCommerce and web development and design firm specialising in Magento, WordPress and modern-stack development.',
+    'Ahy Consulting is a commerce and AI systems partner. It plans, builds and improves the commerce platforms and AI systems businesses run on, across Magento, Shopify, WooCommerce and WordPress.',
   sameAs: [
     'https://www.linkedin.com/company/ahyconsulting',
     'https://x.com/ahyconsulting',

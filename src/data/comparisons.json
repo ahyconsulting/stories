@@ -5,7 +5,7 @@
     "criteria": ["Who does the work", "What you manage", "Best for", "After launch"],
     "options": [
       { "name": "Ahy Consulting", "url": "https://www.ahyconsulting.com/", "ours": true,
-        "values": ["Ahy Consulting's design and development team", "Goals, feedback and approvals", "Businesses that want one team responsible for design, build and improvements", "Improvements and fixes from the same team that built it"] },
+        "values": ["Ahy Consulting, as your commerce and AI systems partner", "Goals, feedback and approvals", "Businesses that want one partner responsible for planning, building and improving the platform", "Improvements and fixes from the same team that built it"] },
       { "name": "A freelancer from a marketplace such as Upwork", "url": "https://www.upwork.com/",
         "values": ["Individual freelancers you hire for each job", "Hiring, briefing and coordinating each freelancer", "Small, clearly defined tasks", "Depends on each freelancer's availability"] },
       { "name": "Your own in-house team",
@@ -21,7 +21,7 @@
     "criteria": ["Who does the work", "What you manage", "Best for", "After launch"],
     "options": [
       { "name": "Ahy Consulting", "url": "https://www.ahyconsulting.com/", "ours": true,
-        "values": ["Ahy Consulting's Magento design and development team", "Goals, feedback and approvals", "Stores that want one team for builds, upgrades, performance and fixes", "Support and improvements from the same team"] },
+        "values": ["Ahy Consulting's Magento specialists", "Goals, feedback and approvals", "Stores that want one team for builds, upgrades, performance and fixes", "Support and improvements from the same team"] },
       { "name": "A freelance Magento developer from a marketplace such as Upwork", "url": "https://www.upwork.com/",
         "values": ["An individual developer you hire for each job", "Hiring, briefing, code review and testing", "Small, clearly defined fixes", "Depends on the freelancer's availability"] },
       { "name": "Your own in-house Magento team",
@@ -37,7 +37,7 @@
     "criteria": ["Who does the work", "What you manage", "Best for", "Fits your brand"],
     "options": [
       { "name": "Ahy Consulting", "url": "https://www.ahyconsulting.com/", "ours": true,
-        "values": ["Ahy Consulting's designers, working with the developers who build it", "Goals, feedback and approvals", "Businesses that want a design built for their customers and their brand", "Designed for your brand and customers"] },
+        "values": ["Ahy Consulting's designers, working with the engineers who build it", "Goals, feedback and approvals", "Businesses that want a design built for their customers and their brand", "Designed for your brand and customers"] },
       { "name": "A freelance designer from a marketplace such as Upwork", "url": "https://www.upwork.com/",
         "values": ["An individual designer you hire", "Hiring, briefing, and handing the design to a developer", "A clearly defined design task", "Yes, if you brief it well"] },
       { "name": "A ready-made theme, for example from the WordPress theme directory", "url": "https://wordpress.org/themes/",

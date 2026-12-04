@@ -13,7 +13,7 @@ export async function GET() {
   const rest = posts.filter((p) => !featured.includes(p) && !postCategories(p).some((c) => OFF_TOPIC.includes(c)));
   const text = `# ${SITE.title}
 
-> The blog of ${ORG.name} (${ORG.url}), an eCommerce and web development and design firm specialising in Magento, WordPress, Shopify and modern-stack development. Posts cover eCommerce performance and conversion, platform choice, IT project estimation and pricing, UI/UX and web development.
+> The blog of ${ORG.name} (${ORG.url}), a commerce and AI systems partner working across Magento, Shopify, WooCommerce and WordPress. Posts cover eCommerce performance and conversion, platform choice, IT project estimation and pricing, UI/UX and web development.
 
 - Company site: ${ORG.url}
 - Contact: ${ORG.email}
