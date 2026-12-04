@@ -7,7 +7,24 @@ tags: [ sues, efficiency ]
 image: assets/images/hertzaccenture.jpg
 featured: false
 hidden: false
-
+description: "Hertz sued Accenture for $32m over a website project. The alleged failures: missed deadlines, no responsive design, poor architecture and buggy code."
+summary: "In 2019 Hertz sued Accenture for $32m, saying a website redesign agreed in 2016 was never delivered. Hertz alleged missed deadlines, a site that was not fully responsive, poor architecture and code so buggy it had to be scrapped."
+key_points:
+  - "Hertz alleged repeated missed deadlines and no finished product."
+  - "The front-end code allegedly had security and performance problems and was scrapped."
+  - "Our view: it looks more like a project-management failure than a technology one."
+faq:
+  - q: "Why did Hertz sue Accenture?"
+    a: "Hertz said Accenture failed to deliver a website and apps it was hired to build in 2016, missing deadlines and delivering faulty code. It sued for $32m."
+  - q: "What went wrong in the Hertz website project?"
+    a: "According to Hertz: missed deadlines, a site that was not fully responsive on tablets, no shared code libraries as agreed, and buggy, insecure front-end code."
+  - q: "What can businesses learn from the Hertz and Accenture case?"
+    a: "Even large vendors can fail. Agree clear deliverables, check progress and quality regularly, and treat project management as seriously as the code."
+comparison: build-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison."
 ---
 
 Car Rental Giant Hertz is suing Accenture for $32m for not delivering website design and development services.

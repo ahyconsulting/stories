@@ -6,6 +6,24 @@ categories: [tech, web, UI/UX, typography]
 image: assets/images/typo-thumbnail.png
 featured: false
 hidden: false
+description: "Typography do's and don'ts: skip drop shadows, keep contrast, use two fonts at most, avoid Comic Sans and add line spacing."
+summary: "Good typography is readable typography. Avoid drop shadows and novelty fonts, keep strong contrast between text and background, use no more than two fonts, and give lines enough spacing."
+key_points:
+  - "Drop shadows behind text look dated and hurt readability."
+  - "Use two fonts at most in one design."
+  - "A typeface is the family; a font is one weight, width and style within it."
+faq:
+  - q: "How many fonts should a website use?"
+    a: "No more than two. More fonts make a design look cluttered."
+  - q: "What is the difference between a typeface and a font?"
+    a: "A typeface is the family, such as Helvetica Neue. A font is one weight, width and style within that family."
+  - q: "Why avoid Comic Sans and novelty fonts?"
+    a: "They distract readers and rarely suit a website or business design. Comic Sans is mainly suited to cartoon speech bubbles."
+comparison: design-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison."
 ---
 
 While designing a brochure, business card or anything related to typography it can have a huge effect on the look of your designs.

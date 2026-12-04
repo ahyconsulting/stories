@@ -7,12 +7,29 @@ tags: [ efficiency, workfromhome ]
 image: assets/images/2020/04/work-from-home-hacks-ahyconsulting.jpg
 featured: false
 hidden: false
-
+description: "Five ways to be productive working from home: a separate workspace, good posture, an early start, planned breaks and fixed hours."
+summary: "To stay productive at home, work away from where you sleep, sit upright, set priorities and start early, take a short break at least every two hours, and keep fixed working hours so you don't drift into overworking."
+key_points:
+  - "Do not work where you sleep; set up a small dedicated workspace."
+  - "The first two hours of the day are usually the most productive."
+  - "A fixed end to the work day keeps you focused."
+faq:
+  - q: "Is it bad to work from your bedroom?"
+    a: "Yes, if you can avoid it. Your brain starts to link the room with work, which can make it harder to sleep. Even a small corner elsewhere helps."
+  - q: "How often should I take breaks when working from home?"
+    a: "Don't work more than two hours without a break. Take five minutes to stand, walk, stretch and drink water."
+  - q: "Why set fixed working hours at home?"
+    a: "Knowing when the day ends keeps you focused. Open-ended hours make you feel you have more time, and you lose the drive to finish."
+comparison: build-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison."
 ---
 
 COVID-19 pandemic has changed a lot of things, including our perspective of what's normal. This might be the beginning of a new normal for all of us. With every state and country enforcing lockdown to curb the spread of this outbreak, many businesses have invoked and enabled working from home for their workforce, wherever they can.
 
-But working from home is not easy. Find out <a href="https://stories.ahyconsulting.com/why-is-working-fromo-home-so-hard/" target="\_blank"> why working from home is so exhausting </a> in this blog post.
+But working from home is not easy. Find out <a href="https://stories.ahyconsulting.com/why-is-working-fromo-home-so-hard/" target="_blank" rel="noopener"> why working from home is so exhausting </a> in this blog post.
 
 Following are 5 simple hacks, that you can implement right away to boost your productivity while working from home.
 
@@ -57,4 +74,4 @@ Do not work continuously for over 2 hours without any break. Take a small 5 min 
 Knowing that you will have to end your work day at a fixed time will make you more focussed and driven to finish your work faster. When we stretch our work hours, we subconsciously get more relaxed. We get a feeling (or rather an illusion) that we got a lot of time. We lose the drive to get the work done faster.
 
 
-These 5 simple tricks will boost your productivity. If you still have trouble focussing, <a href="https://www.linkedin.com/in/ahyharpreet/" target="\_blank">reach out to me on Linkedin</a> and drop me a text, I will help.  
+These 5 simple tricks will boost your productivity. If you still have trouble focussing, <a href="https://www.linkedin.com/in/ahyharpreet/" target="_blank" rel="noopener">reach out to me on Linkedin</a> and drop me a text, I will help.  

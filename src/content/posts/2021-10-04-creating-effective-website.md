@@ -7,152 +7,126 @@ tags: [ outsource, webdesign ]
 image: assets/images/2021/10/pexels-rodnae-productions-7310202.jpg
 featured: false
 hidden: false
-
+description: "Nine principles for creating an effective website: simplicity, purpose, typography, technical SEO, color, images, navigation, calls to action and video."
+summary: "Keep designs simple and follow conventions, serve both business and visitor goals, write clear headings, build for speed and SEO, use color and images deliberately, keep navigation focused, test calls to action and consider video."
+key_points:
+  - "Visitors scan; make the offer clear in seconds."
+  - "Remove navigation on landing pages to reduce distractions."
+  - "Keep testing call-to-action wording and placement."
+faq:
+  - q: "What makes a website effective?"
+    a: "A clear purpose, simple design, readable typography, speed and SEO basics, focused navigation and strong calls to action."
+  - q: "What is the $300 million button?"
+    a: "A case described by Jared Spool where replacing a checkout \"Register\" button with \"Continue\" reportedly increased a retailer's revenue by $300 million in a year."
+comparison: design-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison."
 ---
 
-Websites are the foundation of being a developer.
+Websites are the foundation of a web developer's work. But how do you make one effective?
 
-But the question is, does one produce effective websites?
+#### It's simple
 
-#### It’s simple:
+Build effective websites for your clients and you'll win more clients and can charge more for your web design services.
 
-Create effective websites for your clients and you'll get a lot of clients and be ready to charge a lot for your web style services.
+Most visitors scan rather than read, so a site needs to show what the business does and how it can help within a few seconds.
 
-Most website guests scan websites, therefore it’s necessary to portray what the business will and the way they will facilitate, all at intervals many seconds.
+### The principles we'll cover
 
-### The principles we’re aiming to cowl are:
-
-1. Keep it easy
+1. Keep it simple
 2. Purpose
 3. Typography
 4. Technical
 5. Colors
 6. Images and icons
 7. Navigation
-8. Call-to-actions
+8. Calls to action
 9. Videos
 
-### 01. Keep It easy
-There’s a typical term noted as KISS (Keep It Simple Stupid).
+### 1. Keep it simple
 
-It’s really easy to complicate things and showcase your information or a brand new concept you may have, how we have a tendency to therefore typically forget to virtually keep things easy.
+You may know the acronym KISS: "Keep it simple, stupid".
 
-There’s beauty in simplicity and that we shouldn’t forget that.
+It's easy to overcomplicate things when you want to show off your skills or a new idea. There's beauty in simplicity. Some of the best-performing websites don't have flashy animations or busy designs.
 
-Some of the simplest activity websites out there are those that don’t have all the cool animations and these jumpy styles.
-
-This mental attitude can flow into your overall webpage layout and it'll cause the website guests to activity the specified action.
+This mindset carries into the overall page layout and helps visitors take the action you want.
 
 #### Layout
-As a general rule, you ought to persist with website conventions.
 
-### What are website conventions?
-It’s essentially the foremost accepted or understood method of how things are or ought to be.
+As a general rule, stick to website conventions: the layouts and patterns people already understand. For example, it would be strange to put the mobile hamburger menu in the middle of the page. Visitors expect it at the top left or top right.
 
-For example: it might be weird to own the hamburger menu on mobile within the middle of the page – it ought to air prime|the highest} left or top right and therefore the website traveler expects that.
+For layout, think about five things:
 
-When it involves the layout, you wish to trust five things:
+* the header;
+* the benefit to the customer (how the business can help);
+* the business's services (what it helps with);
+* a call to action (why the customer should work with the business);
+* the footer.
 
-### Header
-The benefit to the client (HOW the business will facilitate them)
-Business services (WHAT the business will facilitate with)
-Call to action (WHY the client ought to work with the business)
-Footer
+### 2. Purpose
 
-### 02. Purpose
-What is the aim of the website?
+What is the website for?
 
-Having a reasonable website suggests that nothing if it doesn’t win the specified outcome for each business and therefore the website traveler.
+A good-looking site means nothing if it doesn't achieve the outcome both the business and the visitor want. As the developer, that's your job.
 
-It’s YOUR job because the developer to accomplish this, otherwise, you’re not doing all of your jobs properly – it’s that straightforward.
-This is wherever you wish to own a ‘split-personality.’
+This is where you need a "split personality":
 
-##### PERSONALITY #1:
+* **Personality 1:** think like a visitor landing on a page to complete a specific task.
+* **Personality 2:** think like the business owner. What is the goal of the site: more sales, more leads?
 
-You need to suppose sort of a website traveler landing on a particular page to accomplish a particular task.
+Whether you're improving an existing site or building a new one, think this way. Every landing page needs to serve both the business's purpose and what the visitor is looking for. If the goal is an immediate purchase, make that clear, and use design choices such as color to support it.
 
-##### PERSONALITY #2:
+### 3. Typography
 
-You need to suppose just like the business owner. what's their goal and what's their purpose for the website? a lot of sales, a lot of leads – what?
+Typography covers your headlines, body text and fonts. Its purpose is communication. What message do you want visitors to take away? The right words in headings and subheadings make a big difference.
 
-Regardless of whether or not you’re up existing shopper websites or making new shopper websites, this is often how you ought to trust it.
-All of your landing pages have to be compelled to be aligned with the specified purpose of the shopper and website traveler in what they’re wanting.
+### 4. Technical
 
-If the aim is to shop for currently, you wish to create it clear, how you furthermore might have to be compelled to trust persuading the website colors exploiting otherwise, you’re solely ticking one among the boxes.
+A website that loads slowly or doesn't rank on Google isn't effective. Design with SEO in mind. The basics:
 
-### 03. Typography
-Typography is your headlines, text, and font.
-The point of typography is you wish to trust communication.
-What variety of messages does one wish to portray to the website visitor?
-Using the proper words in a very main and sub-heading will build a vast distinction.
+* page title;
+* meta description;
+* URL;
+* heading tags.
 
-### 04. Technical
-A website that takes too long to load or doesn’t rank on Google, isn't that effective in my eyes.
-One different technical facet is to style with SEO in mind.
+### 5. Colors
 
-General SEO nuggets to stay in mind:
+There's a reason supermarket sale signs are red or yellow: color influences behavior, and websites are no different. Choose colors that support the action you want visitors to take.
 
-Page Title
-Meta Description
-URL
-Heading Tags
+### 6. Images and icons
 
-### 05.Colors
-There’s a reason why the large sale signs in supermarkets embrace red or yellow to steer you to create an acquisition and it’s no totally different for websites.
-The studies of how color influences outcomes in web style are insane.
+Choose images deliberately. They should be consistent across the site and support its purpose. Stock photo libraries such as Depositphotos are one option.
 
-### 06. Images + Icons
-You need to be intentional once exploitingthe proper pictures on an online page.
-Images ought to be consistent through the website and may complement the aim of the positioning.
+For icons, simple outline styles suit most industries. Use icons to break up text and highlight key points, such as product benefits or steps in a workflow. The Noun Project is a good source.
 
-I like Deposit Photos for pictures. it's a premium, how I realize it worthwhile.
-For icons, typically the easier define styles are best for many industries and niches.
-Icons ought to be accustomed facilitate the division of the text and visualize key points like edges of the merchandise or service and any workflows.
-I like Noun Project for icons and suggest the premium package.
+### 7. Navigation
 
-### 07. Navigation
-As a general rule, there are two ways in which you'll produ a good website navigation:
+There are two common layouts: navigation links to the right of the logo, or a navigation bar below it.
 
-Navigation #1:
+Sometimes it's better to remove navigation entirely, especially on landing pages, because it reduces distractions.
 
-navigation-layout-example-right
+Name navigation links strategically. "About us" doesn't need to be in the main navigation. Focus on the main services or products, the call to action and a contact link.
 
-Navigation #2:
+### 8. Calls to action
 
-navigation-layout-example-under
+A call to action (CTA) is usually a button that serves the main purpose of the page, such as "Buy now", "Start free trial" or "Call me back".
 
-Don’t overlook the classes also. There could also be times it's higher to fully take away navigation links and not have any navigation the least bit – particularly on landing pages.
-The reason you are doing this is often that it reduces distractions.
-Another factor to contemplate is to strategically name the class links.
-There’s no reason to own the concerning us within the prime navigation. the main focus ought to air the most services/products, the decision to act, and presumably a contact link.
+A famous example is "The $300 Million Button", described by usability expert Jared Spool. An online retailer's checkout asked shoppers to register before buying. Replacing the "Register" button with "Continue", and explaining that registration was optional, reportedly increased revenue by $300 million in the first year.
 
-### 08. Call-to-Actions
-A CTA is essentially a button with the ultimate purpose of the website, like obtain currently or strive FREE TRIAL or decision ME BACK, etc.
-A very sure-fire case study of a call-to-action is that the Million greenback Button.
-There was primarily just one main modification to the current website:
-The button.
+It's an extreme example, but it shows how much a CTA can matter. Keep testing the position, size, color and wording of each call to action until you find what works.
 
-On the checkout page, they modified the word 'REGISTER' to 'CONTINUE' and it resulted in an extra $300,000,000 in further revenue.
-Sounds crazy I do know, how this is often simply AN extreme example of how necessary the proper CTA may result in.
+### 9. Videos
 
-That’s why you wish to stay testing the position, size, color, and different text for every call-to-action till you discover the sweet spot.
+Video can make a big difference to a website, whether you sell digital products, physical products or services. Cisco forecast that video would make up 82% of internet traffic by 2022.
 
-### 09 Videos
-Adding videos to websites is crucial.
+Videos can be animations, interviews, humor, how-to explainers, reviews or feature tours. Consider recommending a video on the main pages of every client site.
 
-Every time I prompt adding videos for a digital product, physical product, produce, and services, the business sales skyrocketed.
-
-The stats are insane:
-82% of web traffic are video by 2022.
-Videos can be animation, interviews, humor, how-to explainers, reviews, features, etc.
-
-Takeaway: forever suggest to every single shopper that you just work with to own a video on their main pages.
-
-I hope this blog will help you in making effective websites.
-If you’re interested in learning more about this topic and much more else follow Ahy Consulting.
+I hope these principles help you build more effective websites.
 
 [eCommerce Consulting Companies](https://www.designrush.com/agency/ecommerce/consulting)
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

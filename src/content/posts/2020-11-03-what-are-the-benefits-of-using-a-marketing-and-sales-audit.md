@@ -7,14 +7,29 @@ tags: [ web, ui ]
 image: assets/images/2020/11/isaac-smith-AT77Q0Njnt0-unsplash.jpg
 featured: false
 hidden: false
-
+description: "Why run a marketing and sales audit: understand market needs, check ROI, find weak processes and build on what already works."
+summary: "A regular marketing and sales audit, at least yearly and ideally every few months, keeps the business on course. It shows what customers search for and why, checks returns on each channel, finds processes to improve and highlights areas that already beat expectations."
+key_points:
+  - "Audit marketing and sales at least once a year."
+  - "Look at what, where and why customers search."
+  - "Build on areas that perform above expectations."
+faq:
+  - q: "How often should you audit marketing and sales?"
+    a: "Many successful companies do it at least once a year; the post suggests every few months."
+  - q: "What does a marketing and sales audit look for?"
+    a: "Market needs, return on investment, process changes, quality improvements and the number of leads from the sales cycle."
+comparison: growth-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison. Corrected typos and formatting."
 ---
 
 
 
 Even when you have performed the audit and there is no change in your business performance, it can help you improve your overall performance as a whole.  There are two main advantages of doing this exercise at least every few months.  This will allow you to stay on course for the performance of your business and give you the opportunity to identify areas of concern and be able to resolve them quickly. 
 
-For one thing, it allows you to identify market needs and understand what they are.  It's more than just trying to find something people are looking for.  Instead, your goal should be to find out what people are searching for, where they are looking for, and why they are looking for.  Knowing how social media marketing performs financially, for example, can help you decide which product to offer or which services to offer best to increase your return on investment. 
+For one thing, it allows you to identify market needs and understand what they are.  It's more than just trying to find something people are looking for.  Instead, your goal should be to find out what people are searching for, where they are looking, and why.  Knowing how social media marketing performs financially, for example, can help you decide which product to offer or which services to offer best to increase your return on investment. 
 
 When you're done analyzing your market, it's time to put together a strategic plan for your marketing and sales analysis process.  Again, it should be conducted in collaboration with the entire team and should be limited in time so that it has the best chance of being effective and consistent. 
 

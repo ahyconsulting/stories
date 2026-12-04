@@ -7,7 +7,24 @@ tags: [ team, content ]
 image: assets/images/2023/01/non-performing-team-member.png
 featured: false
 hidden: false
-
+description: "How to handle a non-performing team member: find the root cause, communicate, support, set consequences and follow up."
+summary: "To handle a team member who isn't performing, first find out why, then set clear expectations, offer support and training, agree consequences such as a performance improvement plan if things don't improve, and check in regularly. Approach it with empathy and consider moving them to a better-suited role."
+key_points:
+  - "Find the root cause first."
+  - "Set clear, measurable expectations."
+  - "Consider a different role before giving up."
+faq:
+  - q: "What is the first step with an underperforming employee?"
+    a: "Understand the cause. Talk to them, review their work and look for personal, skill or process issues."
+  - q: "What is a performance improvement plan?"
+    a: "A formal plan with specific goals, support and a timeline for improvement, and stated consequences if goals aren't met."
+  - q: "Should I move an underperforming employee to another role?"
+    a: "If their strengths fit another role better, it can be a good outcome for both sides."
+comparison: build-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison."
 ---
 
 There are several steps that you can take to handle a non-performing team member:
@@ -42,6 +59,6 @@ Overall, it is important to approach the situation with empathy and to work coll
 - Do not give up on them :)
 
 
-Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

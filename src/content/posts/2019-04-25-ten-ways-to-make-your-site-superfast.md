@@ -8,7 +8,24 @@ image: assets/images/speedupyoursite.jpg
 featured: false
 hidden: false
 rating: 4.5
-
+description: "Ten ways to speed up a website: lean design, nearby hosting, a CDN, smaller pages, fewer requests, lazy loading, caching and better code."
+summary: "A fast site starts with a lean design and hosting close to your users. Add a CDN, shrink pages and requests, lazy-load images, cache everything you can, and fix slow code rather than hiding it behind caching."
+key_points:
+  - "Host near your audience and put a CDN in front of the site."
+  - "Reduce page weight and the number of requests; lazy-load images."
+  - "Caching should complement good code, not cover up bad code."
+faq:
+  - q: "Does a CDN make a website faster?"
+    a: "Yes. A CDN stores copies of your site in many locations and serves each visitor from the nearest one. Cloudflare is a good place to start."
+  - q: "What is lazy loading?"
+    a: "Images load only when the visitor scrolls near them, which reduces page size and the number of requests needed to show the page."
+  - q: "Where should I host my website?"
+    a: "As close as possible to your main audience. For example, if most of your visitors are in the UK, host in or near the UK."
+comparison: growth-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison."
 ---
 
 Everyone hates a slow running site. It's bad for business, and painful for users accessing it. There are some ways to make your site, Super Fast and Awesome.

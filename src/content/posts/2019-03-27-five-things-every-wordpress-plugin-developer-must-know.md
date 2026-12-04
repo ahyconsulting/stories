@@ -1,14 +1,31 @@
 ---
 layout: post
-title:  "5 Things Every Wordpress Plugin Developer Must Know"
+title:  "5 Things Every WordPress Plugin Developer Must Know"
 author: mona
 categories: [ Web, Wordpress ]
 tags: [wordpress, yellow]
 image: assets/images/art-creative-creativity-5836.jpg
-description: "Five Things Every Wordpress Plugin Developer Must Know"
 featured: true
 hidden: true
 #rating: 4.5
+description: "Five things every WordPress plugin developer should know: modular code, admin settings, security, actions vs filters, and testing."
+summary: "A good WordPress plugin is modular, gives admins a settings page, validates every input, uses actions and filters for the right jobs, and is tested by trying to break it."
+key_points:
+  - "Write modular code that respects WordPress's own features."
+  - "Give site admins a settings page so they can configure the plugin."
+  - "Validate data and follow standard practices to avoid security holes."
+faq:
+  - q: "What is the difference between actions and filters in WordPress?"
+    a: "Actions let WordPress run your code at certain points or events. Filters change data, such as text, before it is saved to the database or shown to the user."
+  - q: "Why should a WordPress plugin have a settings page?"
+    a: "Site admins can then configure the plugin to suit their site without editing code."
+  - q: "How do you make a WordPress plugin secure?"
+    a: "Validate all data and follow standard WordPress development practices. A single vulnerability in a plugin can let attackers into the whole site."
+comparison: build-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison."
 ---
 
 Wordpress is a huge community and one of the most widely used CMS systems in the world. Needless to say, the use and ambiguity of the framework cannot be ignored by our development community. Here's bringing the 5 things that we think, a wordpress plugin developer must know.

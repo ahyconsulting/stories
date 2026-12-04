@@ -7,12 +7,29 @@ tags: [ web, ui ]
 image: assets/images/2020/10/pexels-anna-tis-4303770.jpg
 featured: false
 hidden: false
-
+description: "Four e-commerce promotions that drive traffic: free shipping, free offers, discounts and reward points, and what to check before discounting."
+summary: "Free shipping tackles a common reason for cart abandonment. Free offers move slow stock or lift order value, discounts attract new buyers and beat competitors, and reward points build loyalty. Know your margin and break-even point before discounting."
+key_points:
+  - "Shipping fees are a common reason for cart abandonment."
+  - "Know your margin and break-even point before offering discounts."
+  - "Reward points make your store the customer's go-to option."
+faq:
+  - q: "Why offer free shipping?"
+    a: "Extra shipping fees at checkout are one of the most common reasons shoppers abandon their carts."
+  - q: "What should you check before offering a discount?"
+    a: "Your exact product margin, break-even point and markup, so you still make a profit."
+  - q: "Do loyalty reward points work for online stores?"
+    a: "Many stores have had success with them; customers come back to the store where they earn points."
+comparison: growth-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison. Corrected typos and formatting."
 ---
 
 
 
-While savings are one of the main reasons people prefer to shop online, these promotions make business sweeter for customers and can help drive more traffic and revenue.  Promotions are also one of the most effective ways to generate long-term loyalty to new visitors.  Here is a list of the top 4 
+While savings are one of the main reasons people prefer to shop online, these promotions make business sweeter for customers and can help drive more traffic and revenue.  Promotions are also one of the most effective ways to generate long-term loyalty to new visitors.  Here are the top 4 ideas.
  
  
 ### 1. Free Shipping
@@ -37,7 +54,7 @@ From attracting new customers, moving existing stock, to hitting your sales targ
 Many online stores have had great success with loyalty programs where customers can earn reward points for their purchases. When customers see that they are receiving reward points for their purchase, your store will soon become the go-to option for them whenever they search for a product that you offer these points. 
 You can offer them discounts based on the reward points they have and even offer bonus reward points for collecting a certain number of points.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 

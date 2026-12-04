@@ -7,7 +7,24 @@ tags: [ skills, efficiency, fearnogorilla ]
 image: assets/images/underratedskills.jpg
 featured: false
 hidden: false
-
+description: "Five underrated programmer skills: touch typing, communication, organising, product thinking and confidence."
+summary: "Beyond code, programmers work faster and better with five skills: touch typing, listening and clear communication, organising tasks with tools, thinking like a user, and the confidence to keep trying."
+key_points:
+  - "Touch typing means fewer syntax errors and less strain."
+  - "Good communication starts with listening and prevents rework."
+  - "Think as a user first and a developer second."
+faq:
+  - q: "Why should programmers learn touch typing?"
+    a: "You read what you type as you go, make fewer syntax errors, keep a stable posture and code faster."
+  - q: "Why is communication important for developers?"
+    a: "Developers work with business users as well as other developers. Misunderstandings lead to hours of rework, so listening carefully and explaining clearly saves time."
+  - q: "What does being product oriented mean for a developer?"
+    a: "Thinking as a user first: speaking up when something is counter-intuitive and understanding why a feature is being built."
+comparison: build-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison."
 ---
 
 These are some of the most underrated skills that most aspiring developers tend to ignore. In my opinion, these skills make you efficient and help you keep your sanity in chaos.

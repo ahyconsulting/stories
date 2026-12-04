@@ -7,7 +7,24 @@ tags: [ web, ui ]
 image: assets/images/2020/10/campaign-creators-iEiUITs149M-unsplash.jpg
 featured: false
 hidden: false
-
+description: "Five web design basics: a strong site title, the right column layout, considered colours, consistent navigation and good core content."
+summary: "Start with a clear, engaging site title. Choose a column layout that suits your content, colours that feel comfortable, consistent navigation that always links home, and content that includes at least a clear home page and an about page."
+key_points:
+  - "The title is often the first thing visitors and search users see."
+  - "Every page should link back to the home page."
+  - "A home page and an about page are the minimum content."
+faq:
+  - q: "How many columns should a website have?"
+    a: "Many readers prefer two columns, with content in one and navigation in the other; a third column helps only on complex sites."
+  - q: "What pages should every website have?"
+    a: "At least a home page that says what the site is about and an about page saying who you are."
+  - q: "Why is consistent navigation important?"
+    a: "So visitors always know where to look and don't get lost and leave."
+comparison: design-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison. Corrected typos and formatting."
 ---
 
 
@@ -16,7 +33,7 @@ There are five basic things you need to look at in developing your web design st
 
 ### 1. Your Website Title 
 
-Every successful website should have a premium address first.  A really cool title should be fun, engaging, and applicable.  A "Bob's Web site" isn't exactly the most attractive way to make a first impression.  The title, after all, is the first words that catch a visitor's attention.  If the title does not work for your readers, then they will not click on it in the search engines, and they will not continue to work if they get to the site.  Give yourself time to come up with great website title ideas, seek inspiration from friends and family, and use the thesaurus for some cool words. 
+Every successful website should have a premium address first.  A really cool title should be fun, engaging, and applicable.  A "Bob's Web site" isn't exactly the most attractive way to make a first impression.  The title, after all, is the first words that catch a visitor's attention.  If the title does not work for your readers, then they will not click on it in the search engines, and they will not stay if they get to the site.  Give yourself time to come up with great website title ideas, seek inspiration from friends and family, and use the thesaurus for some cool words. 
 
 ### 2. Columns 
 
@@ -24,7 +41,7 @@ The number of columns used in your web design will alter the entire perception o
 
 ### 3. Colors
 
-While it may seem that color is one of the easiest decisions to make for your web design, you will find that it is harder than you first thought.  Colors are very important to the overall look and feel of your website, and they influence users' decisions about finding out what your website has to offer and their decision to return.  If your website design is boring, people will believe that your website is boring.  If the colors are too bright and easy on the eyes, staying on the website will feel uncomfortable.  When the colors are warm and calming and the customer feels at home, they are more likely to feel like they like your website and stick with it and return more often. 
+While it may seem that color is one of the easiest decisions to make for your web design, you will find that it is harder than you first thought.  Colors are very important to the overall look and feel of your website, and they influence users' decisions about finding out what your website has to offer and their decision to return.  If your website design is boring, people will believe that your website is boring.  If the colors are too bright and hard on the eyes, staying on the website will feel uncomfortable.  When the colors are warm and calming and the customer feels at home, they are more likely to feel like they like your website and stick with it and return more often. 
 
 ### 4. Navigation 
 
@@ -35,7 +52,7 @@ When it comes to web design, content is one of your most important features.  If
 
 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 

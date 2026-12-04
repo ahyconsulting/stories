@@ -7,7 +7,24 @@ tags: [ web, ui ]
 image: assets/images/2020/12/pexels-oladimeji-ajegbile-3314294.jpg
 featured: false
 hidden: false
-
+description: "Eight questions to ask before building a product: the problem, competitors, users, your edge, validation, resources, timeline and skills."
+summary: "Before building, ask what problem the product solves, who your competitors are, who your users are, what makes you different, how you will validate the idea, whether you have the time, money and commitment, what the timeline is and who has the skills to build it."
+key_points:
+  - "A product must solve a real need in the market."
+  - "Validate assumptions by interviewing users and iterating."
+  - "Lacking time, money or commitment lowers your chances."
+faq:
+  - q: "What should I ask before building a product?"
+    a: "What problem it solves, who competes, who the users are, what makes it special, how to validate it, whether you have the resources, the timeline and the skills needed."
+  - q: "How do I validate a product idea?"
+    a: "Define what market fit looks like, test assumptions by interviewing users and iterate over time."
+  - q: "What if I lack the skills to build my product?"
+    a: "Hire an agency or freelancer for those tasks, or hire full-time staff if you can."
+comparison: build-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison. Corrected typos and formatting."
 ---
 
 Questions to ask yourself -
@@ -19,12 +36,12 @@ Your product should solve some sort of need in the market as this determines the
 
 ### Who are my competitors in the market?
 
-understand who your competitors are, their strengths and weaknesses, as well as how and where they are marketing to their target users.
+Understand who your competitors are, their strengths and weaknesses, as well as how and where they are marketing to their target users.
 Learn from their past failures and successes so you don't repeat the same mistakes.
 
 ### Who is my target demographic?
 
-know who your users are by conducting research. Learn where and how they are spending their time, money, and what influences their decisions.
+Know who your users are by conducting research. Learn where and how they are spending their time, money, and what influences their decisions.
 Understanding why they choose one product over another will help you to understand how to position your business.
 
 ### What is my secret sauce?
@@ -56,7 +73,7 @@ Figure out the roles and responsibilities required for building your product.
 If you are unable to do certain tasks, look to hiring an agency or freelancer to help execute things, or hire full-time (if you have the means to).
 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 

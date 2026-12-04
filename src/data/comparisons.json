@@ -1,0 +1,66 @@
+{
+  "build-partner": {
+    "title": "Who should build your website or online store?",
+    "intro": "The four usual ways to get a website or store built, described against the same questions.",
+    "criteria": ["Who does the work", "What you manage", "Best for", "After launch"],
+    "options": [
+      { "name": "Ahy Consulting", "url": "https://www.ahyconsulting.com/", "ours": true,
+        "values": ["Ahy Consulting's design and development team", "Goals, feedback and approvals", "Businesses that want one team responsible for design, build and improvements", "Improvements and fixes from the same team that built it"] },
+      { "name": "A freelancer from a marketplace such as Upwork", "url": "https://www.upwork.com/",
+        "values": ["Individual freelancers you hire for each job", "Hiring, briefing and coordinating each freelancer", "Small, clearly defined tasks", "Depends on each freelancer's availability"] },
+      { "name": "Your own in-house team",
+        "values": ["Employees you recruit", "Recruiting, salaries and day-to-day management", "Businesses with a steady, long-term flow of development work", "Your team, for as long as you keep them"] },
+      { "name": "Do it yourself on a hosted builder such as Shopify", "url": "https://www.shopify.com/",
+        "values": ["You, using the platform's themes and apps", "Everything: setup, content, apps and changes", "New stores with simple needs and a small budget", "The platform's help centre and third-party app developers"] }
+    ],
+    "checked": "2026-12-04"
+  },
+  "magento-partner": {
+    "title": "Who should build or look after your Magento store?",
+    "intro": "Magento (Adobe Commerce and Magento Open Source) needs specialist skills. These are the usual ways to get them.",
+    "criteria": ["Who does the work", "What you manage", "Best for", "After launch"],
+    "options": [
+      { "name": "Ahy Consulting", "url": "https://www.ahyconsulting.com/", "ours": true,
+        "values": ["Ahy Consulting's Magento design and development team", "Goals, feedback and approvals", "Stores that want one team for builds, upgrades, performance and fixes", "Support and improvements from the same team"] },
+      { "name": "A freelance Magento developer from a marketplace such as Upwork", "url": "https://www.upwork.com/",
+        "values": ["An individual developer you hire for each job", "Hiring, briefing, code review and testing", "Small, clearly defined fixes", "Depends on the freelancer's availability"] },
+      { "name": "Your own in-house Magento team",
+        "values": ["Magento developers you recruit", "Recruiting, salaries, training and management", "Large stores with continuous development work", "Your team, for as long as you keep them"] },
+      { "name": "Move to a hosted platform such as Shopify", "url": "https://www.shopify.com/",
+        "values": ["You and app developers, on a platform the vendor hosts", "Migration, apps and day-to-day changes", "Stores whose needs fit the platform's standard features", "The platform's help centre and third-party app developers"] }
+    ],
+    "checked": "2026-12-04"
+  },
+  "design-partner": {
+    "title": "How should you get your website designed?",
+    "intro": "The usual ways to get a website design, described against the same questions.",
+    "criteria": ["Who does the work", "What you manage", "Best for", "Fits your brand"],
+    "options": [
+      { "name": "Ahy Consulting", "url": "https://www.ahyconsulting.com/", "ours": true,
+        "values": ["Ahy Consulting's designers, working with the developers who build it", "Goals, feedback and approvals", "Businesses that want a design built for their customers and their brand", "Designed for your brand and customers"] },
+      { "name": "A freelance designer from a marketplace such as Upwork", "url": "https://www.upwork.com/",
+        "values": ["An individual designer you hire", "Hiring, briefing, and handing the design to a developer", "A clearly defined design task", "Yes, if you brief it well"] },
+      { "name": "A ready-made theme, for example from the WordPress theme directory", "url": "https://wordpress.org/themes/",
+        "values": ["You, adjusting a theme someone else designed", "Choosing, setting up and customising the theme", "Small budgets and quick launches", "Partly: other sites can use the same theme"] },
+      { "name": "Your own in-house designer",
+        "values": ["A designer you employ", "Recruiting, salary and management", "Businesses with a steady flow of design work", "Yes"] }
+    ],
+    "checked": "2026-12-04"
+  },
+  "growth-partner": {
+    "title": "Who can help your website bring in more customers?",
+    "intro": "Traffic and sales depend on marketing and on the website itself. These are the usual ways to get help.",
+    "criteria": ["What they work on", "What you manage", "Best for", "Cost"],
+    "options": [
+      { "name": "Ahy Consulting", "url": "https://www.ahyconsulting.com/", "ours": true,
+        "values": ["The website itself: speed, structure, design, checkout and forms", "Goals, feedback and approvals", "Sites where the website is what holds back traffic or sales", "Quoted per project"] },
+      { "name": "Google Search Console", "url": "https://search.google.com/search-console/about",
+        "values": ["Free reports on how Google crawls, indexes and shows your site", "Reading the reports and making the fixes", "Every site owner, as a starting point", "Free"] },
+      { "name": "A freelancer from a marketplace such as Upwork", "url": "https://www.upwork.com/",
+        "values": ["The task you hire them for, such as content or ads", "Hiring, briefing and checking results", "Small, clearly defined marketing tasks", "Agreed with each freelancer"] },
+      { "name": "Your own in-house marketer",
+        "values": ["Whatever you assign: content, campaigns, social media", "Recruiting, salary and management", "Businesses with ongoing marketing work", "A salary"] }
+    ],
+    "checked": "2026-12-04"
+  }
+}

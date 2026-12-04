@@ -7,7 +7,24 @@ tags: [ tech, content ]
 image: assets/images/2023/01/uiux.png
 featured: false
 hidden: false
-
+description: "The difference between UI and UX design, plus popular tools used by UX and UI designers."
+summary: "UI design is about how a product looks: layout, typography, color and visual style. UX design is about the whole experience of using it, from onboarding to completing tasks. Both work together. Popular tools include Figma, Sketch and Axure for design and prototyping, and tools like UserTesting and OptimalSort for research."
+key_points:
+  - "UI is look and feel; UX is the overall experience."
+  - "Figma is widely used for collaborative design."
+  - "InVision has shut down and Adobe XD is in maintenance mode."
+faq:
+  - q: "What is the difference between UI and UX?"
+    a: "UI covers the visual interface; UX covers the whole experience of using a product, including how easy and efficient it is."
+  - q: "Can one person do UI and UX?"
+    a: "Yes, many designers do both, especially in smaller teams, though larger teams often have specialists."
+  - q: "Is Adobe XD still available?"
+    a: "Adobe says XD is in maintenance mode: it fixes bugs and security issues but isn't adding new features."
+comparison: design-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison. Corrected typos and formatting."
 ---
 
 User interface (UI) design and user experience (UX) design are often used interchangeably, but they are actually two separate disciplines with their own unique set of principles and practices.
@@ -28,7 +45,7 @@ A design tool for creating user interface designs, wireframes, and prototypes.
 #### 02. Adobe XD:
 A user experience design tool for creating wireframes, prototypes, and high-fidelity designs.
 
-##### 03. InVision Studio:
+#### 03. InVision Studio:
 A design and prototyping tool for creating interactive designs and animations.
 
 #### 04. Figma:
@@ -55,7 +72,7 @@ A design prototyping and collaboration platform for creating interactive wirefra
 
 ## Top tools used by UI Experts
 
-Followig tools that are popular among UI designers (some overlap with UX tools mentioned above):
+The following tools that are popular among UI designers (some overlap with UX tools mentioned above):
 
 #### 01. Adobe Creative Cloud:
 A suite of design tools for creating graphics, layouts, and user interfaces.
@@ -92,7 +109,9 @@ A graphic design tool that offers a range of templates and tools for creating us
 
 - The best tool will depend on specific needs and workflow.
 
+**Update (December 2026):** InVision shut down its services at the end of 2024, so InVision Studio and the InVision App are no longer available. Adobe says Adobe XD is in maintenance mode, with no new features planned. Figma, Sketch and Penpot are common alternatives.
 
-Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+
+Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

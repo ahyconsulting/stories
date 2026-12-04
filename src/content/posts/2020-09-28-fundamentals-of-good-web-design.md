@@ -7,7 +7,24 @@ tags: [ web, ui ]
 image: assets/images/2020/09/pexels-steve-johnson-1476505.jpg
 featured: false
 hidden: false
-
+description: "Ten fundamentals of good web design: consistent navigation, a site map, contact details, feedback, an intuitive interface, FAQs, speed and simplicity."
+summary: "Usability comes first. Give consistent navigation, a site map and full contact details, let users give feedback, make the interface easy for both new and experienced users, add FAQs, keep pages fast, keep tasks simple and handle errors gracefully."
+key_points:
+  - "Consistent navigation stops new users from getting lost."
+  - "A contact page needs real addresses and phone numbers, not only an email link."
+  - "Sites should handle errors gracefully and guide the user."
+faq:
+  - q: "What is the most important part of good web design?"
+    a: "Usability. When design gets in the way of usefulness, make it easy for the user."
+  - q: "What should a contact page include?"
+    a: "Addresses, phone numbers and other real contact details, not just a generic email link."
+  - q: "Should a website have an FAQ?"
+    a: "Yes, if it gets many questions or has complex content. An FAQ saves time for you and your users."
+comparison: design-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison. Corrected typos and formatting."
 ---
 
 
@@ -15,7 +32,7 @@ There are no objective standards for Web design, but that’s a shame. While nov
 
 ### 1. Use Consistent Navigation
 
-Offer users consistent navigation throughout the site. The importance of this simple point cannot be overstated, as newbies are invariably lost. Also, you should try to host users with old systems and users with disabilities. Some users disable java and others use text-only browsers, so providing text-only navigation buttons to welcome all users (or provide an alternative site). 
+Offer users consistent navigation throughout the site. The importance of this simple point cannot be overstated, as newbies are invariably lost. Also, you should try to accommodate users with old systems and users with disabilities. Some users disable java and others use text-only browsers, so providing text-only navigation buttons to welcome all users (or provide an alternative site). 
 
 ### 2. Provide a Site Map
 
@@ -59,7 +76,7 @@ The site should tolerate errors and unusual uses.  Site beta testing should incl
 
 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 

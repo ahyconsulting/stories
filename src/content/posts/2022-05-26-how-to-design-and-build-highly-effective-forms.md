@@ -7,7 +7,24 @@ tags: [ growth, business, ecommerce, ROI ]
 image: assets/images/2022/05/ux-forms.jpg
 featured: false
 hidden: false
-
+description: "Seven form design best practices: purposeful structure, consistency, minimal input effort, mobile-first, timely error messages, visible labels and no reset buttons."
+summary: "Treat a form as a conversation: ask only what you need, in a natural order. Keep forms consistent and single-column, reduce typing, design for mobile first, show clear inline errors after each field, keep labels visible and remove reset buttons."
+key_points:
+  - "Use a single column from top to bottom."
+  - "Validate each field after the user completes it."
+  - "Don't replace labels with placeholder text."
+faq:
+  - q: "Should I use placeholder text instead of labels?"
+    a: "No. Placeholders disappear when users type, so they can't check what a field was for. Keep labels visible or use floating labels."
+  - q: "When should form errors be shown?"
+    a: "Right after the user completes a field, rather than only after submitting the whole form."
+  - q: "Should forms have a reset button?"
+    a: "No. Accidental resets frustrate users, and the need to start over is rare."
+comparison: design-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison. Corrected typos and formatting."
 ---
 An online form is the doorway that connects your customers with you. It's a digital way of welcoming your customers into speaking with you. So in my book, forms have to be thoughtful and considerate. From several years of working in this space, today I am sharing best form designing practices in 2022
 
@@ -38,7 +55,7 @@ But minimizing the number of input fields isn’t enough — you should also pay
 
 #### 4\. Mobile > Desktop
 
-More than 80% of online users browse internet using their phones. The forms must be first designed for mobile and then for higher screen resolutions.
+More than half of web traffic now comes from mobile phones (StatCounter). The forms must be first designed for mobile and then for higher screen resolutions.
 Prioritise the form UI and thoroughly test form fields and error message notifications on smaller devices.
 
 
@@ -46,7 +63,7 @@ Prioritise the form UI and thoroughly test form fields and error message notific
 
 Provide clear and hard to miss error messages. To err is human and to gracefully handle them is good UX. You don't necessary have to wait for the entire form to be filled and submitted to show the error messages. Instead, the best time to inform user about an invalid entry is immediately after they completed filling them.
 
-Error messages should be visible and clear to understand. Red or any variant of Red is widely used and accepted norm to highlight invalid entiries. It's best to not recreate the wheel by using some other color to do the job.
+Error messages should be visible and clear to understand. Red or any variant of Red is widely used and accepted norm to highlight invalid entries. It's best to not recreate the wheel by using some other color to do the job.
 
 Make sure you don't blame the user in your error messages.
 
@@ -79,6 +96,6 @@ Conclusion
 No matter what type of business you run or work for, chances are you have at least one type of web form on your site. By applying these form design tips that enhance UX, as well as UI design, you’ll provide your visitors with a reliable and positive experience that helps you boost conversions. So, think about the forms that you need to include on your site and begin implementing design tips and takeaways that apply best to your business’ needs and goals.
 
 
-Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

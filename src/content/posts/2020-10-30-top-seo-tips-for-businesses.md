@@ -7,7 +7,24 @@ tags: [ web, ui ]
 image: assets/images/2020/10/businessman-flying-rocket-business-concept_107791-76.jpg
 featured: false
 hidden: false
-
+description: "SEO tips for businesses: engaging site structure, mobile-first design, long-tail and voice search keywords, and original, relevant content."
+summary: "Optimise the site's structure and mobile interface, since most traffic now comes from phones. Target long-tail keywords and voice search, where competition is lower, and publish original, relevant content with video and useful internal links."
+key_points:
+  - "Most traffic comes from phones, so design mobile-first."
+  - "Long-tail keywords face less competition."
+  - "Quality means relevance and credibility, not keyword count."
+faq:
+  - q: "Why target long-tail keywords?"
+    a: "Large competitors often focus on obvious keywords, so long-tail phrases have much less competition."
+  - q: "What counts as quality content for SEO?"
+    a: "Content that is original, credible and relevant to the keyword, not content stuffed with keywords."
+  - q: "Should I optimise for voice search?"
+    a: "Yes. Voice assistants are increasingly common and many sites ignore how people phrase spoken searches."
+comparison: growth-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison. Corrected typos and formatting."
 ---
 
 
@@ -36,11 +53,11 @@ Second, you should know that most people don't optimize and target voice searche
 
 ### Content
 
-Search engines like Google have made sure that as an online website you don't have quality content.  You will not rank.  Good quality content doesn't necessarily mean that you work on the number of keywords in it.  Quality refers to the authenticity, credibility, and relevance of the content to be published on your website in relation to the keywords you are targeting. 
+Search engines like Google have made sure that if your website doesn't have quality content, it will not rank.  Good quality content doesn't necessarily mean that you work on the number of keywords in it.  Quality refers to the authenticity, credibility, and relevance of the content to be published on your website in relation to the keywords you are targeting. 
 
 Although having credible authority in a specific niche or industry increases your chances of ranking, it is not all you need. This is something that allows new people the opportunity to rank even among the giants. Make sure your content is unique and totally relevant to the keyword you are optimizing it for. 
 
-Besides written content, you can also opt for video and multimedia content to retain your users and ensure that your bounce rate does not increase. Backlinking is an integral part of SEO. However, internally linking your website to relevant content that your users will find useful is essential to ensuring ideal traffic attention. 
+Besides written content, you can also opt for video and multimedia content to retain your users and ensure that your bounce rate does not increase. Backlinking is an integral part of SEO. However, internally linking your website to relevant content that your users will find useful is essential to keeping visitors engaged. 
 
 ### Conclusion
 
@@ -48,7 +65,7 @@ You will need the best digital marketing tricks of 2020 to rank first.  Hiring a
 
 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 

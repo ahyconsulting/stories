@@ -7,7 +7,24 @@ tags: [ growth, business, ecommerce, ROI ]
 image: assets/images/2023/08/fpa-project-estimation.webp
 featured: false
 hidden: false
-
+description: "How Function Point Analysis (FPA) helps estimate IT project costs fairly, and how to tell if an agency is overcharging."
+summary: "We estimate projects with Function Point Analysis: understand goals, define the Most Essential Version (MEV), break features into function points, assign each to the right level of team member, apply known rates, map dependencies and add QA and project coordination. Transparent agencies will share these numbers, which helps you spot overcharging."
+key_points:
+  - "Break features into small, costed tasks."
+  - "Match tasks to the right seniority level."
+  - "Ask agencies to share their estimation breakdown."
+faq:
+  - q: "What is Function Point Analysis?"
+    a: "A way of estimating software size and cost by breaking features into small functional units and costing each one."
+  - q: "How can I tell if an agency is overcharging?"
+    a: "Ask for a breakdown of tasks, roles, hours and rates. You can have an independent consultant review it."
+  - q: "Is fixed scope or agile better for cost control?"
+    a: "Fixed scope gives more cost certainty; agile gives more flexibility but can drift without clear priorities."
+comparison: build-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison. Corrected typos and formatting."
 ---
 In today's rapidly evolving digital landscape, outsourcing IT projects is a common practice for many businesses. However, understanding the pricing of these projects can be a daunting task. Unfortunately, this lack of understanding can lead to overpayment, underpricing, or even a loss of interest from the agency when they realize they've miscalculated the costs. All of these outcomes are detrimental to the client.
 
@@ -33,7 +50,7 @@ Once the MEV features are listed, we break down each feature into its most granu
 
 ![Project Costing Function Point Analysis - Ahy Consulting](https://stories.ahyconsulting.com/assets/images/2023/08/fpa-screenshot-1.webp)
 
-Once all the function points are ready for all the features, It's crucial to allocate each function point to the appropriate team member. Assigning all tasks to a Senior Developer will unnecessarily inflate the project cost, while assigning all tasks to a Junior Developer can severely compromise the project's quality. Similarly, architectural decisions must be taken up by the Solutions Architect to ensure the system is robust and secure.
+Once all the function points are ready for all the features, it's crucial to allocate each function point to the appropriate team member. Assigning all tasks to a Senior Developer will unnecessarily inflate the project cost, while assigning all tasks to a Junior Developer can severely compromise the project's quality. Similarly, architectural decisions must be taken up by the Solutions Architect to ensure the system is robust and secure.
 
 ### Step 5: Cost Estimations
 
@@ -57,10 +74,10 @@ Your development agency or consultant will be best suited to advise which develo
 
 In conclusion, understanding the pricing of IT projects is crucial to avoid overpayment or loss of interest from the agency. Function Point Analysis is a highly effective method that we use at Ahy Consulting, but it's important to remember that the best approach depends on the specific project and its requirements.
 
-Have you faced any such issues in past?
+Have you faced any such issues in the past?
 Did you feel you were overcharged?
 Are you in the process of outsourcing an IT project?
 
-Get in touch with me for a <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">free consultation</a> and I will guide you on how to get the right pricing for your project.
+Get in touch with me for a <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">free consultation</a> and I will guide you on how to get the right pricing for your project.
 
 Cheers!

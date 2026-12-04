@@ -7,7 +7,24 @@ tags: [ business, content ]
 image: assets/images/2022/12/content-vs-copy.png
 featured: false
 hidden: false
-
+description: "The difference between content writing and copywriting: goals, techniques and when you need each."
+summary: "Content writing informs, educates or entertains, for example blog posts and guides, to attract and keep an audience. Copywriting persuades readers to take an action, such as buying or signing up, for example ads and landing pages. Both need strong writing skills but have different goals."
+key_points:
+  - "Content writing builds an audience."
+  - "Copywriting drives a specific action."
+  - "Most brands need both."
+faq:
+  - q: "What is the main difference between content writing and copywriting?"
+    a: "Content writing aims to inform or educate; copywriting aims to persuade the reader to act."
+  - q: "Is copywriting the same as copyright?"
+    a: "No. Copywriting is writing to sell or persuade. Copyright is the legal right to a creative work."
+  - q: "Which do I need for my website?"
+    a: "Usually both: copy for landing and product pages, and content for blog posts and guides."
+comparison: growth-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison."
 ---
 
 Content writing and copywriting are two different fields within the larger field of writing. Here is a summary of the main differences between the two:
@@ -25,6 +42,6 @@ In summary, content writing is focused on creating informative and engaging cont
 Speak with a professional content expert and share your needs and goals. Brainstorming can do wonders!
 
 
-Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

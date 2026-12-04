@@ -7,7 +7,24 @@ tags: [ growth, business, ecommerce, ROI ]
 image: assets/images/2022/11/checkout-performance.png
 featured: true
 hidden: true
-
+description: "Case study: how we cut a heavily customized Magento checkout's load time from 15–21 seconds to 2–3 seconds in six weeks."
+summary: "A Magento store's customized checkout took 15–21 seconds to load. Instead of adding more performance plugins, we benchmarked it, removed unused assets and templates, deferred non-essential scripts and bundled JavaScript. Removing unused code alone gave a 44% improvement, and perceived load time fell to 2–3 seconds."
+key_points:
+  - "Adding more modules rarely fixes performance."
+  - "Reduce the number and size of requests."
+  - "Defer scripts that aren't needed to render the page."
+faq:
+  - q: "Why is my Magento checkout slow?"
+    a: "Common causes are heavy customization, unused modules and templates, and large JavaScript bundles loaded up front."
+  - q: "Will a performance plugin fix a slow checkout?"
+    a: "Rarely on its own. Removing what isn't needed usually gives bigger gains than adding more code."
+  - q: "What is JavaScript bundling in Magento?"
+    a: "Combining many JavaScript files into fewer bundles so the browser makes fewer requests."
+comparison: magento-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison. Corrected typos and formatting."
 ---
 If you run an online business, you know how important is your checkout experience. There are several posts that were written about the importance of how to build your website checkout and how to keep it simple and effective.
 
@@ -42,7 +59,7 @@ We benchmarked the checkout and studied the mechanics behind it thoroughly and c
 
 ![How we improved magento checkout performance - Ahy Consulting](https://stories.ahyconsulting.com/assets/images/2022/11/growth-numbers.jpg)
 
-This led to the combined improved of **675%**!!!
+This led to a combined improvement of **675%**: the checkout went from 15–21 seconds to a perceived load time of 2–3 seconds.
 
 
 Conclusion
@@ -52,6 +69,6 @@ Laws of physics do apply on Site speed too, Make it light, to make it jet.
 
 
 
-Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

@@ -7,7 +7,22 @@ tags: [ web, ui ]
 image: assets/images/2020/12/pexels-julia-kuzenkov-1974627.jpg
 featured: false
 hidden: false
-
+description: "Five common design portfolio mistakes, such as vague case studies, too much work, no context, hidden contact details and poor mobile display, and how to fix them."
+summary: "A strong design portfolio has clear case studies, a few quality projects rather than many average ones, context about clients and your role, easy-to-find contact details and a layout that works on mobile."
+key_points:
+  - "Five quality projects beat 20 average ones."
+  - "Case studies are the most important part after the About page."
+  - "Many clients will view your portfolio on a phone."
+faq:
+  - q: "How many projects should a design portfolio include?"
+    a: "Fewer, stronger ones: the post suggests five quality projects beat 20 average ones."
+  - q: "What should a portfolio case study include?"
+    a: "The client, whether it was a personal or agency project, the challenges, your role and the result for the client."
+comparison: design-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison. Corrected typos and formatting."
 ---
 
 ### 1 - UNDEFINED CASE STUDIES
@@ -40,16 +55,16 @@ These days, it's increasingly likely that potential clients will be viewing your
 
 ### HERE ARE FIVE MAIN THINGS TO INCLUDE
 
-01. Name the client for whom you work for.
+01. Name the client you worked for.
 02. Mention if it's a personal or agency project.
 03. Include the challenges you faced.
 04. Specify your role.
-05. How you helped the client to achieve.
+05. How you helped the client achieve their goals.
 
 
 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 

@@ -6,6 +6,24 @@ categories: [ tech, web ]
 image: assets/images/close-up-disjunct-farming-1437587.jpg
 featured: false
 hidden: false
+description: "What headless architecture is, why it matters for speed and frontend teams, and how we first decoupled Magento using ElasticSearch."
+summary: "In headless architecture the frontend is a separate JavaScript application and the content comes from the backend through APIs. It can make sites faster, gives frontend developers full control of the user experience, and lets you combine the best tools for each job."
+key_points:
+  - "Headless separates the frontend from the backend, which serves content through APIs."
+  - "Benefits: speed, frontend freedom, and not being tied to one CMS's features."
+  - "In 2011 we served a Magento catalogue from ElasticSearch first, which made the site much faster and cut server load."
+faq:
+  - q: "What is a headless website?"
+    a: "A website where the frontend is a separate JavaScript application that renders the pages, and the content comes from a backend or CMS through APIs."
+  - q: "Is headless faster?"
+    a: "It can be. The backend only delivers data, and the frontend application carries less baggage. In our Magento project, serving the catalogue from ElasticSearch made the site much faster and reduced server use."
+  - q: "Can you use more than one CMS with headless?"
+    a: "Yes. You can expose several tools or CMSs through APIs and bring them together, for example with GraphQL."
+comparison: build-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison."
 ---
 
 So what is headless exactly? Why is there so much buzz around it in the tech world, specifically pertaining to web technology? Let's find out.

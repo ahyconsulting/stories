@@ -7,7 +7,22 @@ tags: [ eCommerce, brand ]
 image: assets/images/2022/05/show-human-side-of-brand.jpg
 featured: false
 hidden: false
-
+description: "Why brands should show their human side, and five ways to do it: storytelling, valuing staff, social responsibility, educating customers and acting on values."
+summary: "Customers connect with brands that share their values. Humanize your brand by telling stories, respecting and showcasing staff, acting on social and environmental responsibility, focusing on solutions rather than features, and making sure actions match words."
+key_points:
+  - "Motista found emotionally connected customers have 306% higher lifetime value."
+  - "Employees show what a company is really like."
+  - "Audiences call out brands whose actions don't match their words."
+faq:
+  - q: "Why should a brand show its human side?"
+    a: "Customers feel more connected to brands that share their values, and emotionally connected customers tend to stay longer and spend more."
+  - q: "How can a business humanize its brand?"
+    a: "Tell real stories, celebrate staff, act on social responsibility, educate customers and make sure actions match marketing."
+comparison: growth-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison."
 ---
 Coca-Cola symbolizes youth, passion and love.
 
@@ -72,6 +87,6 @@ Today’s consumer can spot disingenuous marketing shenanigans from a mile. To a
 Jumping on band-wagons or trying to capitalise on important causes is never a good look. The best way to avoid these marketing faux-pas is to humanise your brand from the inside out. Take your brand personality from what your business values and the way it already behaves.
 
 
-Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

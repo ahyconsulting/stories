@@ -2,6 +2,7 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { idFromFilename } from './lib/slug';
+import COMPARISONS from './data/comparisons.json';
 
 const faq = z.object({ q: z.string(), a: z.string() });
 
@@ -21,6 +22,14 @@ const comparison = z.object({
     )
     .min(2),
   checked: z.coerce.date(), // when the facts were last verified
+});
+
+// A post can name a shared comparison from src/data/comparisons.json, or define its own.
+const comparisonRef = z.union([z.string(), comparison]).transform((v, ctx) => {
+  if (typeof v !== 'string') return v;
+  const found = (COMPARISONS as Record<string, unknown>)[v];
+  if (!found) { ctx.addIssue({ code: 'custom', message: `Unknown comparison "${v}"` }); return z.NEVER; }
+  return comparison.parse(found);
 });
 
 const posts = defineCollection({
@@ -46,7 +55,7 @@ const posts = defineCollection({
     key_points: z.array(z.string()).optional(),
     methodology: z.string().optional(),
     faq: z.array(faq).optional(),
-    comparison: comparison.optional(),
+    comparison: comparisonRef.optional(),
     changes: z.array(z.object({ date: z.coerce.date(), note: z.string() })).optional(),
     cta: z.object({ title: z.string(), text: z.string(), url: z.string(), label: z.string() }).optional(),
     // legacy Jekyll fields, ignored

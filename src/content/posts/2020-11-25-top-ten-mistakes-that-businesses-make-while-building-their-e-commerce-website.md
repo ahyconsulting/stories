@@ -7,10 +7,27 @@ tags: [ web, ui ]
 image: assets/images/2020/11/ec.jpg
 featured: false
 hidden: false
-
+description: "Ten common e-commerce mistakes: building from scratch, too many products, weak descriptions, ignoring mobile, no testing and a complicated checkout."
+summary: "Beginners often build a store from scratch instead of using a platform, launch with too many products, write thin descriptions, ignore mobile users and customer service, skip testing, overcomplicate checkout, leave out an About page and reviews, and neglect SEO and marketing."
+key_points:
+  - "Use an e-commerce platform rather than building from scratch."
+  - "Start with a small range of high-quality products."
+  - "Test the full purchase journey before going live."
+faq:
+  - q: "Should I build my online store from scratch?"
+    a: "Usually not. An e-commerce platform saves time and money; building alone means much more work."
+  - q: "How many products should a new store launch with?"
+    a: "A few high-quality products. You can learn the process and expand later."
+  - q: "Why does an online store need an About Us page?"
+    a: "It builds trust by showing that real people are behind the store."
+comparison: magento-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison. Corrected typos and formatting."
 ---
 
-Today we prepared a list of the 10 most common mistakes made by beginners in the e-commerce industry. Treat it as your benchmark when checking what is missing in your store missing and what to improve. Let’s start with a list!
+Today we prepared a list of the 10 most common mistakes made by beginners in the e-commerce industry. Treat it as your benchmark when checking what is missing in your store and what to improve. Let’s start with a list!
  
  
 ### 1. Trying to build an online store on your own
@@ -26,7 +43,7 @@ A thorough yet precise product description and a suitable photo are a must. Cust
 Mobile phones are an inherent part of people's lives today.  Therefore, an online store that is not mobile-friendly loses a significant number of customers.  And by optimized for mobile devices we mean simplifying the navigation of the store on a mobile phone, allowing the adaptation of the screen size, etc.
 
 ### 5. Forgetting about customer service
-Even though we are talking about an online store here, it still requires contact with customers. It takes a lot more effort, but it should not be overlooked.  What are the options for getting in touch with buyers? There is a little. A dedicated “Contact” page is essential. Customers should be able to easily find an email address and phone number or contact form to fill out.  Other options include a support chat or a newsletter.
+Even though we are talking about an online store here, it still requires contact with customers. It takes a lot more effort, but it should not be overlooked.  What are the options for getting in touch with buyers? There are a few. A dedicated “Contact” page is essential. Customers should be able to easily find an email address and phone number or contact form to fill out.  Other options include a support chat or a newsletter.
 
 ### 6. Skipping the testing phase
 We highly recommend testing your e-commerce store before going live.  It can be tested on your own, but we encourage you to ask others to do so as well. Just go to the website, check if all pages are responsive, go through the purchase, and test if the navigation is intuitive and clear.  The testing phase helps merchants understand customer preferences and improve their shopping experience. 
@@ -52,7 +69,7 @@ These are the most common mistakes in the e-commerce store building process.  Av
 
 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 

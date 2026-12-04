@@ -1,13 +1,28 @@
 ---
 layout: post
-title:  "How we increased the conversion rate of one of UKs largest retailers by over 35 percent?"
+title:  "How we increased the conversion rate of a UK IT retailer by over 35 percent"
 author: harpreet
 categories: [ business, eCommerce ]
 tags: [ growth, business, ecommerce, ROI ]
 image: assets/images/2022/05/how-did-we-increase-conversions.png
 featured: false
 hidden: false
-
+description: "Case study: how Ahy Consulting improved a UK IT retailer's ecommerce site stability and performance, with a reported 35% increase in conversion rate."
+summary: "For a UK IT retailer (Technoworld), the team documented the platform, separated development, staging and production, fixed bugs that broke caching, improved search and filters with a separate Sphinx node, upgraded the core and redesigned the product page for mobile. Conversion rate rose by a reported 35%."
+key_points:
+  - "Separate development, staging and production environments."
+  - "Fix stability and caching before cosmetic changes."
+  - "Prioritize work by business impact, not complexity."
+faq:
+  - q: "What improved the retailer's conversion rate?"
+    a: "Fixing stability and caching, faster search and filters, a core upgrade and a mobile-friendly product page redesign."
+  - q: "Why separate staging from production?"
+    a: "Shared environments mean restarting services for testing also affects the live store. Separate environments make changes safer."
+comparison: magento-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison. Corrected typos and formatting."
 ---
 We initiated conversations with this UK-based business in Jan 2021, where they shared their pain-points and issues with the eCommerce website. Although they were doing immensely well offline, they were continuously struggling with performance and basic stability of their website.
 
@@ -51,9 +66,9 @@ We also optimised the website design for mobile, identifying & fixing abrupt lay
 
 The results were already started to be visible from our initial set of fixes and kept on making progress. We made sure our work is being accounted for the improvements and results it is bringing along. The customer complains dropped significantly, the orders kept growing and operations team were more relaxed in their daily operations. We saw the the **conversion rate jump by 35%**.
 
-Website: Technoworld.com (One of the largest IT retailers in the UK)
+Website: Technoworld.com (a UK-based IT retailer)
 
-Our team is still working on the improvements and we aim to double the conversion rate before holidays.
+At the time of writing (May 2022), our team was still working on further improvements.
 
 Conclusion:
 -----------
@@ -61,6 +76,6 @@ Conclusion:
 The site stability, UX and Customer Journey is way more important than we think. Often always site improvement is not about introduction of new and advanced features, it's about removing the features which are hindering and not adding any significant value.
 
 
-Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

@@ -7,7 +7,24 @@ tags: [ web, ui ]
 image: assets/images/2020/11/pexels-jonathan-borba-3705543.jpg
 featured: false
 hidden: false
-
+description: "Seven web design principles for visual hierarchy: size, colour, contrast, repetition, proximity, alignment and white space."
+summary: "Visual hierarchy guides the eye to what matters. Bigger elements look more important, colour and contrast draw attention, repetition signals similar content, proximity groups related items, alignment and position set importance, and white space organises the page."
+key_points:
+  - "Larger elements are read as more important."
+  - "Grouping related items close together creates sections."
+  - "White space gives content order and clarity."
+faq:
+  - q: "What is visual hierarchy in web design?"
+    a: "Giving some elements more visual weight than others so users see the most important ones first."
+  - q: "What does proximity mean in design?"
+    a: "Placing related elements close together so they are seen as a group, and separating elements that are different."
+  - q: "Why use white space?"
+    a: "It organises content, separates blocks and gives the page a sense of order."
+comparison: design-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison. Corrected typos and formatting."
 ---
 
 
@@ -23,7 +40,7 @@ Larger objects attract more attention. Size is the fastest, most effective way o
 
 The more important our user believes it is and what it contains. On the contrary, the smallest elements that we think are the least relevant and for this reason, we tend to ignore them.  
 
-On the other hand, in the use of elements of different sizes, fractions have used The monotony of the design that does not let our visitors get bored and want to leave them.
+Using elements of different sizes also breaks the monotony of the design, so visitors don't get bored and leave.
 
 ### Colour
 
@@ -52,22 +69,21 @@ e.g. In a blog, we find a sidebar with different content inside so that each of 
 
 ### Alignment
 
-We place the elements to make them more or less important, so the alignment will be something that we play within our design. The contents that go at the top of a web are usually the most important, and that is why we usually find the logo, the main one. navigation menu, shopping cart, etc. 
+We place the elements to make them more or less important, so the alignment will be something that we play within our design. The contents that go at the top of a web are usually the most important, and that is why we usually find the logo, the main navigation menu, shopping cart, etc. 
 
 The same goes for a blog, with the central content block being much more important than what we expect to find in a sidebar. 
 
-### Blanks
+### White space
 
 In basic design principles, empty spaces are vitally important elements for organizing content and assigning importance to it despite what it may seem at first. White space is common in design because it helps give all content greater organization and a sense of order.
 
 Assume that empty spaces were used correctly at a glance. In this case, the user will be able to identify the different blocks of content on our site, learn about those related to each other, and identify the different ones.
 
-Contact web Development Company for professional web design and development services. They provide the best web development in India.
 
 
 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 

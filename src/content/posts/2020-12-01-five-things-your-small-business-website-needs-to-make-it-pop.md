@@ -7,7 +7,24 @@ tags: [ web, ui ]
 image: assets/images/2020/12/pexels-fauxels-3184294.jpg
 featured: false
 hidden: false
-
+description: "Five things a small business website needs: natural, useful content, strong images, a personal touch, credibility through testimonials and clear calls to action."
+summary: "Write natural copy that speaks to the customer and includes relevant keywords without stuffing. Use strong images, especially of people, show the staff behind the business, let customer testimonials and policies build credibility, and give clear calls to action on every page."
+key_points:
+  - "Write as if speaking to one customer; avoid jargon and stuffed keywords."
+  - "Staff bios add a personal connection."
+  - "Testimonials do more than self-praise."
+faq:
+  - q: "How do I use keywords without hurting readability?"
+    a: "Include terms related to your business naturally; don't force them in or repeat sentences, which also looks bad to search engines."
+  - q: "Where should testimonials go on a website?"
+    a: "On the home page, landing pages and a dedicated testimonials page, or on an independent review site."
+  - q: "What is a call to action?"
+    a: "A clear prompt, such as a Call Now or Book Now button, telling visitors what to do next."
+comparison: design-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison. Corrected typos and formatting."
 ---
 
 ### Great Content
@@ -34,7 +51,7 @@ You should include biographical snapshots of your staff as they create a more pe
 
 ### Credibility
 
-It is important to communicate that you can accomplish what the customer requires.  However, self-congratulation, coupled with unfounded claims and promises, is not the way to go. Much better is to let your customers speak for you, so it's important to include customer testimonials on your website. You can start collecting these testimonials from previous clients by creating a survey for them to complete the subsequent completion of your first job for them. 
+It is important to communicate that you can accomplish what the customer requires.  However, self-congratulation, coupled with unfounded claims and promises, is not the way to go. Much better is to let your customers speak for you, so it's important to include customer testimonials on your website. You can start collecting these testimonials from previous clients by creating a survey for them to complete after you finish your first job for them. 
 
 It's a good idea to have previous customers' words prominently on your home page, landing pages, and on a dedicated testimonials page. Of course, you can always be accused of creating false testimonials. The best way to counter this allegation is to use verbatim quotes from different customers, even if those quotes contain grammatical and spelling errors.  However, I would use testimonials that are free of such errors on your homepage and landing pages.
 
@@ -48,7 +65,7 @@ There is no point in having a beautiful website with great content if you don't 
 
 Hopefully, this brief overview has helped you clarify some of the important elements you should incorporate into your small business website.  An attractive, articulate website that speaks authentically to the prospect and makes it clear what you'd like them to do will give you an edge over your competitors. 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 

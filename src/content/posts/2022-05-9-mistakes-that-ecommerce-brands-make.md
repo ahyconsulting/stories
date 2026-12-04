@@ -7,20 +7,37 @@ tags: [ eCommerce, growth ]
 image: assets/images/2022/05/mistakes-stories.jpg
 featured: false
 hidden: false
-
+description: "Ten mistakes new eCommerce brands make, from not knowing their audience to poor mobile design, weak product pages and doing everything alone."
+summary: "New eCommerce brands often struggle because they don't understand their audience, build from scratch instead of using a platform, neglect mobile, leave empty pages or dead links, complicate the user journey, use cheap shared hosting, write thin product pages, hide customer support, rely only on organic traffic, or try to do everything themselves."
+key_points:
+  - "Use an existing platform such as Shopify, WooCommerce or Magento."
+  - "Design for mobile first."
+  - "Make customer support easy to reach."
+faq:
+  - q: "What is the most common eCommerce mistake?"
+    a: "Not understanding the customer. Your branding, product range and marketing all depend on who you are selling to."
+  - q: "Should a new store build its own platform?"
+    a: "Usually not. Platforms such as Shopify, WooCommerce and Magento cover most needs and let you focus on selling."
+  - q: "Is shared hosting OK for an online store?"
+    a: "For a small store on a managed platform it can be, but once you store customer data and grow, use a properly managed and secured hosting setup."
+comparison: build-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison. Corrected typos and formatting."
 ---
 Pandemic has seen an exponential rise in online buying and buying trends. The thought of buying online has not only been liberated but also welcomed in recent times.
 
-If you have the right product, then there's a very good possibility of you making millions, right from the first year.
+With the right product and execution, an online brand can grow quickly.
 
 However, quite a few emerging eCommerce brands might find themselves struggling in their first year.
 
 We've put together a list to help you learn from others' mistakes so that you don't have to learn them the hard way:
 
-10 Mistakes Emerging Ecommerce Brands Make 
+10 Mistakes Emerging Ecommerce Brands Make 
 -------------------------------------------
 
-### 1\. Not understanding your audience. 
+### 1\. Not understanding your audience. 
 
 The question bigger than what you are selling is, who you are selling to, or rather, who is going to buy from you. Your entire brand revolves around the kind of customer you are going to engage with. Your entire marketing strategy revolves around your customer. Not spending enough time to understand the customer is one of the biggest mistakes that e-commerce brands make.
 
@@ -32,7 +49,7 @@ For instance, you absolutely should not be wasting your time, effort and energy 
 
 ### 3\. Ignoring Mobile Designs / Responsive Website
 
-Mobile phones are becoming powerful devices and with the availability of better network bandwidth and improving infrastructure, more and more people use mobile devices to access any website. For most of our clients, an average of 85% of users come from mobile phones, and less than 15% from tablets and desktops combined.
+Mobile phones are becoming powerful devices and with the availability of better network bandwidth and improving infrastructure, more and more people use mobile devices to access any website. For most of our clients, the large majority of visitors use mobile phones.
 
 In fact, responsive designs should be mobile-first and mobile-focused. Build your new campaign landing page for mobile-first and then scale it up to desktop and higher screen sizes.
 
@@ -66,6 +83,6 @@ A great website with proper SEO still will need time to build an organic footpri
 
 An online business has many facets. Marketing, PR, Tech, Customer Support, Operations, Logistics etc. Having the right partners for these facets so you can focus only on your business and growth is imperative in running a successful e-commerce business. As a business owner if you are focussing on anything apart from your product(s) and customers, then you are making a terrible use of your time. Trying to do everything by yourself is a mistake that can kill your business.
 
-Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

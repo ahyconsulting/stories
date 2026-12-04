@@ -7,20 +7,34 @@ tags: [ web, ui ]
 image: assets/images/2020/12/pexels-nataliya-vaitkevich-5122182.jpg
 featured: false
 hidden: false
-
+description: "Key parts of website design: web graphics, interface design and SEO, and what each role contributes to a site that attracts customers."
+summary: "A good website combines web graphic design (layouts, images, fonts), interface design (a fluid, simple experience with clear labels) and SEO (keywords, unique titles, optimised images) so it looks good, works well and can be found."
+key_points:
+  - "Web graphic designers handle layout, images and fonts."
+  - "Interface designers focus on a simple, clear experience."
+  - "SEO should start as soon as the site is built."
+faq:
+  - q: "What does a web graphic designer do?"
+    a: "Designs a site's layouts, images and content presentation, meets clients about requirements and sometimes works on code."
+  - q: "When should SEO start on a new website?"
+    a: "As soon as the site is ready, so it can start ranking for searches."
+comparison: design-partner
+updated: 2026-12-04
+changes:
+  - date: 2026-12-04
+    note: "Added a summary, frequently asked questions and a comparison. Corrected typos and formatting."
 ---
 
 ### Introduction
 
 In the internet world, websites are the most important thing to decorate to get customers' attention.  Website design has many parts to work on in order to create a premium website for a hassle-free user experience. Various areas of a website include web graphic design, authoring, use of icons, interface design, software support for website, user experience design, and strong SEO strategies.
 
-### Body
 
-There are many of the best website design agencies that provide web design services. Websites are usually created according to the needs of the users of a particular company.  Poor website design can disrupt a company's sales and user base.  Preparing a website from the best web design agencies is considered a good investment for a company.  Websites aren't just a place for users to find addresses, contact information, and other basic information.  Websites are also built to provide better services to customers and also to keep existing customers. To get good SEO service, excellent SEO strategies are the only way to get it.  SEO services come right after creating a website because as soon as your website is ready for use you will need SEO services to get your website on the first page after searching your website on Google. 
+There are many of the best website design agencies that provide web design services. Websites are usually created according to the needs of the users of a particular company.  Poor website design can disrupt a company's sales and user base.  Preparing a website from the best web design agencies is considered a good investment for a company.  Websites aren't just a place for users to find addresses, contact information, and other basic information.  Websites are also built to provide better services to customers and also to keep existing customers. SEO services come right after creating a website because as soon as your website is ready for use you will need SEO services to get your website on the first page after searching your website on Google. 
 
 ### Web Graphics Design
 
-The job of a web graphic designer is to design the layouts and other images and content on a website in the most appropriate way.  Some companies also ask web graphic designers to work on the codes of a website.  Also, their job does not include managing SEO strategies entirely, but definitely to some extent.  Meeting with customers to know the requirements, layouts, fonts, and images are also part of the job of a web graphic designer.  There are several uses of vector and raster graphics that are used to create a website's designs.  A website is tailored to the needs of an organization that can focus on either B2B or B2C, i.e. business to business or business to clients.  The aesthetics of a website depends on the type of market and audience segments in which the company is trying to sell its products or services.  Regardless of the topic, a website should be designed in such a way that it attracts customers as best as possible. 
+The job of a web graphic designer is to design the layouts and other images and content on a website in the most appropriate way.  Some companies also ask web graphic designers to work on the codes of a website.  Also, their job does not include managing SEO strategies entirely, but definitely to some extent.  Meeting with customers to know the requirements, layouts, fonts, and images are also part of the job of a web graphic designer.  There are several uses of vector and raster graphics that are used to create a website's designs.  A website is tailored to the needs of an organization that can focus on either B2B or B2C, i.e. business to business or business to consumer.  The aesthetics of a website depends on the type of market and audience segments in which the company is trying to sell its products or services.  Regardless of the topic, a website should be designed in such a way that it attracts customers as best as possible. 
 
 ### Interface design
 
@@ -32,7 +46,7 @@ SEO strategies are the most important thing to consider after building a website
 
 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="\_blank">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 
