@@ -18,5 +18,7 @@
   ],
   "days": 90,
   "per_platform": 6,
-  "linkedin_pages_per_query": 4
+  "linkedin_pages_per_query": 4,
+  "instagram_accounts": [],
+  "_instagram_note": "Instagram can't search posts by topic, only list an account's recent posts. Add usernames (no @) of accounts whose content is on our topics. Needs: agent-reach login instagram."
 }

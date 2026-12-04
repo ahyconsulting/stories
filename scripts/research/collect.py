@@ -144,7 +144,29 @@ def linkedin(q):
     return out[:N]
 
 
-PLATFORMS = {"Hacker News": hn, "Reddit": reddit, "YouTube": youtube, "X": x, "LinkedIn": linkedin}
+def instagram_accounts():
+    """Recent posts from the watchlist in queries.json. Instagram has no post search, so this runs once per account."""
+    out = []
+    for user in CFG.get("instagram_accounts", []):
+        d = reach("instagram", "posts", user, "--limit", "12")
+        if not d.get("ok"):
+            msg = (d.get("error") or {}).get("message", "")
+            raise RuntimeError("NEED_LOGIN" if "logged in" in msg else (d.get("error") or {}).get("code"))
+        for i in d["items"]:
+            raw = i.get("raw") or {}
+            when = parse_date(i.get("published_at"))
+            if when and when < SINCE:
+                continue
+            num = lambda *ks: next((int(raw[k]) for k in ks if str(raw.get(k, "")).isdigit()), 0)
+            likes, comments = num("likes", "like_count", "likeCount"), num("comments", "comment_count", "commentCount")
+            out.append({"title": (i.get("text") or i.get("title") or "")[:160].replace("\n", " "), "url": i["url"],
+                        "author": user, "published": i.get("published_at"),
+                        "metrics": {"likes": likes, "comments": comments}, "engagement": likes + 3 * comments,
+                        "platform": "Instagram", "query": f"@{user}"})
+    return out
+
+
+PLATFORMS = {"Hacker News": hn, "Reddit": reddit, "YouTube": youtube, "X": x, "LinkedIn": linkedin, "Instagram": None}
 
 
 def main():
@@ -152,6 +174,8 @@ def main():
     items, ok, fails = [], {}, {}
     for q in queries:
         for name, fn in PLATFORMS.items():
+            if fn is None:
+                continue
             if "NEED_LOGIN" in status.get(name, ""):
                 continue  # don't hit a login wall for every query
             try:
@@ -167,6 +191,16 @@ def main():
                 it.update(platform=name, query=q)
             items += found
             print(f"{q[:40]:40} {name:12} {len(found)}", file=sys.stderr)
+
+    if CFG.get("instagram_accounts"):
+        try:
+            found = instagram_accounts()
+            items += found
+            status["Instagram"] = f"ok ({len(CFG['instagram_accounts'])} accounts)"
+        except Exception as e:
+            status["Instagram"] = "skipped: NEED_LOGIN (run: agent-reach login instagram)" if "NEED_LOGIN" in str(e) else f"failed: {e}"
+    else:
+        status["Instagram"] = "no accounts listed in queries.json"
 
     # Score 0-100 within each platform (log scale), then weight by recency.
     for name in PLATFORMS:
@@ -194,7 +228,7 @@ def main():
     lines = [f"# Social research digest, {stamp}", "",
              f"Posts from the last {CFG['days']} days. Score is 0-100 within each platform (log of engagement, weighted for recency).", "",
              "| Platform | Status |", "|---|---|"] + [f"| {p} | {status.get(p, 'not run')} |" for p in PLATFORMS] + [""]
-    for q in queries:
+    for q in queries + sorted({i["query"] for i in ranked if i["query"].startswith("@")}):
         rows = [i for i in ranked if i["query"] == q][:10]
         if not rows:
             continue

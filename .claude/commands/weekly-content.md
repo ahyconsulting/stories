@@ -5,7 +5,7 @@ Today is the date in `date -u +%F` (use the newest file in _editorial/research/ 
 
 ## 1. Read
 - The newest `_editorial/research/YYYY-MM-DD.md` digest (and its .json if you need detail). It lists the most
-  engaged recent posts on Hacker News, Reddit, YouTube, X and LinkedIn for Ahy's topics. Check the platform
+  engaged recent posts on Hacker News, Reddit, YouTube, X, LinkedIn and Instagram for Ahy's topics. Check the platform
   status table: a skipped platform means less evidence, not zero interest.
 - `_editorial/style-guide.md` (house rules; the build fails if the hard rules break).
 - `_editorial/learnings.md` and `_editorial/backlog.md` if they exist.
