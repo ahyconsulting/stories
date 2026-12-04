@@ -22,6 +22,7 @@ if [ "${FORCE:-0}" != 1 ]; then
 fi
 mkdir /tmp/stories-weekly.lock 2>/dev/null || exit 0   # another run is in progress
 trap 'rmdir /tmp/stories-weekly.lock' EXIT
+echo "$WEEK" > "$STAMP"   # marked before any work: one run per week, even if it fails (failures notify once)
 for i in $(seq 1 20); do curl -s -o /dev/null --max-time 5 https://github.com && break; sleep 30; done
 LOG="_editorial/runs/$TODAY.log"
 exec >>"$LOG" 2>&1
@@ -33,7 +34,6 @@ git fetch -q origin master && git merge -q --ff-only origin/master || fail "coul
 
 python3 scripts/research/collect.py || fail "research collection failed"
 
-echo "$WEEK" > "$STAMP"   # from here on, one attempt per week: a failure notifies once, not every hour
 BEFORE=$(ls src/content/posts)
 claude -p "$(cat .claude/commands/weekly-content.md)" \
   --strict-mcp-config --max-budget-usd "${WEEKLY_BUDGET_USD:-25}" \
