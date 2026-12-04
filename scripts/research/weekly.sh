@@ -1,6 +1,6 @@
 #!/bin/bash
-# Weekly research -> write -> publish run. Started by launchd every Monday (see weekly.plist), or by hand:
-#   bash scripts/research/weekly.sh
+# Weekly research -> write -> publish run. launchd starts it at login and hourly; it runs once per ISO week,
+# the first time the Mac is on from Monday 08:00 local (see weekly.plist). By hand: FORCE=1 bash scripts/research/weekly.sh
 # 1. collect.py gathers popular posts from HN, Reddit, YouTube, X and LinkedIn.
 # 2. Claude (headless, limited tools, no git, no MCP) picks 7 topics and writes 7 dated posts.
 # 3. This script re-checks lint, build and URLs, commits ONLY new files in src/content/posts, and pushes.
@@ -11,10 +11,21 @@ cd "$REPO"
 export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
 source "$HOME/.nvm/nvm.sh" >/dev/null && nvm use 24 >/dev/null
 TODAY=$(date -u +%F)
+WEEK=$(date +%G-W%V)            # ISO week, Monday to Sunday, local time
+STAMP=_editorial/runs/last-week.txt
 mkdir -p _editorial/runs
+# launchd starts this at login and every hour. Run once per week: from Monday 08:00 local time
+# onwards, the first time the Mac is on. FORCE=1 bypasses the check.
+if [ "${FORCE:-0}" != 1 ]; then
+  [ "$(cat "$STAMP" 2>/dev/null)" = "$WEEK" ] && exit 0
+  [ "$(date +%u)" = 1 ] && [ "$(date +%H)" -lt 8 ] && exit 0
+fi
+mkdir /tmp/stories-weekly.lock 2>/dev/null || exit 0   # another run is in progress
+trap 'rmdir /tmp/stories-weekly.lock' EXIT
+for i in $(seq 1 20); do curl -s -o /dev/null --max-time 5 https://github.com && break; sleep 30; done
 LOG="_editorial/runs/$TODAY.log"
 exec >>"$LOG" 2>&1
-echo "=== weekly run $(date -u) ==="
+echo "=== weekly run $(date -u) for $WEEK ==="
 fail() { echo "STOPPED: $*"; osascript -e "display notification \"$*\" with title \"Stories weekly run stopped\"" 2>/dev/null; exit 1; }
 
 [ -z "$(git status --porcelain -- src scripts package.json)" ] || fail "uncommitted changes in src/scripts; run skipped"
@@ -22,6 +33,7 @@ git fetch -q origin master && git merge -q --ff-only origin/master || fail "coul
 
 python3 scripts/research/collect.py || fail "research collection failed"
 
+echo "$WEEK" > "$STAMP"   # from here on, one attempt per week: a failure notifies once, not every hour
 BEFORE=$(ls src/content/posts)
 claude -p "$(cat .claude/commands/weekly-content.md)" \
   --strict-mcp-config --max-budget-usd "${WEEKLY_BUDGET_USD:-25}" \

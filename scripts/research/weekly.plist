@@ -2,11 +2,12 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <!-- Install: cp scripts/research/weekly.plist ~/Library/LaunchAgents/com.ahyconsulting.stories-weekly.plist
      && launchctl load ~/Library/LaunchAgents/com.ahyconsulting.stories-weekly.plist
-     Runs Mondays 09:00 local time. If the Mac is asleep then, it runs on wake. -->
+     Checks at login and every hour; weekly.sh itself runs once per week, from Monday 08:00 local. -->
 <plist version="1.0"><dict>
   <key>Label</key><string>com.ahyconsulting.stories-weekly</string>
   <key>ProgramArguments</key><array><string>/bin/bash</string><string>/Applications/MAMP/htdocs/storiesahy/scripts/research/weekly.sh</string></array>
-  <key>StartCalendarInterval</key><dict><key>Weekday</key><integer>1</integer><key>Hour</key><integer>9</integer><key>Minute</key><integer>0</integer></dict>
+  <key>RunAtLoad</key><true/>
+  <key>StartInterval</key><integer>3600</integer>
   <key>StandardOutPath</key><string>/tmp/stories-weekly.out</string>
   <key>StandardErrorPath</key><string>/tmp/stories-weekly.err</string>
 </dict></plist>
