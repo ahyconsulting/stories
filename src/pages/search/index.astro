@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="Search" description="Search every Stories by Ahy article." noindex>
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Search</li></ol></nav>
+  <h1>Search</h1>
+  <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+  <div class="search-page"><div id="search"></div></div>
+  <noscript><p>Search needs JavaScript. You can <a href="/categories">browse by topic</a> instead.</p></noscript>
+  <script is:inline src="/pagefind/pagefind-ui.js"></script>
+  <script is:inline>
+    window.addEventListener('DOMContentLoaded', () => {
+      const ui = new PagefindUI({ element: '#search', showSubResults: true, showImages: false, resetStyles: false, autofocus: true });
+      const q = new URLSearchParams(location.search).get('q');
+      if (q) ui.triggerSearch(q);
+    });
+  </script>
+</Base>

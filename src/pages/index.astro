@@ -1,0 +1,9 @@
+---
+import Listing from '../components/Listing.astro';
+import { listedPosts, paginate } from '../lib/posts';
+import { SITE } from '../site';
+const posts = await listedPosts();
+const pages = paginate(posts, SITE.perPage);
+const featured = posts.filter((p) => p.data.featured);
+---
+<Listing posts={pages[0]} featured={featured} current={1} total={pages.length} />

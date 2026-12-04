@@ -1,0 +1,19 @@
+---
+// "Was this page useful?" sends a GA4 event only. No backend, no personal data.
+---
+<div class="feedback" data-feedback>
+  <p>Was this page useful?</p>
+  <button class="button button-secondary" type="button" data-value="yes">Yes</button>
+  <button class="button button-secondary" type="button" data-value="no">No</button>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-feedback]').forEach((box) => {
+    box.addEventListener('click', (e) => {
+      const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('button[data-value]');
+      if (!btn) return;
+      const value = btn.dataset.value!;
+      (window as any).gtag?.('event', 'page_feedback', { useful: value, page_path: location.pathname });
+      box.innerHTML = '<p class="thanks" role="status">Thank you for your feedback.</p>';
+    });
+  });
+</script>

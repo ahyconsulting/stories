@@ -1,0 +1,26 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PostItem from '../../../components/PostItem.astro';
+import { listedPosts, postCategories, categoryName, type Post } from '../../../lib/posts';
+import { breadcrumbGraph } from '../../../lib/schema';
+import { SITE } from '../../../site';
+export async function getStaticPaths() {
+  const posts = await listedPosts();
+  const by = new Map<string, Post[]>();
+  for (const p of posts) for (const c of postCategories(p)) by.set(c, [...(by.get(c) ?? []), p]);
+  return [...by].map(([cat, posts]) => ({ params: { cat }, props: { posts } }));
+}
+const { posts } = Astro.props;
+const { cat } = Astro.params;
+const name = categoryName(cat);
+const path = `/category/${cat}/`;
+---
+<Base
+  title={`${name} articles`}
+  description={`${posts.length} articles about ${name} from Ahy Consulting.`}
+  graph={[breadcrumbGraph(SITE.url + path, [{ name: 'Home', url: '/' }, { name: 'Topics', url: '/categories' }, { name, url: path }])]}
+>
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/categories">Topics</a></li><li aria-current="page">{name}</li></ol></nav>
+  <h1>{name} <span class="caption">{posts.length} {posts.length === 1 ? 'article' : 'articles'}</span></h1>
+  <ul class="post-list">{posts.map((p) => <PostItem post={p} level="h2" />)}</ul>
+</Base>

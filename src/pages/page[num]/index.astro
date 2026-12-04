@@ -1,0 +1,12 @@
+---
+// /page2/ … /pageN/ (same URLs as Jekyll's paginator)
+import Listing from '../../components/Listing.astro';
+import { listedPosts, paginate } from '../../lib/posts';
+import { SITE } from '../../site';
+export async function getStaticPaths() {
+  const pages = paginate(await listedPosts(), SITE.perPage);
+  return pages.slice(1).map((posts, i) => ({ params: { num: String(i + 2) }, props: { posts, total: pages.length } }));
+}
+const { posts, total } = Astro.props;
+---
+<Listing posts={posts} current={Number(Astro.params.num)} total={total} />

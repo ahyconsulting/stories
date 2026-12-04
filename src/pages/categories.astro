@@ -1,0 +1,13 @@
+---
+// Served at /categories (no trailing slash), as before.
+import Base from '../layouts/Base.astro';
+import { listedPosts, postCategories, categoryName } from '../lib/posts';
+const counts = new Map<string, number>();
+for (const p of await listedPosts()) for (const c of postCategories(p)) counts.set(c, (counts.get(c) ?? 0) + 1);
+const cats = [...counts].sort((a, b) => b[1] - a[1]);
+---
+<Base title="Topics" description="Browse every Stories by Ahy article by topic.">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Topics</li></ol></nav>
+  <h1>Topics</h1>
+  <ul class="chips">{cats.map(([c, n]) => <li><a href={`/category/${c}/`}>{categoryName(c)}<span class="n">{n}</span></a></li>)}</ul>
+</Base>

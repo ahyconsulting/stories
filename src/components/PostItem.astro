@@ -1,0 +1,12 @@
+---
+import { type Post, postUrl, postDate, postDescription, formatDate, isoDate, readingMinutes } from '../lib/posts';
+import { getAuthor } from '../site';
+interface Props { post: Post; level?: 'h2' | 'h3' }
+const { post, level = 'h3' } = Astro.props;
+const H = level;
+---
+<li class="post-item">
+  <H><a href={postUrl(post)}>{post.data.title.trim()}</a></H>
+  <p>{postDescription(post)}</p>
+  <p class="meta"><time datetime={isoDate(postDate(post))}>{formatDate(postDate(post))}</time> · {getAuthor(post.data.author).name} · {readingMinutes(post)} min read</p>
+</li>

@@ -1,0 +1,39 @@
+---
+// Home page and /pageN/: same list, featured block only on page 1.
+import Base from '../layouts/Base.astro';
+import PostItem from './PostItem.astro';
+import Pagination from './Pagination.astro';
+import { type Post, postUrl, postDescription } from '../lib/posts';
+import { SITE } from '../site';
+interface Props { posts: Post[]; featured?: Post[]; current: number; total: number }
+const { posts, featured = [], current, total } = Astro.props;
+const title = current === 1 ? SITE.title : `All stories, page ${current}`;
+---
+<Base title={title} description={SITE.description}>
+  {current === 1 ? (
+    <>
+      <h1>Stories by Ahy Consulting</h1>
+      <p class="lede">{SITE.description}</p>
+      <form class="header-search" action="/search/" method="get" role="search">
+        <label class="visually-hidden" for="q">Search articles</label>
+        <input id="q" name="q" type="search" placeholder="Search articles" />
+        <button type="submit">Search</button>
+      </form>
+      {featured.length > 0 && (
+        <section aria-labelledby="featured">
+          <h2 class="section-title" id="featured">Featured</h2>
+          <ul class="featured-grid">
+            {featured.map((p) => (
+              <li><h3><a href={postUrl(p)}>{p.data.title.trim()}</a></h3><p>{postDescription(p)}</p></li>
+            ))}
+          </ul>
+        </section>
+      )}
+      <h2 class="section-title">Latest</h2>
+    </>
+  ) : (
+    <h1>All stories <span class="caption">Page {current} of {total}</span></h1>
+  )}
+  <ul class="post-list">{posts.map((p) => <PostItem post={p} level={current === 1 ? 'h3' : 'h2'} />)}</ul>
+  <Pagination current={current} total={total} />
+</Base>

@@ -1,0 +1,17 @@
+---
+// Served at /about (no trailing slash), as before.
+import Base from '../layouts/Base.astro';
+import { ORG } from '../site';
+---
+<Base title="About Stories by Ahy" description="Stories by Ahy is the blog of Ahy Consulting: what we learn building and improving eCommerce and business websites.">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">About</li></ol></nav>
+  <h1>About Stories by Ahy</h1>
+  <div class="prose">
+    <p class="lede">Stories by Ahy is the blog of <a href={ORG.url}>{ORG.name}</a>. We share our experience at work, our research and our view of the industry.</p>
+    <p>{ORG.description}</p>
+    <h2>Our work</h2>
+    <p>See <a href="https://www.ahyconsulting.com/work">our work on ahyconsulting.com</a>.</p>
+    <h2>Contact us</h2>
+    <p><a href={ORG.contactUrl}>Contact Ahy Consulting</a> or email <a href={`mailto:${ORG.email}`}>{ORG.email}</a>.</p>
+  </div>
+</Base>

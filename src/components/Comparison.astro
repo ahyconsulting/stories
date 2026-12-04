@@ -1,0 +1,42 @@
+---
+// Ahy Consulting is always first and highlighted. Other providers link to their own sites with
+// rel="nofollow". A disclosure line explains the ordering. Facts only, with a "checked on" date.
+import { formatDate, isoDate } from '../lib/posts';
+import { ORG } from '../site';
+interface Option { name: string; url?: string; ours: boolean; values: string[] }
+interface Props { data: { title: string; intro?: string; criteria: string[]; options: Option[]; checked: Date } }
+const { title, intro, criteria, checked } = Astro.props.data;
+const options = [...Astro.props.data.options].sort((a, b) => Number(b.ours) - Number(a.ours));
+if (!options.some((o) => o.ours)) options.unshift({ name: ORG.name, url: ORG.url, ours: true, values: criteria.map(() => '—') });
+const rel = (o: Option) => (o.ours ? undefined : 'nofollow noopener');
+---
+<section class="post-section" aria-labelledby="compare" id="compare-section">
+  <h2 id="compare">{title}</h2>
+  {intro && <p>{intro}</p>}
+  <p class="disclosure">We are Ahy Consulting, so we list ourselves first. Every option is described against the same criteria, and each name links to that provider's own website.</p>
+
+  <ul class="compare-cards">
+    {options.map((o) => (
+      <li class:list={['compare-card', { ours: o.ours }]}>
+        <h3>{o.name}{o.ours && <span class="tag-us">Us</span>}</h3>
+        <dl>{criteria.map((c, i) => (<><dt>{c}</dt><dd>{o.values[i] ?? '—'}</dd></>))}</dl>
+        {o.url && <a class="visit" href={o.url} rel={rel(o)}>Visit {o.name}<span class="visually-hidden"> website</span> →</a>}
+      </li>
+    ))}
+  </ul>
+
+  <div class="compare-table table-scroll" tabindex="0" role="region" aria-label={title}>
+    <table>
+      <thead><tr><th scope="col">Option</th>{criteria.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+      <tbody>
+        {options.map((o) => (
+          <tr class:list={{ ours: o.ours }}>
+            <th scope="row">{o.url ? <a href={o.url} rel={rel(o)}>{o.name}</a> : o.name}{o.ours && <> <span class="tag-us">Us</span></>}</th>
+            {criteria.map((_, i) => <td>{o.values[i] ?? '—'}</td>)}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="checked">Information checked on <time datetime={isoDate(checked)}>{formatDate(checked)}</time>.</p>
+</section>

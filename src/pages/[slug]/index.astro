@@ -1,0 +1,182 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Comparison from '../../components/Comparison.astro';
+import Feedback from '../../components/Feedback.astro';
+import {
+  allPosts, listedPosts, postUrl, postDate, postUpdated, postDescription, formatDate, isoDate,
+  readingMinutes, imageUrl, postCategories, categoryName, type Post,
+} from '../../lib/posts';
+import { postGraph } from '../../lib/schema';
+import { dimensions } from '../../lib/images.mjs';
+import { getAuthor, ORG } from '../../site';
+
+export async function getStaticPaths() {
+  const posts = await allPosts();
+  const listed = await listedPosts();
+  const liveCats = new Set(listed.flatMap(postCategories)); // categories that have a page
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post, listed, liveCats } }));
+}
+const { post, listed, liveCats } = Astro.props as { post: Post; listed: Post[]; liveCats: Set<string> };
+const d = post.data;
+const { Content, headings } = await render(post);
+const path = postUrl(post);
+const author = getAuthor(d.author);
+const published = postDate(post);
+const updated = postUpdated(post);
+const wasUpdated = isoDate(updated) !== isoDate(published);
+const cats = postCategories(post).filter((c) => liveCats.has(c));
+const mainCat = cats[0];
+const hero = imageUrl(d.image);
+const heroDims = hero ? dimensions(hero) : undefined;
+
+// Contents: h2s (or h3s when a post has no h2s), only when there are at least 3
+let tocItems = headings.filter((h) => h.depth === 2);
+if (tocItems.length < 2) tocItems = headings.filter((h) => h.depth === 3);
+const extra = [
+  d.methodology && { slug: 'how-we-measured', text: 'How we measured' },
+  d.faq?.length && { slug: 'faq', text: 'Frequently asked questions' },
+  d.comparison && { slug: 'compare', text: d.comparison.title },
+].filter(Boolean) as { slug: string; text: string }[];
+const toc = [...tocItems.map((h) => ({ slug: h.slug, text: h.text })), ...extra];
+const showToc = toc.length >= 3;
+
+// Related: same main category first, then most recent listed posts
+const others = listed.filter((p) => p.id !== post.id);
+const related = [
+  ...others.filter((p) => mainCat && postCategories(p).includes(mainCat)),
+  ...others,
+].filter((p, i, a) => a.indexOf(p) === i).slice(0, 4);
+
+const cta = d.cta ?? {
+  title: 'Need help with your website or store?',
+  text: 'Ahy Consulting designs, builds and improves eCommerce and business websites.',
+  url: ORG.contactUrl,
+  label: 'Talk to Ahy Consulting',
+};
+const initial = author.name.charAt(0);
+---
+<Base
+  title={d.title.trim()}
+  description={postDescription(post)}
+  image={hero}
+  type="article"
+  noindex={d.hidden}
+  graph={postGraph(post, path, cats)}
+  published={published}
+  modified={updated}
+>
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      {mainCat && <li><a href={`/category/${mainCat}/`}>{categoryName(mainCat)}</a></li>}
+      <li aria-current="page">{d.title.trim()}</li>
+    </ol>
+  </nav>
+
+  <article data-pagefind-body={d.hidden ? undefined : ""}>
+    <h1 id="post-title">{d.title.trim()}</h1>
+
+    <div class="post-meta" data-pagefind-ignore>
+      <dl>
+        <div><dt>By</dt><dd data-pagefind-meta="author">{author.name}{author.role && `, ${author.role}`}</dd></div>
+        <div><dt>Published</dt><dd><time datetime={isoDate(published)}>{formatDate(published)}</time></dd></div>
+        {wasUpdated && <div><dt>Last updated</dt><dd><time datetime={isoDate(updated)}>{formatDate(updated)}</time>{d.changes?.length && <> (<a href="#page-history">see changes</a>)</>}</dd></div>}
+        <div><dt>Reading time</dt><dd>{readingMinutes(post)} {readingMinutes(post) === 1 ? "minute" : "minutes"}</dd></div>
+      </dl>
+    </div>
+
+    {(d.summary || d.key_points) && (
+      <section class="summary" id="summary" aria-labelledby="summary-h">
+        <h2 id="summary-h">Summary</h2>
+        {d.summary && <p>{d.summary}</p>}
+        {d.key_points && <ul>{d.key_points.map((k) => <li>{k}</li>)}</ul>}
+      </section>
+    )}
+
+    {hero && (
+      <figure class="hero">
+        <img src={hero} alt="" width={heroDims?.width} height={heroDims?.height} fetchpriority="high" decoding="async" data-pagefind-meta="image[src]" />
+      </figure>
+    )}
+
+    <div class:list={['post-layout', { 'no-toc': !showToc }]}>
+      {showToc && (
+        <details class="toc" open data-toc data-pagefind-ignore>
+          <summary>Contents</summary>
+          <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+        </details>
+      )}
+
+      <div>
+        <div class="prose">
+          <Content />
+        </div>
+
+        {d.methodology && (
+          <section class="post-section" aria-labelledby="how-we-measured">
+            <h2 id="how-we-measured">How we measured</h2>
+            <div class="method"><p>{d.methodology}</p></div>
+          </section>
+        )}
+
+        {d.faq?.length && (
+          <section class="post-section faq" aria-labelledby="faq">
+            <h2 id="faq">Frequently asked questions</h2>
+            {d.faq.map((x, i) => (
+              <details open={i === 0}>
+                <summary>{x.q}</summary>
+                <div class="answer"><p>{x.a}</p></div>
+              </details>
+            ))}
+          </section>
+        )}
+
+        {d.comparison && <Comparison data={d.comparison} />}
+
+        {d.changes?.length && (
+          <section class="post-section" aria-labelledby="page-history" data-pagefind-ignore>
+            <h2 id="page-history">Page history</h2>
+            <ul class="history">
+              {d.changes.map((c) => <li><time datetime={isoDate(c.date)}>{formatDate(c.date)}</time>: {c.note}</li>)}
+              <li><time datetime={isoDate(published)}>{formatDate(published)}</time>: first published</li>
+            </ul>
+          </section>
+        )}
+
+        <section class="post-section author-box" aria-label="About the author" data-pagefind-ignore>
+          <div class="avatar" aria-hidden="true">{initial}</div>
+          <div>
+            <strong>{author.name}</strong>{author.role && `, ${author.role}`} at {ORG.name}
+            {author.bio && <p>{author.bio}</p>}
+            <p><a href={author.url}>{ORG.name} on LinkedIn</a></p>
+          </div>
+        </section>
+
+        <aside class="cta" aria-labelledby="cta-h" data-pagefind-ignore>
+          <h2 id="cta-h">{cta.title}</h2>
+          <p>{cta.text}</p>
+          <a class="button" href={cta.url}>{cta.label}</a>
+        </aside>
+
+        <Feedback />
+
+        {related.length > 0 && (
+          <section class="post-section" aria-labelledby="related-h" data-pagefind-ignore>
+            <h2 id="related-h">{mainCat ? `More on ${categoryName(mainCat)}` : 'More stories'}</h2>
+            <div class="related">
+              {related.map((p) => <div><a href={postUrl(p)}>{p.data.title.trim()}</a><p>{formatDate(postDate(p))}</p></div>)}
+            </div>
+            {mainCat && <p><a href={`/category/${mainCat}/`}>All {categoryName(mainCat)} articles →</a></p>}
+          </section>
+        )}
+      </div>
+    </div>
+  </article>
+
+  <script>
+    // Contents starts open on desktop (sidebar) and closed on phones (saves the first screen for the answer).
+    const toc = document.querySelector<HTMLDetailsElement>('[data-toc]');
+    if (toc && window.matchMedia('(max-width: 63.99rem)').matches) toc.open = false;
+  </script>
+</Base>

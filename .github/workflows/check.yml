@@ -1,0 +1,18 @@
+# Builds pull requests and non-master branches and checks legacy URLs, without deploying.
+name: Build check
+on:
+  pull_request:
+  push:
+    branches-ignore: [master]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm run check:urls

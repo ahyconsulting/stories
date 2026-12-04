@@ -1,0 +1,27 @@
+---
+// Served at /tags (no trailing slash), as before. Each tag keeps an anchor (#tag) like the old page.
+import Base from '../layouts/Base.astro';
+import { listedPosts, postUrl, type Post } from '../lib/posts';
+import { categorySlug } from '../lib/slug';
+const by = new Map<string, { name: string; posts: Post[] }>();
+for (const p of await listedPosts())
+  for (const t of p.data.tags) {
+    const k = categorySlug(t);
+    if (!k) continue;
+    const e = by.get(k) ?? { name: t, posts: [] };
+    e.posts.push(p);
+    by.set(k, e);
+  }
+const tags = [...by].sort((a, b) => a[0].localeCompare(b[0]));
+---
+<Base title="Tags" description="Every tag used on Stories by Ahy, with its articles." noindex>
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Tags</li></ol></nav>
+  <h1>Tags</h1>
+  <ul class="chips">{tags.map(([k, t]) => <li><a href={`#${k}`}>{t.name}<span class="n">{t.posts.length}</span></a></li>)}</ul>
+  {tags.map(([k, t]) => (
+    <section>
+      <h2 class="section-title" id={k}>{t.name}</h2>
+      <ul>{t.posts.map((p) => <li><a href={postUrl(p)}>{p.data.title.trim()}</a></li>)}</ul>
+    </section>
+  ))}
+</Base>
