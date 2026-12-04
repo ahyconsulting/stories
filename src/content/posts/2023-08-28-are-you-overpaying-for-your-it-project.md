@@ -5,7 +5,7 @@ author: harpreet
 categories: [ business, eCommerce ]
 tags: [ growth, business, ecommerce, ROI ]
 image: assets/images/2023/08/fpa-project-estimation.webp
-featured: false
+featured: true
 hidden: false
 description: "How Function Point Analysis (FPA) helps estimate IT project costs fairly, and how to tell if an agency is overcharging."
 summary: "We estimate projects with Function Point Analysis: understand goals, define the Most Essential Version (MEV), break features into function points, assign each to the right level of team member, apply known rates, map dependencies and add QA and project coordination. Transparent agencies will share these numbers, which helps you spot overcharging."
