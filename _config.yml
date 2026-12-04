@@ -8,7 +8,7 @@ footerlogo: 'assets/images/favicon.png'
 baseurl:
 url: 'https://stories.ahyconsulting.com'
 # GA4: paste your measurement ID (G-XXXXXXX) to enable analytics. The old UA-72482257-2 stopped working in July 2023.
-ga4_measurement_id:
+ga4_measurement_id: G-J8KH4MV1YG
 disqus: 'storiesahyconsulting'
 mailchimp-list: 'https://us11.admin.mailchimp.com/lists/members?id=426353'
 include: ["_pages"]
