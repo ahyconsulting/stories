@@ -2,13 +2,18 @@
 // Copy title, caption and link (for WhatsApp, Slack, email...), or open LinkedIn with a post already written: caption, title and link.
 // LinkedIn builds the link preview card itself from the page's og: tags (title, description, image).
 // The prefilled text is also copied to the clipboard, in case LinkedIn opens with an empty box.
+// Phones: the LinkedIn app catches linkedin.com links and drops the prefilled text, so on touch devices
+// the button opens the phone's share menu instead (Web Share API). Picking LinkedIn there opens the app's
+// composer with the caption and the link card. Without the share menu it falls back to LinkedIn's
+// share-offsite page (link card only, caption on the clipboard).
 interface Props { url: string; title: string; caption: string; where: string }
 const { url, title, caption, where } = Astro.props;
 const text = `${caption}\n\n${title}\n${url}`;
 const copyText = `${title}\n\n${caption}\n\n${url}`;
 const linkedin = `https://www.linkedin.com/feed/?shareActive=true&text=${encodeURIComponent(text)}`;
+const offsite = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`;
 ---
-<div class="share" data-share data-copy={copyText} data-text={text} data-pagefind-ignore>
+<div class="share" data-share data-copy={copyText} data-text={text} data-url={url} data-title={title} data-caption={caption} data-offsite={offsite} data-pagefind-ignore>
   <span class="share-label" id={`share-${where}`}>Share this article</span>
   <ul aria-labelledby={`share-${where}`}>
     <li><button type="button" class="share-btn" data-copy-link hidden>Copy to share</button></li>
@@ -29,8 +34,25 @@ const linkedin = `https://www.linkedin.com/feed/?shareActive=true&text=${encodeU
     btn.addEventListener('click', async () => {
       say((await copy(box.dataset.copy!)) ? 'Copied the title, caption and link. Paste it anywhere.' : 'Copy failed. Copy the address from your browser bar.');
     });
-    box.querySelector('[data-linkedin]')!.addEventListener('click', async () => {
-      if (await copy(box.dataset.text!)) say('Caption copied too. If LinkedIn opens with an empty box, paste it in.');
+    const phone = matchMedia('(pointer: coarse)').matches;
+    box.querySelector('[data-linkedin]')!.addEventListener('click', (e) => {
+      const d = box.dataset;
+      const copied = copy(d.text!); // start in the tap, before any await
+      if (!phone) {
+        copied.then((ok) => ok && say('Caption copied too. If LinkedIn opens with an empty box, paste it in.'));
+        return;
+      }
+      e.preventDefault();
+      const data = { title: d.title!, text: `${d.caption}\n\n${d.title}`, url: d.url! };
+      if (navigator.share && (!navigator.canShare || navigator.canShare(data))) {
+        say('Choose LinkedIn in the share menu. The caption is copied too, in case it is missing.');
+        navigator.share(data).catch((err) => {
+          if (err?.name !== 'AbortError') location.href = d.offsite!;
+        });
+      } else {
+        say('Caption copied. Paste it into the post LinkedIn opens.');
+        location.href = d.offsite!;
+      }
     });
   }
 </script>
