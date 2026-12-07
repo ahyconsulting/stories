@@ -62,6 +62,7 @@ const share = { url: SITE.url + encodeURI(path), title: d.title.trim(), caption:
   title={d.title.trim()}
   description={postDescription(post)}
   image={hero}
+  shareImage={`/og/${post.id}.jpg`}
   type="article"
   noindex={d.hidden}
   graph={postGraph(post, path, cats)}
