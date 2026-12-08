@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Copy to ~/Library/LaunchAgents/ and load: launchctl load ~/Library/LaunchAgents/com.ahyconsulting.stories-publish.plist -->
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.ahyconsulting.stories-publish</string>
+  <key>ProgramArguments</key><array><string>/bin/bash</string><string>/Applications/MAMP/htdocs/storiesahy/scripts/publish-today.sh</string></array>
+  <key>RunAtLoad</key><true/>
+  <key>StartInterval</key><integer>600</integer>
+  <key>StandardErrorPath</key><string>/tmp/stories-publish.err</string>
+</dict></plist>

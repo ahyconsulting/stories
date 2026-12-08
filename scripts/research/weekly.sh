@@ -4,7 +4,7 @@
 # 1. collect.py gathers popular posts from HN, Reddit, YouTube, X and LinkedIn.
 # 2. Claude (headless, limited tools, no git, no MCP) picks 7 topics and writes 7 dated posts.
 # 3. This script re-checks lint, build and URLs, commits ONLY new files in src/content/posts, and pushes.
-#    The site's daily 14:05 UTC deploy makes each post live on its date.
+#    scripts/publish-today.sh (launchd) starts a deploy after 14:00 UTC on each post's date.
 set -uo pipefail
 REPO="$(cd "$(dirname "$0")/../.." && pwd)"
 cd "$REPO"
