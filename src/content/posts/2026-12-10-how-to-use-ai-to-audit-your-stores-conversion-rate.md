@@ -87,7 +87,7 @@ The last two sentences do most of the work. Without them you'll get a familiar l
 
 ## Step 3: Read the funnel first
 
-Ask the AI to compare your step-by-step drop-off against a sensible benchmark and point to the biggest gap. For the overall rate, our [2026 conversion benchmarks](/good-ecommerce-conversion-rate-2026-benchmarks/) give a median of 1.4% across 458 Shopify stores, with mobile slightly ahead of desktop.
+Ask the AI to compare your step-by-step drop-off against a sensible benchmark and point to the biggest gap. For the overall rate, our [conversion rate benchmarks](/good-ecommerce-conversion-rate-2027-benchmarks/) give a median of 1.4% across 458 Shopify stores, with mobile slightly ahead of desktop.
 
 If mobile is far behind desktop at the same step, that step is where to look first. If both devices drop sharply between "checkout started" and "order", it's the checkout, and it's often a cost or delivery surprise. [Nine reasons why your customers are abandoning the cart](/nine-reasons-why-your-customers-are-abandoning-the-cart/) is a good checklist to hold the AI's answers against.
 

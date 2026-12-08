@@ -44,6 +44,9 @@ topic and take the next one.
   others are real alternatives such as named tools, doing it yourself, a freelancer or doing nothing),
   `sources` (label and url for every fact about another option) and `checked` (today). Use the
   2026-12-07 EmDash post as the model. Be fair: if Ahy wins every row, rewrite it.
+- Years: from November on, forward-looking labels use next year ("in 2027", "best X for 2027") in the title,
+  slug, description, headings and FAQ questions, so posts stay current in January. Dated facts keep their
+  real year ("released in April 2026", "data from autumn 2026"). Never imply data is from a year it isn't.
 - Link 1 to 3 older posts where they help. End with the same Calendly line the other posts use.
 
 ## 5. Schedule

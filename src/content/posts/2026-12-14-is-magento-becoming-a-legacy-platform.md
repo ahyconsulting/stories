@@ -110,7 +110,7 @@ We'd stay on Magento and modernise when:
 
 We'd look at Adobe's SaaS version when you already pay for Adobe Commerce, your custom code is modest, and you want someone else to own upgrades.
 
-We'd move off Magento when the running cost of hosting, upgrades and specialist developers is larger than the value the flexibility gives you, and your needs fit a hosted platform. Our [Shopify vs Magento vs WooCommerce comparison](/shopify-vs-magento-vs-woocommerce-2026/) goes through those trade-offs.
+We'd move off Magento when the running cost of hosting, upgrades and specialist developers is larger than the value the flexibility gives you, and your needs fit a hosted platform. Our [Shopify vs Magento vs WooCommerce comparison](/shopify-vs-magento-vs-woocommerce-2027/) goes through those trade-offs.
 
 ## A first step for this month
 

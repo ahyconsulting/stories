@@ -107,7 +107,7 @@ We don't tell brands to leave marketplaces. For many Indian categories, Amazon, 
 
 The common pattern for brands that grow is to use marketplaces for reach and first purchases, and to give buyers a reason to come to the website for the second: a refill subscription, a bundle that only exists there, a loyalty programme, better support. Over time, a larger share of repeat revenue moves to the channel you control.
 
-If you're choosing a platform for that website, our [Shopify vs Magento vs WooCommerce comparison](/shopify-vs-magento-vs-woocommerce-2026/) will help, and [How to increase the conversion rate of your online store in one month](/how-to-increase-the-conversion-rate-of-your-online-store-in-one-month/) covers what to fix once it's live.
+If you're choosing a platform for that website, our [Shopify vs Magento vs WooCommerce comparison](/shopify-vs-magento-vs-woocommerce-2027/) will help, and [How to increase the conversion rate of your online store in one month](/how-to-increase-the-conversion-rate-of-your-online-store-in-one-month/) covers what to fix once it's live.
 
 Zero referral fee is a good reason to stay on Amazon. It isn't a reason to have nowhere else to sell.
 

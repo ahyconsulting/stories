@@ -1,5 +1,5 @@
 ---
-title: "What's a good ecommerce conversion rate in 2026? Real benchmarks"
+title: "What's a good ecommerce conversion rate in 2027? Real benchmarks to plan against"
 author: harpreet
 categories: [ eCommerce ]
 tags: [ conversion rate, benchmarks, cro, analytics ]
@@ -71,7 +71,7 @@ A store owner tells you their conversion rate is 1.5%. Is that bad?
 
 It's slightly above the median. Most owners assume they should be at 3% or 4%, because that's the number quoted in old blog posts and agency pitches. Recent data is lower, and more useful.
 
-## The 2026 numbers
+## The latest numbers (autumn 2026)
 
 The best recent public benchmark we've found comes from [Littledata](https://www.littledata.io/ecommerce-conversion-rate). It covers 458 Shopify stores over 90 days, from 31 August to 28 November 2026, and was published on 2 December 2026.
 

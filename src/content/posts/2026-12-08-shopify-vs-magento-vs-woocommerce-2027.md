@@ -1,9 +1,9 @@
 ---
-title: "Shopify vs Magento vs WooCommerce in 2026: a comparison from people who build on all three"
+title: "Shopify vs Magento vs WooCommerce in 2027: a comparison from people who build on all three"
 author: harpreet
 categories: [ eCommerce, shopify, magento, wordpress ]
 tags: [ shopify, magento, woocommerce, ecommerce platform ]
-description: "Shopify, Magento (Adobe Commerce) and WooCommerce compared on cost, control, speed to launch and who should run each, with 2026 Shopify prices."
+description: "Shopify, Magento (Adobe Commerce) and WooCommerce compared on cost, control, speed to launch and who should run each, with current Shopify prices."
 summary: "Shopify is the fastest way to launch and the least work to run, but you pay monthly fees plus extra charges if you use a third-party payment gateway. WooCommerce suits stores that already live on WordPress and want content and commerce in one place. Magento Open Source and Adobe Commerce suit large catalogues, B2B pricing and complex rules, and need a capable development team. Choose by who will run the store day to day, then by catalogue complexity, then by cost."
 key_points:
   - "Shopify plans cost $39, $105 and $399 a month on monthly billing in the US, with Plus from $2,300 a month."
@@ -13,7 +13,7 @@ key_points:
 faq:
   - q: "Which is cheaper, Shopify or WooCommerce?"
     a: "WooCommerce has no licence fee, but you pay for hosting, premium extensions and maintenance. Shopify has a fixed monthly plan and fewer technical costs. For a small store, total cost is often similar. The difference is who does the work."
-  - q: "Is Magento still a good choice in 2026?"
+  - q: "Is Magento still a good choice in 2027?"
     a: "For large catalogues, multiple storefronts, B2B pricing and complex rules, yes. For a small or simple store, Magento usually costs more to build and run than the business needs."
   - q: "Can I move from one platform to another later?"
     a: "Yes. Products, customers and orders can be migrated between all three. The expensive part is rebuilding the theme, integrations and custom features, and keeping old URLs working so you don't lose search traffic."
@@ -75,7 +75,7 @@ We build on all three, so here's how we'd decide.
 
 Shopify hosts everything, handles security and updates, and lets a non-technical team run the store. That's most of its appeal.
 
-Shopify's US prices in 2026, according to [its pricing page](https://www.shopify.com/pricing), are $39 a month for Basic, $105 for Grow and $399 for Advanced on monthly billing, or $29, $79 and $299 a month if you pay yearly. Shopify Plus starts at $2,300 a month on a three-year term. Prices differ by country, so check the page for yours.
+Shopify's US prices as of December 2026, according to [its pricing page](https://www.shopify.com/pricing), are $39 a month for Basic, $105 for Grow and $399 for Advanced on monthly billing, or $29, $79 and $299 a month if you pay yearly. Shopify Plus starts at $2,300 a month on a three-year term. Prices differ by country, so check the page for yours.
 
 Two costs catch people out. If you use a payment gateway other than Shopify Payments, Shopify adds a fee on each sale: 2% on Basic, 1% on Grow, 0.6% on Advanced and 0.2% on Plus. And most stores add paid apps for reviews, subscriptions, filters or bundles, which can add up to more than the plan itself.
 
