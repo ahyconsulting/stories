@@ -1,5 +1,7 @@
 # Builds the Astro site and deploys it to GitHub Pages on every push to master,
-# and daily at 14:05 UTC (9:05am US Eastern in winter) to publish scheduled posts.
+# and daily to publish scheduled posts. The on-time daily trigger is a Cloudflare Worker that
+# calls workflow_dispatch at 14:01 UTC (ops/publish-trigger/). GitHub's own schedule below ran
+# 8 to 13 hours late, so it is only a fallback.
 # Posts dated in the future stay hidden until 14:00 UTC on their date (src/lib/posts.ts).
 # Repo setting required once: Settings → Pages → Build and deployment → Source: "GitHub Actions".
 name: Deploy to GitHub Pages

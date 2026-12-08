@@ -30,7 +30,7 @@ schedules and publishes 7 posts (one a day) on stories.ahyconsulting.com. Set up
    an ItemList to the JSON-LD so answer engines can quote a row.
 3. `weekly.sh` re-checks: new posts only, none dated before tomorrow, no other files changed, then
    `lint:style`, `build`, `check:urls`. Only then it commits the new posts and pushes to master. The daily
-   14:05 UTC deploy publishes each post on its date.
+   14:01 UTC deploy (Cloudflare Worker, ops/publish-trigger/) publishes each post on its date.
 
 ## Platforms (as of 2026-12-04)
 | Platform | Status |
