@@ -49,3 +49,25 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Clear Cloudflare's copies of stories.ahyconsulting.com so new posts, the home page and the feed show at once.
+  # Only this hostname is purged; www.ahyconsulting.com is untouched. Skipped until the two secrets exist:
+  # CLOUDFLARE_API_TOKEN (custom token, Zone > Cache Purge > Purge, this zone only) and CLOUDFLARE_ZONE_ID.
+  purge-cache:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Purge Cloudflare cache for the blog
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ZONE: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+        run: |
+          if [ -z "$CF_TOKEN" ] || [ -z "$CF_ZONE" ]; then
+            echo "::warning::Cloudflare secrets not set; cache not purged"; exit 0
+          fi
+          sleep 30   # let GitHub Pages' own CDN finish switching to the new build first
+          res=$(curl -s -X POST "https://api.cloudflare.com/client/v4/zones/$CF_ZONE/purge_cache" \
+            -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" \
+            --data '{"hosts":["stories.ahyconsulting.com"]}')
+          echo "$res" | grep -q '"success":true' || { echo "::error::Cloudflare purge failed: $res"; exit 1; }
+          echo "Cloudflare cache purged for stories.ahyconsulting.com"
