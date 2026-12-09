@@ -32,6 +32,17 @@ schedules and publishes 7 posts (one a day) on stories.ahyconsulting.com. Set up
    `lint:style`, `build`, `check:urls`. Only then it commits the new posts and pushes to master. The daily
    deploy started by scripts/publish-today.sh (launchd, just after 14:00 UTC) publishes each post on its date.
 
+## Harpreet's answers (added 2026-12-09)
+- The weekly run also writes 3 questions per post to `_editorial/questions/<slug>.json` and tries to give each
+  post some original work (maths from public data, a clear recommendation with the reason).
+- The calendar at http://localhost:4390 (`scripts/calendar.py --serve`, kept running by launchd from
+  `scripts/calendar.plist`) shows the questions under each post with a Save button. Answers are stored in
+  `_editorial/answers/<slug>.json`. Posts publish on schedule whether or not they have answers.
+- Saving starts `scripts/merge-answers.sh`: headless Claude places the answers in the post in Harpreet's own words
+  (brief: `.claude/commands/merge-answers.md`, budget `MERGE_BUDGET_USD`, default 4), then the script checks that
+  only that post changed, runs lint, build and URL checks, commits and pushes. A live post redeploys within minutes.
+  Status (merged, failed and why) shows in the calendar. Log: `_editorial/runs/merge-answers.log`.
+
 ## Platforms (as of 2026-12-04)
 | Platform | Status |
 |---|---|

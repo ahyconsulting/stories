@@ -32,6 +32,13 @@ topic and take the next one.
   `humanizer` skill and run it over each draft.
 - Never invent client stories, results, quotes or testimonials. Without a real case, write a method or use a
   clearly labelled hypothetical.
+- Give each post something original where the topic allows: maths worked from public prices or data (for
+  example the monthly sales at which one plan becomes cheaper than another), a side-by-side you assembled
+  from primary sources, or a clear recommendation with the reason. Show the working so a reader can check it.
+  Answer engines cite what they can't find elsewhere; a summary of other pages gives them nothing to cite.
+- Avoid the shapes that read as generated: sections of equal length that each end "Choose X when...", a
+  closing moral, and neutral "it depends" verdicts. Go deep on the one point that matters most for the
+  reader and keep the rest brief.
 - Describe Ahy Consulting as a commerce and AI systems partner, never a design or development agency.
 - Front matter like the model posts: title, author: harpreet, categories, tags, description (160 chars max),
   summary, key_points, faq (3), comparison (see below), methodology when the post uses data,
@@ -65,3 +72,15 @@ commit or push: the wrapper script checks again and publishes.
 - Update `_editorial/learnings.md` with short dated notes on what the research showed this week: which themes
   drew engagement on which platform, what repeated from earlier weeks. Keep it under 150 lines; merge old notes.
 - Put good topics you didn't use into `_editorial/backlog.md` with their evidence.
+
+## 8. Questions for Harpreet
+For each new post, write `_editorial/questions/<slug>.json` (slug = the file name without the date and .md):
+`{"questions": ["...", "...", "..."]}`. Harpreet answers them in the content calendar, and those answers are
+merged into the post, before or after it goes live. Posts publish on schedule either way.
+- Exactly 3 questions, each answerable from experience in two or three rough lines.
+- Ask for things only Harpreet knows: a client situation (no names needed), what went wrong and what fixed it,
+  a number from Ahy's own work, a view that goes against the usual advice. Never ask Harpreet to confirm a fact you
+  could check yourself.
+- Specific to the post's main point. "Have you seen a store move to Shopify Plus too early? What did it cost
+  them, and what would you have told them?" is good. "What do you think about Shopify Plus?" is not.
+- Plain words, one question per string, no numbering.

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Content calendar with answer forms at http://localhost:4390 (local only).
+     Install: cp scripts/calendar.plist ~/Library/LaunchAgents/com.ahyconsulting.stories-calendar.plist
+     && launchctl load ~/Library/LaunchAgents/com.ahyconsulting.stories-calendar.plist -->
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.ahyconsulting.stories-calendar</string>
+  <key>ProgramArguments</key><array><string>/usr/bin/python3</string><string>/Applications/MAMP/htdocs/storiesahy/scripts/calendar.py</string><string>--serve</string></array>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>StandardOutPath</key><string>/tmp/stories-calendar.out</string>
+  <key>StandardErrorPath</key><string>/tmp/stories-calendar.err</string>
+</dict></plist>
