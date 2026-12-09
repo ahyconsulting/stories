@@ -109,4 +109,4 @@ It's bad at knowing why your customers buy, which changes you've tried, what you
 
 Run the method once and you'll have a list of five or six specific, checked changes. That's a better starting point than a 60-page audit nobody acts on.
 
-Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

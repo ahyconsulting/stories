@@ -62,6 +62,6 @@ Many mobile app security resources mainly scan devices for known malware and ale
 There is only so much your team can do to get the best mobile app security.  To increase your defensive strength, you can also hire a mobile application security suite that handles much of the application monitoring, data analysis, and removal of unauthorized applications for you.
 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

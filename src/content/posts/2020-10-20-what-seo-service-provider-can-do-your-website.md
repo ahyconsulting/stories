@@ -59,7 +59,7 @@ The guidelines set by the webmaster help to improve the ranking of a website.  I
 
 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 

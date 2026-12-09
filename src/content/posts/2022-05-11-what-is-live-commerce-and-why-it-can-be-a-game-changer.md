@@ -73,6 +73,6 @@ Starting out in live commerce
 
 While live commerce is still an emerging channel with many variables and unknowns, some best practices are emerging, and lessons from e-commerce are proving to be applicable. Brands will need a thoughtful & strategic approach to learning how to use the medium. 
 
-Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

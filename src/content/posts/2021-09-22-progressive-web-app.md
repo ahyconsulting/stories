@@ -59,6 +59,6 @@ Brands are always looking for better ways to increase conversions. PWAs can be a
 
 Before you start, discuss with an experienced development team which features would benefit your business, how they fit your workflows and what you want the PWA to achieve.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

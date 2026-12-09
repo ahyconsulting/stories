@@ -103,4 +103,4 @@ According to OpenAI's guide, Cloudflare shows verified ChatGPT browser traffic u
 
 Do you care? The Reddit poster asked a fair question. We haven't found reliable public figures on how many orders agents place, and Walmart found in-chat buying [converted worse than its own site](/walmart-chatgpt-checkout-converted-3x-worse-why-your-checkout-matters/). What we'd care about now is the order you lose because your firewall turned the agent away, since you'll never see it in any report.
 
-Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

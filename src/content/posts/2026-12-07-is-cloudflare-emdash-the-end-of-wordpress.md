@@ -100,4 +100,4 @@ If plugin security is the worry that brought you here, you can fix most of it on
 
 So, is it the end of WordPress? Not this year. EmDash is the first serious attempt to fix WordPress's biggest weakness, and it's worth checking again around its 1.0 release. Until then, put the time into the WordPress site you already have.
 
-Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

@@ -74,7 +74,7 @@ media queries and other techniques.
 Beginners to coding make this mistake a lot and their progress becomes slow. It’s not a good idea to memorise each tag of HTML or syntax of your programming language. If you don’t know something then you can always Google it and use it. Syntax of the code gets embedded in your brain after some experience writing the same code multiple times.
 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 

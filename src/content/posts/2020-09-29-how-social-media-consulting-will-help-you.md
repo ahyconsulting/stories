@@ -34,7 +34,7 @@ The third benefit of counseling on social networks is that an advisor can tell y
 
 Social media consulting can be a great option for businesses that want to get the most out of social media in the shortest time possible.  If you don't have time to go through trial and error to find out what works, consulting is the perfect option for you.  Using social media is the perfect way for any business to expand its customer base and keep current customers coming back for more.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 

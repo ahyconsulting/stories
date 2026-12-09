@@ -113,4 +113,4 @@ If nothing is left, stay on Advanced and spend the difference on the store. If o
 
 So when the founder from the start of this post says they've passed $1 million, the useful reply is still the developer's question: what do you need Plus to do?
 
-Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

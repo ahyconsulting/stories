@@ -103,4 +103,4 @@ If you're redesigning, we'd start with three things: one consistent photography 
 
 Go back to the two wallets. Same leather, same price. The store that felt like a boutique got there by leaving things out.
 
-Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

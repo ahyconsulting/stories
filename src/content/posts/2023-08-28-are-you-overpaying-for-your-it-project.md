@@ -78,6 +78,6 @@ Have you faced any such issues in the past?
 Did you feel you were overcharged?
 Are you in the process of outsourcing an IT project?
 
-Get in touch with me for a <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">free consultation</a> and I will guide you on how to get the right pricing for your project.
+Get in touch with me for a <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">free consultation</a> and I will guide you on how to get the right pricing for your project.
 
 Cheers!

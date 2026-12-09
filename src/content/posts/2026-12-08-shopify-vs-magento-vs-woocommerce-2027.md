@@ -114,4 +114,4 @@ Start with the people. If nobody on your team will touch code, start with Shopif
 
 We compared two of these in more depth in [Magento vs Shopify](/magento-vs-shopify/). The short version still holds. Pick the platform your team can run on an ordinary Tuesday, not the one that wins a feature table.
 
-Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

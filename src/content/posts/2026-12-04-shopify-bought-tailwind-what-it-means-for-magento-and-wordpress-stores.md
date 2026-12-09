@@ -108,4 +108,4 @@ The announcement drew more than 1,100 points and 440 comments on Hacker News. Mo
 
 So, back to the question. A Hyvä store doesn't depend on Shopify. It depends on an MIT-licensed tool that now has a well-funded owner, and if that owner ever loses interest, the code stays yours to keep.
 
-Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

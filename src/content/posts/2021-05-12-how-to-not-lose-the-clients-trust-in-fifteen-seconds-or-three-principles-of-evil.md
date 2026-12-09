@@ -55,6 +55,6 @@ Guarantees matter too. Sometimes an item arrives broken or in the wrong size. A 
 
 Loyalty to a brand starts with the first purchase. Once you've won customers' confidence, keep earning it with excellent service and your business will grow.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

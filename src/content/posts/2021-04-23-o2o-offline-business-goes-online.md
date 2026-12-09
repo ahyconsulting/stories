@@ -72,6 +72,6 @@ Returns and refunds complete the purchase process, and the point of return is a 
 
 Whatever channels suit your business, the key is to understand the systems involved and make sure they are well connected. Before you start, choose a partner who understands how O2O works and can match the plan to your business goals.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

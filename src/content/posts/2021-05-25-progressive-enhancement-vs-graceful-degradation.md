@@ -63,6 +63,6 @@ Regressive enhancement is often used alongside progressive enhancement, as a lay
 
 To sum up, progressive enhancement is generally considered the best approach and is used in most cases, often combined with regressive enhancement. Graceful degradation isn't a bad approach, though. In practice, developers use a mix of all three, whether they realize it or not.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

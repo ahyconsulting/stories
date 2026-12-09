@@ -60,6 +60,6 @@ We've all been there, dodging multiple pop-up menus or buttons that appear out o
 Several websites add links for promotional, navigation and other purposes that work well, but the problem is when these links open in the same tab, which takes the user away from your page and replaces it with another.  Not only is this distracting, it can lead to a drop in conversion rates.  Keep this in mind the next time you add a link to your site.  Numerous such design elements should disappear with 2020 as they frustrate users in many ways.  Make room for new content and layouts that align with your website goals and keep expanding your reach through regular comments and surveys.  No one can better tell you which technique or design element to employ would work better for your target demographic than your own audience.
 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

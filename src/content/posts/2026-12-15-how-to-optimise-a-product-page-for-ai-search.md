@@ -104,4 +104,4 @@ Since [1 December 2026](https://developers.google.com/search/blog/2026/12/search
 
 Then go back to the blender. Your product page should state the decibel level, the price and that it fits a small kitchen in words a machine can match to the question.
 
-Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

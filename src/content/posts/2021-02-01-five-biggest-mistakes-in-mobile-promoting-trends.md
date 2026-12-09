@@ -63,6 +63,6 @@ Offer better service, simple handling and problem-solving features to attract mo
 ### Conclusion
 Mobile app marketing is a crucial part of app development. Making marketing part of the development cycle helps your app reach a larger audience. Good interaction and a personalized experience bring customers back, and early research helps you connect with more potential customers.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

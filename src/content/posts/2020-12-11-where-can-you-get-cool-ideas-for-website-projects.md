@@ -50,7 +50,7 @@ Try to create ideas that are not very common in the tutorials, such as a weather
 Your portfolio will stand out if you build unique projects that few other people have thought of.
 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 

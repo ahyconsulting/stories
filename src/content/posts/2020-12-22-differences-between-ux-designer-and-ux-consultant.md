@@ -80,6 +80,6 @@ A UX consultant comes into the picture when a business needs some expert help.  
 Whether you want a UX designer for your business or a UX consultant depends on what stage your company is in right now and your needs.  A UX designer can help build the user experience from scratch, while a UX consultant can help solve problems in a project.  UX consultants don't work on creating a design from scratch, but rather on improving an existing design.  The services of both are indispensable for an organization.
 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

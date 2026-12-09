@@ -105,6 +105,6 @@ Quality backlinks will stay important for years to come.
 
 These are trends we believed would play an important part in SEO and digital marketing. It goes without saying that active, good SEO is vital to stay relevant on Google. Good content, sound keywords and quality backlinks will keep you on Google's good side.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

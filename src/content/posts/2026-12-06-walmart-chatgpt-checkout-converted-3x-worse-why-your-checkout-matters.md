@@ -96,4 +96,4 @@ But the sale still closes on your checkout, so the work that pays off hasn't cha
 
 Walmart could afford to test selling inside a chatbot and walk away from the result. Most stores can't. The cheaper lesson is the one Walmart paid for: when someone is ready to buy, send them to a checkout that already works.
 
-Feel free to reach out to me if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

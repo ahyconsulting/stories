@@ -50,7 +50,7 @@ Before launch, backing up your site helps prevent data loss if anything unfortun
 
 <p><a href="https://www.instagram.com/p/B_enyN7Hgn0/" rel="noopener">See this post on Instagram</a></p>
 
-If you have any troubles preparing the launch checklist for your website, feel free to <a href="https://www.calendly.com/ahyconsulting/book/"> Get in touch with me! </a>
+If you have any troubles preparing the launch checklist for your website, feel free to <a href="https://experts.ahycommerce.com/book/"> Get in touch with me! </a>
 
 Cheers!
 

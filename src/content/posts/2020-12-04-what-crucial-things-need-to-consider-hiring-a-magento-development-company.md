@@ -56,7 +56,7 @@ Before outsourcing, be sure to request development charges in advance.  Getting 
 
 All of the points mentioned above are the most common that businesses should consider when hiring a Magento ecommerce development company.  In other words, these are some tips that will help you ease the process of developing your online store in a very professional way.  If you are looking to stay ahead in a highly competitive world and want to build an eCommerce website, you should consult with experienced developers. 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 

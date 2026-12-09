@@ -77,7 +77,7 @@ You can also embed a survey link in your blog. For instance, you are running a h
 
 Social media is a great medium nowadays, be it for promoting your organization or for gathering Customer Feedback data. Whenever you are organizing a program or an event, it is important to promote it on social media and ask for the views and the opinions of the customers regarding that. Social media survey questions template is designed to collect information regarding the social media websites and what are the most preferred activities a person would like to carry out on social media. This sample survey template consists of questions that gather information about people’s social media usage.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 

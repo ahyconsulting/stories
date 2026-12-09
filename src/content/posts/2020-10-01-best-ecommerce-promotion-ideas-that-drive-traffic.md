@@ -54,7 +54,7 @@ From attracting new customers, moving existing stock, to hitting your sales targ
 Many online stores have had great success with loyalty programs where customers can earn reward points for their purchases. When customers see that they are receiving reward points for their purchase, your store will soon become the go-to option for them whenever they search for a product that you offer these points. 
 You can offer them discounts based on the reward points they have and even offer bonus reward points for collecting a certain number of points.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 

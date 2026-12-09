@@ -72,6 +72,6 @@ Google has said social signals are not a direct ranking factor. Social media sti
 - SEO takes months, not days. Work on the basics consistently and measure results in Google Search Console.
 - Don't use black hat techniques such as buying links or hiding keywords. They can lead to penalties that take far longer to fix than the shortcut saved.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

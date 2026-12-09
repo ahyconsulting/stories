@@ -54,7 +54,7 @@ topic and take the next one.
 - Years: from November on, forward-looking labels use next year ("in 2027", "best X for 2027") in the title,
   slug, description, headings and FAQ questions, so posts stay current in January. Dated facts keep their
   real year ("released in April 2026", "data from autumn 2026"). Never imply data is from a year it isn't.
-- Link 1 to 3 older posts where they help. End with the same Calendly line the other posts use.
+- Link 1 to 3 older posts where they help. End with the same booking line the other posts use, linking to https://experts.ahycommerce.com/book/.
 
 ## 5. Schedule
 File names are `src/content/posts/YYYY-MM-DD-slug.md`. Find the newest post date. Use the 7 days after it,

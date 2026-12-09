@@ -45,6 +45,6 @@ Security matters most for eCommerce sites, where customers create accounts and s
 
 Whether you're just starting out or running a well-known brand, good support is essential. A good host doesn't just provide servers; it gives fast, knowledgeable help when something goes wrong. Look for 24/7 support by phone, email or chat, and if you're not happy with the support you get, that's a good reason to switch.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

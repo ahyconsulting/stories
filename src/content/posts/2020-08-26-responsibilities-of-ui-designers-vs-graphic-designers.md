@@ -72,7 +72,7 @@ Job responsibilities of a Graphic Designer include:
  
 To know more about the best practices followed by <a href="https://www.designrush.com/agency/ecommerce-web-design-companies" target="_blank" rel="noopener">eCommerce web design companies</a>, get in touch with us.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 

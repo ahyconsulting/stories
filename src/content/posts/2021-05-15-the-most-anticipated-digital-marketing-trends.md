@@ -74,6 +74,6 @@ Online businesses increasingly use automation to tailor email based on customers
 
 Chatbots were among the top marketing trends for 2021. They answer common questions instantly and can help both B2C and B2B ecommerce companies serve customers around the clock.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

@@ -75,7 +75,7 @@ In the realm of eCommerce, where data is the linchpin of operations, understandi
 Stay tuned for more insights, and if you need assistance in ensuring your eCommerce platform aligns with this new regulation, our expert team is here to help.
 
 
-Feel free to reach out to us if you need help with your project, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to us if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 

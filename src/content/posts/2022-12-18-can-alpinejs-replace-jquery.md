@@ -66,6 +66,6 @@ The Hyvä theme for Magento (Adobe Commerce) replaced Magento's default front-en
 
 *This post was first drafted with ChatGPT in December 2022. That draft wrongly described Alpine.js as a full-stack, Node.js-based framework. Our team corrected and rewrote it in December 2026.*
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!

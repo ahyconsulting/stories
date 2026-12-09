@@ -41,7 +41,7 @@ Streamlining your site will help deliver better data to web search engines so th
 
 Depending on your bandwidth capacity, willingness to learn, and the complexity of your website, you can do some basic SEO on your own. If you do end up seeking someone's help, it is vital that you realize that many offices and professionals who provide SEO services, however, can have wide fluctuations in quality. Knowing how to choose a good SEO organization can save you a great deal of time and money because some unacceptable SEO actions can harm your site more than they will help you.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://www.calendly.com/ahyconsulting/book" target="_blank" rel="noopener">this link.</a>
+Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
 
 Cheers!
 
