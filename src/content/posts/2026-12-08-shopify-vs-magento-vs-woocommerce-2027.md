@@ -32,7 +32,7 @@ comparison:
       url: "https://www.ahyconsulting.com/"
       ours: true
       values:
-        - "WordPress since 2005, Magento (Adobe Commerce) since 2011, Shopify since 2012; 200+ WordPress and WooCommerce projects"
+        - "Founder's experience: WordPress since 2005, Magento (Adobe Commerce) since 2010-2011, Shopify since 2012; 200+ WordPress and WooCommerce projects"
         - "Yours: we build on all three"
         - "Replatforming that keeps the features you rely on"
         - "Support plans; integrations with ERP, BI and analytics"
@@ -70,7 +70,7 @@ comparison:
 ---
 Most store owners who ask us "Shopify, Magento or WooCommerce?" have already read five comparison tables. They all list features. The decision usually comes down to a different question: who will run this store every day, and how much will they need to change?
 
-We build on all three, and have for a long time. Our team has worked with WordPress since 2005, Magento since 2011 and Shopify since 2012, and more than 200 of our projects have been WordPress and WooCommerce sites. We used each platform when it was young and watched the direction each one grew in. That history shapes how we'd decide.
+We build on all three, and have for a long time. I started Ahy in 2015, but I'd been working with these platforms for years before that: WordPress since 2005, Magento since 2010-2011 and Shopify since 2012. More than 200 of our projects have been WordPress and WooCommerce sites. I used each platform when it was young and watched the direction each one grew in. That history shapes how we'd decide.
 
 ## Shopify: the fastest launch and the least upkeep
 
@@ -113,7 +113,7 @@ Choose Magento when your catalogue or pricing rules are complex enough that you'
 
 NoblePlus is a pharmacy and skincare business group. It wanted to move off a legacy platform to a modern store connected to its ERP and CRM. We worked through its requirements with the team and chose Magento as the most flexible fit for how NoblePlus sells and operates. We connected the Magento backend to Knowlarity, its call centre system, and call centre efficiency went up 234%.
 
-Tynechem works in the same trade, as a UK wholesale supplier to pharmacies and healthcare businesses. There we picked WooCommerce for the storefront and connected it to Sage for accounting and inventory. Pricing, accounting and stock had been handled by hand. Now they run straight from Sage. Conversions improved 48%, and the whole company spends less time on manual work. In spring 2026 Tynechem was acquired by Arelle, a wholesale healthcare supplier ([Arelle's announcement](https://arelle.com/introducing-tynechem-a-new-chapter-for-arelle/), 25 November 2026).
+Tynechem works in the same trade, as a UK wholesale supplier to pharmacies and healthcare businesses. There we picked WooCommerce for the storefront and connected it to Sage for accounting and inventory. Pricing, accounting and stock had been handled by hand. Now they run straight from Sage. Conversions improved 48%, and the whole company spends less time on manual work. That got Tynechem noticed. In spring 2026 it was acquired by Arelle, a wholesale healthcare supplier ([Arelle's announcement](https://arelle.com/introducing-tynechem-a-new-chapter-for-arelle/), 25 November 2026). Announcements like that one don't go into the systems behind a business. I worked closely with Tynechem's founder, and I know Arelle wouldn't have bought a business whose tech wasn't in order.
 
 Same sector, two different answers. We don't arrive with a favourite platform. We work closely with the business first, then pick what fits the way it runs.
 
