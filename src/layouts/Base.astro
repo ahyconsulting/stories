@@ -64,6 +64,18 @@ const prod = import.meta.env.PROD;
         window.gtag = gtag;
         gtag('js', new Date());
         gtag('config', id);
+        // Count the clicks that matter for the business: booking a call and visiting the main site.
+        function trackLeadClick(e){
+          var a = e.target.closest && e.target.closest('a[href]');
+          if (!a) return;
+          var u; try { u = new URL(a.href, location.href); } catch (_) { return; }
+          var host = u.hostname.replace(/^www\./, '');
+          var name = /(^|\.)calendly\.com$/.test(host) ? 'book_call_click'
+            : (host === 'ahyconsulting.com' ? 'main_site_click' : null);
+          if (name) gtag('event', name, { link_url: u.href, link_text: (a.textContent || '').trim().slice(0, 100), page_path: location.pathname });
+        }
+        document.addEventListener('click', trackLeadClick);
+        document.addEventListener('auxclick', trackLeadClick);
       </script>
     </>
   )}

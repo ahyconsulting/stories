@@ -26,6 +26,9 @@ export const ORG = {
     'https://www.facebook.com/ahyconsulting',
     'https://www.instagram.com/ahyconsulting/',
     'https://clutch.co/profile/ahy-consulting',
+    'https://www.crunchbase.com/organization/ahy-consulting',
+    'https://github.com/ahyconsulting',
+    'https://www.wikidata.org/wiki/Q142464583',
   ],
 };
 
