@@ -65,10 +65,4 @@ Therefore, it is your responsibility to not put their payment information at ris
 
 This is the most basic feature that all websites must-have.  When a user opens your website on their computer or smartphone, they should be able to find exactly what they are looking for with ease.  In case your website is complex to use, only a smart user can buy your products and services and you may lose those users who are not smart enough to open various options on your website.  Hence, your web design should be simple so that anyone can use it. 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-

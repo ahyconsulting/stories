@@ -68,11 +68,4 @@ This plays an important role in the lead generation process as once a user enter
 
 Remember, no lead is magically converted. Only your efforts are important for the conversion. Lead nurturing should start with regularly following up on emails that have great content. As you maintain them, learn from your recent emails, keep in touch regularly, and send any future offers accordingly.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

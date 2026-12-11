@@ -46,12 +46,4 @@ There are tons of free fonts (pretty incredibly attractive) that you can find on
 
 Unlike web publishing, it is always a good idea to use images in the design of your brochures, flyers, menus, company profiles.  You are encouraged to attract your customers with helpful pictures or diagrams that illustrate your point or that include images of your products in the design of your marketing material.  Be careful and wary of using stock photos from the web for your marketing material.  One, the resolution of such images (the ones you can get from the internet) is never good enough for printing. Two, you'll get in trouble with the people who actually own the rights to those images. Therefore, if possible, if you want to use illustrative photographs or images in your design, it is best to either obtain the photographs for the design yourself (with your digital camera) or simply purchase them. 
 
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

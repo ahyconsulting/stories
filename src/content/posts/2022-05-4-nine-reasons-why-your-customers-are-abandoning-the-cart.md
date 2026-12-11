@@ -90,9 +90,4 @@ Find these basic issues and solve them as early as possible. Often almost the de
 
 <p><a href="https://www.instagram.com/p/CZ8kNmgD-XT/" rel="noopener">See this post on Instagram</a></p>
 
-
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

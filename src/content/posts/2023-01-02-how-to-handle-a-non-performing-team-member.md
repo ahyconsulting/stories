@@ -58,7 +58,4 @@ Overall, it is important to approach the situation with empathy and to work coll
 - If they are still not able to perform well, try to internally reallocate them to a different process which is more suitable for them or where they are more likely to perform better.
 - Do not give up on them :)
 
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

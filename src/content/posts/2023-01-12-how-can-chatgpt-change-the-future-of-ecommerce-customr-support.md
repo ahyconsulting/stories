@@ -43,6 +43,4 @@ One caution: AI models can give confident but wrong answers. Keep answers ground
 
 In summary, ChatGPT has the potential to revolutionize the way eCommerce businesses handle customer service. By automating customer service using this powerful language generation model, eCommerce businesses can provide 24/7 customer service, handle high volume of requests and improve customer satisfaction. It is definitely a technology worth exploring for any eCommerce business looking to improve their customer service.
 
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

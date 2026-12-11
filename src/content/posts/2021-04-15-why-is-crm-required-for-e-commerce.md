@@ -69,6 +69,4 @@ Social media is one of the most important lead generation channels, and it's whe
 
 No single CRM is best for everyone. Small businesses usually need a simple system to automate some sales and marketing tasks, while larger companies look for large-scale solutions that cover all their needs. Choose the one that fits your business.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

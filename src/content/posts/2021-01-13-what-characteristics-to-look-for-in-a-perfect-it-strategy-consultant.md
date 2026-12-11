@@ -41,6 +41,4 @@ An efficient IT consultant must not only have the right technical knowledge, but
 
 Whatever the scenario, IT strategy consultants must have good communication skills.  Depending on your workplace, communication can occur in person, via email, or PPT presentations, so speaking and writing skills are vital.  They need the ability to use their communication skills to work with your IT team, your business contacts, and IT and business management.  Consultants need the ability to defend their point of view and recognize when others have a better idea. Apart from communication skills, the consultant must be integrated into your team; their work style should be in sync with the way your team works and schedules. 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

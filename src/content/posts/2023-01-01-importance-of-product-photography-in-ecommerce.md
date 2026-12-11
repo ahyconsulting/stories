@@ -42,7 +42,4 @@ Overall, investing in high-quality product photography is essential for any ecom
 - Speak with a professional product photographer and share your needs and goals. Brainstorming can do wonders!
 - Images must be lightweight. Use modern formats such as WebP or AVIF where possible. Talk to your eCommerce expert on the best image rendering techniques on the website. You don't want to slow down your website because of massive size of unnecessarily high res images.
 
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

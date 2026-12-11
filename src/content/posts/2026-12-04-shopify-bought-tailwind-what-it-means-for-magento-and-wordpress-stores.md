@@ -107,5 +107,3 @@ The licence matters less than people think. MIT lets anyone use, change and fork
 The announcement drew more than 1,100 points and 440 comments on Hacker News. Most of the argument was about Tailwind's business: whether selling UI components could ever support a large company, and whether AI coding tools, which write Tailwind classes well, made those products harder to sell. Interesting, but none of it changes how your store runs.
 
 So, back to the question. A Hyvä store doesn't depend on Shopify. It depends on an MIT-licensed tool that now has a well-funded owner, and if that owner ever loses interest, the code stays yours to keep.
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

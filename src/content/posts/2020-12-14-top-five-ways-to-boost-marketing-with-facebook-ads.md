@@ -55,17 +55,4 @@ Among the various advantages of the Facebook campaign, a big advantage is that y
 
 While creating text for ads, keep it short and effective. When this post was written, ad body text was limited to 135 characters.  You should not waste time mentioning unnecessary information or details in the body of the content. 
 
-
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-
-
-
-

@@ -71,6 +71,4 @@ Start with a clear, unique value proposition that attracts a large audience. Sho
 
 As mentioned earlier, email gives ecommerce businesses direct access to their customers at any time and a chance to add value in their niche.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

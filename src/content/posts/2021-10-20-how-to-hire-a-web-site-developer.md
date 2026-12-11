@@ -74,6 +74,4 @@ If you're planning a website or launching a new digital product, do your homewor
 
 [WooCommerce Development Companies](https://www.designrush.com/agency/ecommerce/woocommerce)
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

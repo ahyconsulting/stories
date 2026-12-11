@@ -48,17 +48,6 @@ So that they can find out more about you.
 
 Make it easy to find what they're looking for. If they can't find it, they'll leave quickly!
 
-
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
 
 <p><a href="https://www.instagram.com/p/CI5IDFYntsi/" rel="noopener">See this post on Instagram</a></p>
-
-
-
-
-
-

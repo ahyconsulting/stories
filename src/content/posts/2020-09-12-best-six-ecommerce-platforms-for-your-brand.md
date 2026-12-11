@@ -61,12 +61,4 @@ Squarespace is used by small brands, who don’t need much coding skills. It is 
 
 Magento, by Adobe, is especially prevalent in Asia. Now, North American companies have started to acknowledge the power behind this platform. Magento eCommerce development is an ideal platform for small or large brands that can handle a more complicated interface than Squarespace.
 
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

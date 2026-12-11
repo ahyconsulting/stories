@@ -40,15 +40,4 @@ Packaging plays a big role because it is what the customer ultimately gets. It's
 
 Overall, you need to make sure you are always aware of your shipping costs, as it plays an important role in your business.  You need to research and make sure you are as affordable as possible.  As mentioned above, if you sell on more than one sales channel, the shipping can be quite overwhelming but with multi-channel eCommerce listing software, you can easily take charge of the entire business from one place while easily keeping your inventory. 
 
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-
-
-
-

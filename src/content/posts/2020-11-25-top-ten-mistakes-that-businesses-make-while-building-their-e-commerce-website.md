@@ -63,17 +63,4 @@ SEO, which stands for search engine optimization, is one of the marketing tools.
  
 These are the most common mistakes in the e-commerce store building process.  Avoiding them will definitely increase your chances of a successful and thriving online business!  If you need some additional help on any of the points above or in building an online store in general, feel free to contact us.  
 
-
-
-
-
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

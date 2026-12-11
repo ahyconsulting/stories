@@ -104,5 +104,3 @@ Our older post on [why customers abandon carts](/nine-reasons-why-your-customers
 Abandoned checkout emails work best on people who meant to buy and got distracted. They can't bring back someone who saw a $19 shipping charge on a $25 order. Fix the checkout first, then [set up recovery](/how-to-recover-abandoned-carts/).
 
 Baymard estimates that a large ecommerce site can gain a 35.26% increase in conversion rate through better checkout design. That's a modelled figure for big US and European sites, not a promise for your store. It's still a big enough number to justify ten minutes buying from your own checkout on your phone today.
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

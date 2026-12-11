@@ -45,9 +45,6 @@ It requires a combination of analytical & intuitive thinking. It's a mix of art,
 
 The color of a button, the placement of an element, the font choice... every aspect has a reason leading to a specific goal
 
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
 
 <p><a href="https://www.instagram.com/p/CJDV08JnCG8/" rel="noopener">See this post on Instagram</a></p>

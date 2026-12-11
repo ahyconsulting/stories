@@ -108,5 +108,3 @@ It's good at fresh eyes, at reading a lot of pages quickly, at writing clear cop
 It's bad at knowing why your customers buy, which changes you've tried, what your margins allow, and whether a finding will hold up in a test. That part is still your job, or ours.
 
 Run the method once and you'll have a list of five or six specific, checked changes. That's a better starting point than a 60-page audit nobody acts on.
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

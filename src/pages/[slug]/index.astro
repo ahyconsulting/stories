@@ -117,6 +117,10 @@ const share = { url: SITE.url + encodeURI(path), title: d.title.trim(), caption:
           <Content />
         </div>
 
+        <a class="book-box" href={ORG.bookingUrl} target="_blank" rel="noopener" data-pagefind-ignore>
+          Feel free to reach out to me if you need help with your project, using <span class="book-box-link">this link.</span>
+        </a>
+
         {d.methodology && (
           <section class="post-section" aria-labelledby="how-we-measured">
             <h2 id="how-we-measured">How we measured</h2>

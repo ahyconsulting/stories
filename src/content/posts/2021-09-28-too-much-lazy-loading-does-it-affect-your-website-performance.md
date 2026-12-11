@@ -64,6 +64,4 @@ New web platform features bring both risks and rewards. Used carefully, lazy-loa
 
 [B2B Website Design Companies](https://www.designrush.com/agency/website-design-development/b2b)
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

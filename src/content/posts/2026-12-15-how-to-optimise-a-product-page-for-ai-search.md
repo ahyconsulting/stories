@@ -103,5 +103,3 @@ None of this is new. It's what good product pages needed for Google Shopping fiv
 Since [1 December 2026](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights), Google Search Console's generative AI performance report shows impressions, clicks and click-through rate from AI Overviews and AI Mode, by page. Pick ten product pages, fix them using the checklist, and compare those pages in the report against ten you left alone after six to eight weeks.
 
 Then go back to the blender. Your product page should state the decibel level, the price and that it fits a small kitchen in words a machine can match to the question.
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

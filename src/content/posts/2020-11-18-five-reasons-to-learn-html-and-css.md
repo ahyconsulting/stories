@@ -59,13 +59,4 @@ Later on, maybe we want to create an android app for our page or web app that we
 
 If you need help with your website, you can easily contact https://www.ahyconsulting.com
 
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

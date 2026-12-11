@@ -50,13 +50,4 @@ When creating your web design, don't forget that navigation will be key in allow
 ### 5. Content 
 When it comes to web design, content is one of your most important features.  If your content isn't good, no one will have any reason to visit your site.  Among other site-specific pages, your content should include at a minimum a home page, which tells visitors what your site is about and why they want to visit.  An "about us" page is also recommended, telling visitors who you are and why you have the website.  Use this space to show people that you know your content and that they can trust your site for reliable information and resources.  When visitors understand you better, they'll feel more comfortable visiting your site. 
 
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

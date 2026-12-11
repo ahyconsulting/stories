@@ -49,14 +49,4 @@ This will make the content more optimized. For example, use collapsible content 
 
 This makes a huge difference in the conversion rate. Think of the struggle of trying to copy the number, pasting it elsewhere, and also accidentally copying all the rest of the content on the page. Just use the HTML when displaying the number this way and it will be clickable.
 
-
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

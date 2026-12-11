@@ -93,6 +93,4 @@ The same applies to other ads. Once a customer starts checkout, show no ads at a
 
 It can be hard to spot the weak points of your own store. Ask someone else to go through it and give you an objective assessment, or get expert help.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

@@ -91,6 +91,4 @@ It's very likely that your eCommerce business is already tracking some form of c
 
 While the average sales conversion rate for eCommerce businesses hovers between  1.5 - 2.5 percent, it's important to note that average conversion rates can vary based drastically by industry. The conversion rate for a website selling luxury collectables will certainly not have the same conversion rate as a low-priced clothing store.
 
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

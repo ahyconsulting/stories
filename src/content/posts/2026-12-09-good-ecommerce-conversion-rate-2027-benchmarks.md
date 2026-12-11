@@ -114,5 +114,3 @@ Between 1% and 2.9% is where most stores sit, and where steady improvement pays.
 Above 2.9%, you're in the top fifth. Gains from here usually come from average order value and repeat purchases more than from conversion rate.
 
 So, the owner at 1.5%. They're ahead of the median store, and depending on their category, they may be well ahead. The useful question now is what one change would move them to 2%.
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

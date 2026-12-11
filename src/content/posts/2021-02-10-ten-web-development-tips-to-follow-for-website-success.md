@@ -68,9 +68,4 @@ Your traffic will grow when your audience has no problems using the site on thei
 
 The right host keeps your site running smoothly and lets visitors browse your features and services quickly.
 
-
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

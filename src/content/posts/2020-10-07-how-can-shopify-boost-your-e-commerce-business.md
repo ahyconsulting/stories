@@ -57,13 +57,4 @@ Another major benefit of Shopify is security and reliability. Security is an ess
 
 The best part about Shopify is that it is a globally hosted solution, Shopify has a reliable infrastructure along with improved hardware and software.  This platform gives a super-fast loading speed and has made your e-commerce load up within seconds, so, these are some of the benefits you'll enjoy once you use Shopify for your e-commerce store. Good luck! 
 
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

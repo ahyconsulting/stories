@@ -71,7 +71,4 @@ If you don’t have the budget to partner with a big influencer, consider findin
 
 Run AMA or candid conversation evaluating some product purchases by your customers / brand ambassadors that would likely to attract attention to your branding. Encourage your audience to stay with some contest and engage with them. Give them free gift / discount code to show your appreciation for participating in the contest.
 
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

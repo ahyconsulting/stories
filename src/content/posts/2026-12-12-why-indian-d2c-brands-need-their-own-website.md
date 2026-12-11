@@ -110,5 +110,3 @@ The common pattern for brands that grow is to use marketplaces for reach and fir
 If you're choosing a platform for that website, our [Shopify vs Magento vs WooCommerce comparison](/shopify-vs-magento-vs-woocommerce-2027/) will help, and [How to increase the conversion rate of your online store in one month](/how-to-increase-the-conversion-rate-of-your-online-store-in-one-month/) covers what to fix once it's live.
 
 Zero referral fee is a good reason to stay on Amazon. It isn't a reason to have nowhere else to sell.
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

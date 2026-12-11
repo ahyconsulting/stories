@@ -73,7 +73,4 @@ Every now and then you will find yourself in a situation where you have an angry
 
 Sharing the best reviews on your Instagram / Facebook handle regularly and showing gratitude towards the kind words will also motivate some of your other customers to do the same for you.
 
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

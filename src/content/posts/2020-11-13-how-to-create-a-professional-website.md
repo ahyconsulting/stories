@@ -53,13 +53,4 @@ Tables in particular are an easy way to organize text on a web page and load ver
 
 If you need help with your website, you can easily contact https://www.ahyconsulting.com
 
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

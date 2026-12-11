@@ -71,6 +71,4 @@ A capable CRM can be expensive. But with the right setup, many processes are aut
 
 If you want your business to grow and customers to come back, a CRM is the right tool. The remaining question is usually which system to choose.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

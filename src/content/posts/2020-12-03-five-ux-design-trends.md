@@ -49,12 +49,6 @@ There is a misconception that complex animation is hardware-dependent to the poi
 
 Follow WWW.AHYCONSULTING.COM  for awesome design and growth content.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
 
 <p><a href="https://www.instagram.com/p/CIU_FxrHZQh/" rel="noopener">See this post on Instagram</a></p>
-
-
-
-

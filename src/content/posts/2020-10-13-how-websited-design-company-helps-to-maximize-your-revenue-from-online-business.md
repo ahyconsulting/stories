@@ -43,12 +43,4 @@ An agency with nearly 5-6 years design and development experience can provide th
 
 If you want the prospect to stay on your webpage, you need to provide high quality content, offers, describe your services more and more, and provide details on why they should choose you, what are the extra benefits you will provide to a potential customers. 
 
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

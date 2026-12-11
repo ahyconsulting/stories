@@ -64,7 +64,4 @@ Many companies send their emails at 10am, and you don't want to join the line. A
 
 Send email between 11am to 4pm and keep experimenting with your responses to find the sweet spot which works best for you. Frequency is equally important as Timing. Do not send 3 emails a day. Quality over Quantity should be the motto you must follow. Once a week is enough if your content will bring value to your subscribers. Send them an insider deal, or a weekend offer, which makes them believe they made a good decision by subscribing to your mailing list. 
 
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

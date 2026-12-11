@@ -73,7 +73,4 @@ We did not over-engineer the website, kept things very simple. Designed the work
 Website: https://www.kimmuskitchen.com
 They Sell Organic Ghee at affordable prices
 
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

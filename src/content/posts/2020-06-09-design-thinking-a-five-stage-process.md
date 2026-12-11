@@ -51,16 +51,7 @@ After the ideation, they move to the prototype phase. During this phase the team
 
 Testing the design prototype with group of users matching the persona of target audience validates the designs. This is also coupled with a full fledged usability testing. In usability testing we probe questions on a working prototype to see how easy it is for a user to answer them, example, can you find what kind of services this company offers?
 
-
-
-
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
 
 
 <p><a href="https://www.instagram.com/p/CBKta3NnOrX/" rel="noopener">See this post on Instagram</a></p>
-
-

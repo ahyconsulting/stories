@@ -69,6 +69,4 @@ Stores can respond by sourcing from fair-trade suppliers, switching to recycled 
 
 To keep growing, businesses need to innovate. Review trends and industry data to spot opportunities, then build a culture of experimentation and continuous improvement. A knowledgeable development partner can help you act on what you find.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

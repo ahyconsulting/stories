@@ -73,14 +73,4 @@ A well-designed site should provide users with feedback in response to user inpu
 
 The site should tolerate errors and unusual uses.  Site beta testing should include anticipating a wide variety of erroneous or atypical user behaviors.  While it is probably impossible to predict all possible misuses, the site should handle errors gracefully and, when possible, guide the user.
 
-
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

@@ -68,7 +68,4 @@ Retargeting ads can help boost your abandoned cart recovery by presenting custom
 
 Sometimes when you visit a website, a button pops up asking if you'd like to subscribe to push notifications. If a customer clicks 'allow' then you can remarket to them through push notifications. You can improve your abandoned cart recovery rate by sending personalized push notifications to customers who've abandoned carts. You can even offer special discounts to those customers to encourage them to recover any cart abandonment. You're free to set reminders a few minutes after shopping cart abandonment though ideally reminders should be sent within the first 24 hours. Push notifications may be a double-edged sword, where many customers may not like them, however, some may find them very effective.
 
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

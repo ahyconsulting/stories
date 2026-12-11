@@ -57,11 +57,4 @@ Once you create the website for your business now it is time to let everybody kn
 
 This is one of the most important platforms if you want to be successful in your online business, after creating the online store that goes for social media and creates Facebook and Instagram. Social media will help you build an audience and keep posting on social media and posting all new offers and new arrivals on social media. 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

@@ -65,10 +65,4 @@ There is no point in having a beautiful website with great content if you don't 
 
 Hopefully, this brief overview has helped you clarify some of the important elements you should incorporate into your small business website.  An attractive, articulate website that speaks authentically to the prospect and makes it clear what you'd like them to do will give you an edge over your competitors. 
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-

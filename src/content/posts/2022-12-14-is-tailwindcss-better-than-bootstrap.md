@@ -40,9 +40,4 @@ In terms of which one is better, it really depends on your personal preferences 
 
 This post was first drafted with ChatGPT in December 2022 and reviewed by our team in December 2026. Since then, Bootstrap 5 has removed its jQuery dependency and Tailwind CSS v4 was released in January 2025.
 
-
-
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

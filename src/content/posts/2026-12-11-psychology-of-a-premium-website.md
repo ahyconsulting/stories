@@ -102,5 +102,3 @@ Minimal design can go too far. We've seen beautiful stores hide the price below 
 If you're redesigning, we'd start with three things: one consistent photography style across the catalogue, half the elements on your home page, and every urgency trick removed for a month to see what happens to conversion. Our older post on [showing the human side of your brand](/why-is-it-important-to-show-human-side-of-the-brand/) covers the other half of trust, which is the people behind the product.
 
 Go back to the two wallets. Same leather, same price. The store that felt like a boutique got there by leaving things out.
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

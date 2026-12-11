@@ -86,7 +86,4 @@ Today’s consumer can spot disingenuous marketing shenanigans from a mile. To a
 
 Jumping on band-wagons or trying to capitalise on important causes is never a good look. The best way to avoid these marketing faux-pas is to humanise your brand from the inside out. Take your brand personality from what your business values and the way it already behaves.
 
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

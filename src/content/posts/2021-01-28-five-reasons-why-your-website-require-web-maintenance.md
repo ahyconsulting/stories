@@ -56,15 +56,4 @@ Whether data loss comes from human error or an attack, you should have a recover
 
 Leave everything in the hands of dedicated and professional developers and designers; forget about maintaining the website on your own. Regular, professional maintenance protects your investment from potential threats.
 
-
-
-
-
-
-
-
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

@@ -54,14 +54,4 @@ That being said, however, one plugin that I would recommend to speed up your sit
 
 These are just a few of the ways you can speed up your WordPress website. If you are serious about improving the performance of your site, I highly recommend that you bring in the website development professionals at Ahy Consulting.
 
-
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

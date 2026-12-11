@@ -111,7 +111,4 @@ A graphic design tool that offers a range of templates and tools for creating us
 
 **Update (December 2026):** InVision shut down its services at the end of 2024, so InVision Studio and the InVision App are no longer available. Adobe says Adobe XD is in maintenance mode, with no new features planned. Figma, Sketch and Penpot are common alternatives.
 
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

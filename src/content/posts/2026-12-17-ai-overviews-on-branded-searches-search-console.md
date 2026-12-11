@@ -102,5 +102,3 @@ According to the [help page](https://support.google.com/webmasters/answer/169841
 Most of the work sits in that last step. If Google cites a forum for your returns policy, the forum got there first with a plain answer. Put that answer on your site, in plain words, on a page Google can index. Our [product page checklist for AI search](/how-to-optimise-a-product-page-for-ai-search/) covers the same idea for products.
 
 Then search your brand name again next month and see whose page the paragraph cites.
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

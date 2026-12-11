@@ -57,6 +57,4 @@ Many small things indirectly influence our mood and productivity, and your works
 
 If you feel like you could use a couple more ideas, keep reading more stories on this site.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

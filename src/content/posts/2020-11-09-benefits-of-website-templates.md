@@ -37,16 +37,4 @@ With many web templates costing less than $50 and many custom website designs co
 
 Search engines also influence the choice of web templates. Sites with HTML errors do not perform well in search engines. Particularly in earlier versions of Netscape, forgetting a "table" tag may mean that the entire page will not be displayed. A good web template has been designed and tested in many environments, according to W3C standards, for maximum compatibility. Instead of fighting your way through mistakes, take advantage of competent template designs. 
 
-
-
-
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

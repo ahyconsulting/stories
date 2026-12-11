@@ -99,5 +99,3 @@ We have some skin in this. This site moved from Jekyll to Astro in December 2026
 If plugin security is the worry that brought you here, you can fix most of it on WordPress today. Cut your plugin list to what you use, keep core updated automatically, watch for plugins that change owners, and keep backups you've tested. That gets you most of what EmDash promises, without a migration.
 
 So, is it the end of WordPress? Not this year. EmDash is the first serious attempt to fix WordPress's biggest weakness, and it's worth checking again around its 1.0 release. Until then, put the time into the WordPress site you already have.
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

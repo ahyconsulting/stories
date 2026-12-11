@@ -113,5 +113,3 @@ These are the Project Vend failures. A customer who asks nicely, or a mistake no
 Pick one task from the first list that eats an hour of someone's day. Run it with an agent for two weeks, check every output, and count how many you had to fix. If you've already used AI to [audit your conversion rate](/how-to-use-ai-to-audit-your-stores-conversion-rate/), the same rule applies: the AI finds and drafts, and a person decides.
 
 Claudius handed out discount codes on its own say-so. In your store, an agent's discount should wait for a person to approve it.
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

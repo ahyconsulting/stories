@@ -148,5 +148,3 @@ The skill reads this file on every run and ranks findings by it. On a store, tho
 Then run a full audit on the code you own, once, to get a baseline. After that, use the diff review on every pull request and a full audit before peak season or a major platform upgrade. Check third-party plugins and extensions separately: an update policy, a watch on ownership changes and, on Magento, a scanner built for extensions.
 
 If you've been reading about AI in your store's other work, the same rule from our [conversion audit method](/how-to-use-ai-to-audit-your-stores-conversion-rate/) applies here. Give the AI the real material, ask for findings tied to evidence, and have a person check each claim before anyone acts on it.
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

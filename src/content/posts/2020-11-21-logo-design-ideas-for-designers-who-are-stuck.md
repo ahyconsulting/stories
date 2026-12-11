@@ -46,13 +46,4 @@ Yes, it's that simple. Get a pen and some papers and fill it with free thoughts.
 
 Break. Overwork and overthinking will make your mind run out, and an exhausted mind will no longer present the innovative result. Sure, you may have done great work in the past without much sleep. But just consider how much better you can do in case you give your mind and frame time to recharge. Now you will find that you can now design your logo again. Find the right inspiration to start designing and get creative in what you are doing. Normally, you just need to take a break or look at things differently than you've done in the past, and before you know it, you'll have the best-designed logo possible. 
 
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

@@ -56,13 +56,4 @@ Regardless of whether the creative elements are important to a website, a profes
 
 Many entrepreneurs think hiring a professional web designer is an expensive business.  Sure, it's part of your investment, but you can expect the best value for money.  Ahy Consulting is a first-rate company with highly skilled web designers. A professional web designer helps clients gain an augmented online identity for their business.
 
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

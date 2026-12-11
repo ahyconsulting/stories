@@ -59,7 +59,4 @@ Keep in mind that these are just rough estimates and the actual cost of a projec
 
 You can often reduce costs by hiring a good development agency from India. Just make sure it is easy to communicate with them, evaluate their proof of delivery and speak with one or two of their past / existing clients to gain deeper insights.
 
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

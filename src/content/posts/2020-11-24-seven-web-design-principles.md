@@ -79,15 +79,4 @@ In basic design principles, empty spaces are vitally important elements for orga
 
 Assume that empty spaces were used correctly at a glance. In this case, the user will be able to identify the different blocks of content on our site, learn about those related to each other, and identify the different ones.
 
-
-
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

@@ -72,13 +72,4 @@ Add extra buffer time to account for unpredictable scenarios.
 Figure out the roles and responsibilities required for building your product.
 If you are unable to do certain tasks, look to hiring an agency or freelancer to help execute things, or hire full-time (if you have the means to).
 
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-
-

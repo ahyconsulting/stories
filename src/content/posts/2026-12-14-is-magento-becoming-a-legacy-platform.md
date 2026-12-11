@@ -115,5 +115,3 @@ We'd move off Magento when the running cost of hosting, upgrades and specialist 
 ## A first step for this month
 
 Check the exact version in your admin footer or with your developer, and compare it with Adobe's table. If you're on 2.4.7 or older, you need an upgrade plan before May 2027 whatever you decide later. Then time your homepage and a product page on a phone over 4G. Those two numbers tell you whether you have a platform problem or a build problem, and most of the time they'll point at the build.
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

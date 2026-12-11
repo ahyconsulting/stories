@@ -95,15 +95,4 @@ Use this theory to your advantage when designing or updating a website.  The col
 
 You have your 10 ways to improve your website design. The 10 website design tips listed in this article are the ones I consider to be the most important and are the best ways to improve website design. Start implementing some of these and you will notice a big shift in visitor traffic.  If you need more website design advice, contact Ahy Consulting.
 
-
-
-
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

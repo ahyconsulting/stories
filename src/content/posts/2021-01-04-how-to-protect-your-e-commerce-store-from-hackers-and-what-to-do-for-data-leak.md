@@ -82,7 +82,4 @@ We’re living in the 21st century where everything is getting technical. The fa
 
 If you're able to provide complete security on your e-commerce store, the customer will stay secured and happy when shopping. Therefore, follow the safety measures provided in this article and build a secured e-commerce site with Ahy Consulting.
 
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

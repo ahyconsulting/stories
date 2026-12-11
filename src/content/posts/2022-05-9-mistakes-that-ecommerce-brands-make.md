@@ -83,6 +83,4 @@ A great website with proper SEO still will need time to build an organic footpri
 
 An online business has many facets. Marketing, PR, Tech, Customer Support, Operations, Logistics etc. Having the right partners for these facets so you can focus only on your business and growth is imperative in running a successful e-commerce business. As a business owner if you are focussing on anything apart from your product(s) and customers, then you are making a terrible use of your time. Trying to do everything by yourself is a mistake that can kill your business.
 
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

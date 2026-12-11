@@ -112,5 +112,3 @@ Write down the three things you most want the store to do next year that it can'
 If nothing is left, stay on Advanced and spend the difference on the store. If one item is left and it's worth more to the business than the price gap, upgrade. Our [Shopify vs Magento vs WooCommerce comparison](/shopify-vs-magento-vs-woocommerce-2027/) covers the rarer case where nothing on Shopify fits.
 
 So when the founder from the start of this post says they've passed $1 million, the useful reply is still the developer's question: what do you need Plus to do?
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>

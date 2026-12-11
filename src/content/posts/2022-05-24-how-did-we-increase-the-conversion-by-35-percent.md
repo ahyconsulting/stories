@@ -75,7 +75,4 @@ Conclusion:
 
 The site stability, UX and Customer Journey is way more important than we think. Often always site improvement is not about introduction of new and advanced features, it's about removing the features which are hindering and not adding any significant value.
 
-
-Feel free to reach out to me if you need help with your project, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

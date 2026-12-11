@@ -56,6 +56,4 @@ While your relationship with your client is of a professional nature, acknowledg
 
 Although, the client will tell you what they expect, sometimes they may not share everything because they are uncomfortable explaining it or they forget. That’s why you need to think like the client and realize what it feels like to be them. That can help you better manage expectations because you see more of what they want and why.
 
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!

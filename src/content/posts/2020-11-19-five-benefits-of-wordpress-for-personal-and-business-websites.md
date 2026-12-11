@@ -50,12 +50,4 @@ WordPress offers many elements to allow the creation of a basic website. However
 
 If you want to get a high ranking in the major search engines including Google, then make sure your website is searchable. WordPress sites rank high in the major search engines compared to other sites. The reason is that these sites are updated regularly. You can use a lot of tools and plugins in order to optimize your website for search engines.
 
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
-
-
-
-
-

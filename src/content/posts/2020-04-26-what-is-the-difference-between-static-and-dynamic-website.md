@@ -73,7 +73,4 @@ If you want your online users to login to your website, then you will need a way
 
 Follow a lean and minimal thought process, do not use something which is not necessary for you. You will save a lot of time and money.
 
-
-Feel free to reach out to me if you need help with what is right for you, using <a href="https://experts.ahycommerce.com/book/" target="_blank" rel="noopener">this link.</a>
-
 Cheers!
