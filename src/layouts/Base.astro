@@ -70,7 +70,7 @@ const prod = import.meta.env.PROD;
           if (!a) return;
           var u; try { u = new URL(a.href, location.href); } catch (_) { return; }
           var host = u.hostname.replace(/^www\./, '');
-          var name = /(^|\.)calendly\.com$/.test(host) ? 'book_call_click'
+          var name = (host === 'experts.ahycommerce.com' && u.pathname.indexOf('/book') === 0) || /(^|\.)calendly\.com$/.test(host) ? 'book_call_click'
             : (host === 'ahyconsulting.com' ? 'main_site_click' : null);
           if (name) gtag('event', name, { link_url: u.href, link_text: (a.textContent || '').trim().slice(0, 100), page_path: location.pathname });
         }

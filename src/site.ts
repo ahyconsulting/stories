@@ -18,6 +18,7 @@ export const ORG = {
   logoHeight: 225,
   email: 'info@ahyconsulting.com',
   contactUrl: 'https://www.ahyconsulting.com/contact',
+  bookingUrl: 'https://experts.ahycommerce.com/book/',
   description:
     'Ahy Consulting is a commerce and AI systems partner. It plans, builds and improves the commerce platforms and AI systems businesses run on, across Magento, Shopify, WooCommerce and WordPress.',
   sameAs: [
