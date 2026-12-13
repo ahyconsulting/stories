@@ -68,6 +68,7 @@ def posts():
             "when": f"{et:%-I:%M %p} {etname} / {pub.astimezone(IST):%-I:%M %p} IST",
             "status": "draft (not scheduled)" if draft else ("live" if pub <= now else "scheduled"),
             "url": f"https://stories.ahyconsulting.com/{slug}/",
+            "path": f,
             "questions": (load(f"{QDIR}/{slug}.json") or {}).get("questions", []),
             "answers": load(f"{ADIR}/{slug}.json"),
         })
@@ -94,34 +95,54 @@ def render(items, served):
     e = html.escape
     trs = []
     for p in items:
-        a = p["answers"] or {}
-        st = a.get("status")
-        cell = ""
-        if p["questions"]:
-            prev = a.get("answers", [])
-            qs = "".join(
-                f'<label>{i + 1}. {e(q)}<textarea name="a{i}" rows="4">{e(prev[i] if i < len(prev) else "")}</textarea></label>'
-                for i, q in enumerate(p["questions"]))
-            msg = ""
-            if st == "merged":
-                msg = f'<p class="msg ok">Merged {e(a.get("merged_at", ""))}. {e(a.get("note", ""))}</p>'
-            elif st == "failed":
-                msg = f'<p class="msg bad">Merge failed: {e(a.get("error", ""))} Save again to retry.</p>'
-            elif st in ("pending", "merging"):
-                msg = '<p class="msg">Saved. Merging into the post now; this takes a few minutes. Reload to check.</p>'
-            live = ("This post is live. Saving updates it and redeploys the site."
-                    if p["status"] == "live" else "Saving adds your answers before the post goes live.")
-            cell = (f'<details{" open" if st == "failed" else ""}><summary class="in-{st or "none"}">{INPUT_LABEL[st]}</summary>'
-                    f'<form data-slug="{p["slug"]}"><p class="hint">Two or three rough lines each, in your own words. '
-                    f'Skip any question you like. {live}</p>{qs}{msg}'
-                    f'<button type="submit">Save and merge</button> <span class="saving"></span></form></details>')
+        cell = answer_form(p)
+        # Live posts open the live site; anything not live yet opens the local preview
+        href, tgt = (p["url"], ' target="_blank" rel="noopener"') if p["status"] == "live" else (f'/preview/{p["slug"]}', "")
+        if not served and p["status"] != "live":
+            href = f'http://localhost:{PORT}/preview/{p["slug"]}'
         trs.append(f'<tr class="{p["status"].split()[0]}"><td>{p["day"]}</td><td>{p["when"]}</td>'
                    f'<td><span class="pill">{p["status"]}</span></td>'
-                   f'<td><a href="{p["url"]}" target="_blank" rel="noopener">{e(p["title"])}</a>{cell}</td>'
+                   f'<td><a href="{href}"{tgt}>{e(p["title"])}</a>'
+                   f'{"" if p["status"] == "live" else " <span class=preview-tag>preview</span>"}{cell}</td>'
                    f'<td><code>{p["file"]}</code></td></tr>')
     note = ("" if served else
             '<p class="warn">Opened as a file, so answers can\'t be saved. Open <a href="http://localhost:4390">http://localhost:4390</a> instead.</p>')
-    return f"""<!doctype html><html lang="en"><meta charset="utf-8"><title>Stories publishing calendar</title>
+    return page("Stories publishing calendar", f"""
+<h1>Stories publishing calendar</h1>
+<p>Generated {now:%d %b %Y, %H:%M} UTC. Each post goes live at {PUBLISH_HOUR_UTC}:00 UTC on its date. To move a post, rename its file to the new date.
+Live posts open on the live site. Posts that aren't live yet open a local preview, so you can read them before they go out.
+Open "add your answers" under a post to add your own experience to it.</p>{note}
+<table><thead><tr><th>Date</th><th>Goes live</th><th>Status</th><th>Post</th><th>File</th></tr></thead><tbody>{"".join(trs)}</tbody></table>""")
+
+
+def answer_form(p, open_=False):
+    e = html.escape
+    a = p["answers"] or {}
+    st = a.get("status")
+    cell = ""
+    if p["questions"]:
+        prev = a.get("answers", [])
+        qs = "".join(
+            f'<label>{i + 1}. {e(q)}<textarea name="a{i}" rows="4">{e(prev[i] if i < len(prev) else "")}</textarea></label>'
+            for i, q in enumerate(p["questions"]))
+        msg = ""
+        if st == "merged":
+            msg = f'<p class="msg ok">Merged {e(a.get("merged_at", ""))}. {e(a.get("note", ""))}</p>'
+        elif st == "failed":
+            msg = f'<p class="msg bad">Merge failed: {e(a.get("error", ""))} Save again to retry.</p>'
+        elif st in ("pending", "merging"):
+            msg = '<p class="msg">Saved. Merging into the post now; this takes a few minutes. Reload to check.</p>'
+        live = ("This post is live. Saving updates it and redeploys the site."
+                if p["status"] == "live" else "Saving adds your answers before the post goes live.")
+        cell = (f'<details{" open" if st == "failed" or open_ else ""}><summary class="in-{st or "none"}">{INPUT_LABEL[st]}</summary>'
+                f'<form data-slug="{p["slug"]}"><p class="hint">Two or three rough lines each, in your own words. '
+                f'Skip any question you like. {live}</p>{qs}{msg}'
+                f'<button type="submit">Save and merge</button> <span class="saving"></span></form></details>')
+    return cell
+
+
+def page(title, content):
+    return f"""<!doctype html><html lang="en"><meta charset="utf-8"><title>{html.escape(title)}</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 body{{font:16px/1.5 -apple-system,system-ui,sans-serif;color:#0b0c0c;margin:2rem auto;max-width:76rem;padding:0 1rem}}
@@ -138,11 +159,18 @@ textarea{{display:block;width:100%;box-sizing:border-box;margin-top:.3rem;font:i
 button{{font:inherit;font-weight:600;background:#0f4c81;color:#fff;border:0;padding:.5rem 1rem;cursor:pointer}}
 .hint{{font-size:.9rem}} .msg{{font-size:.9rem;color:#8a5a00}} .ok{{color:#005a30}} .bad{{color:#d4351c}}
 .warn{{background:#fff4d6;padding:.6rem .8rem;color:#0b0c0c}}
+.preview-tag{{font-size:.75rem;font-weight:600;color:#505a5f;border:1px solid #b1b4b6;padding:0 .3rem;margin-left:.3rem;border-radius:3px}}
+.crumb{{margin:0 0 1rem}} .banner{{background:#fff4d6;color:#0b0c0c;padding:.75rem 1rem;max-width:44rem}}
+.post,.answers{{max-width:44rem}} .post h1{{font-size:2rem;line-height:1.2;margin:1.5rem 0 .5rem}}
+.lede{{font-size:1.2rem;color:#0b0c0c}} .post h2{{margin-top:2rem}}
+.prose p,.prose li,.post>p{{color:#0b0c0c;font-size:1.1rem;line-height:1.6}} .prose table{{margin:1rem 0}}
+.prose img{{max-width:100%}} .prose blockquote{{border-left:4px solid #b1b4b6;margin:1rem 0;padding-left:1rem}}
+.box{{background:#f3f2f1;padding:1rem 1.25rem;margin:1rem 0}} .box h2{{margin:0 0 .5rem;font-size:1.2rem}} .box p,.box li{{color:#0b0c0c}}
+.scroll{{overflow-x:auto}} table.cmp{{font-size:.9rem;min-width:40rem}}
+.book{{background:#e7f0f8;border-left:5px solid #0f4c81;padding:1rem 1.25rem;margin-top:2rem}} .book span{{color:#505a5f;font-size:.85rem}}
+.meta{{font-size:.95rem}} .answers{{border-top:3px solid #0f4c81;margin-top:2.5rem;padding-top:1rem}}
 </style>
-<h1>Stories publishing calendar</h1>
-<p>Generated {now:%d %b %Y, %H:%M} UTC. Each post goes live at {PUBLISH_HOUR_UTC}:00 UTC on its date. To move a post, rename its file to the new date.
-Open "add your answers" under a post to add your own experience to it.</p>{note}
-<table><thead><tr><th>Date</th><th>Goes live</th><th>Status</th><th>Post</th><th>File</th></tr></thead><tbody>{"".join(trs)}</tbody></table>
+{content}
 <script>
 document.querySelectorAll('form[data-slug]').forEach(f => f.addEventListener('submit', async ev => {{
   ev.preventDefault();
@@ -158,6 +186,58 @@ document.querySelectorAll('form[data-slug]').forEach(f => f.addEventListener('su
 }}));
 </script>
 </html>"""
+
+
+def node_bin():
+    found = sorted(glob.glob(os.path.expanduser("~/.nvm/versions/node/v24*/bin/node")))
+    return found[-1] if found else "node"
+
+
+def render_preview(p):
+    """Local reading copy of a post that isn't live yet. Same text as the site, simpler layout."""
+    e = html.escape
+    try:
+        out = subprocess.run([node_bin(), "scripts/preview-post.mjs", p["path"]], capture_output=True, text=True, timeout=30)
+        doc = json.loads(out.stdout)
+    except Exception:
+        return page("Preview failed", f'<p><a href="/">Back to the calendar</a></p><h1>Preview failed</h1>'
+                    f'<pre>{e((locals().get("out") and out.stderr) or "Could not run scripts/preview-post.mjs")[-2000:]}</pre>')
+    d = doc["data"]
+    parts = [f'<p class="crumb"><a href="/">&larr; Back to the calendar</a></p>',
+             f'<p class="banner">Local preview, not live. <b>{e(p["status"])}</b>, goes live {e(p["day"])} at {e(p["when"])}. '
+             f'Reading the file <code>{e(p["file"])}</code> as it is now. Your answers form is at the end.</p>',
+             f'<article class="post"><h1>{e(d.get("title", p["title"]))}</h1>']
+    if d.get("description"):
+        parts.append(f'<p class="lede">{e(d["description"])}</p>')
+    if d.get("summary") or d.get("key_points"):
+        kp = "".join(f"<li>{e(k)}</li>" for k in d.get("key_points") or [])
+        parts.append('<section class="box"><h2>Summary</h2>' + (f'<p>{e(d["summary"])}</p>' if d.get("summary") else "")
+                     + (f"<h3>Key points</h3><ul>{kp}</ul>" if kp else "") + "</section>")
+    parts.append(f'<div class="prose">{doc["html"]}</div>')
+    if d.get("methodology"):
+        parts.append(f'<h2>How we measured</h2><p>{e(d["methodology"])}</p>')
+    c = d.get("comparison")
+    if c:
+        crit = c.get("criteria", [])
+        head = "".join(f"<th>{e(x)}</th>" for x in crit)
+        rows = "".join(f'<tr><th>{e(o.get("name", ""))}{" (us)" if o.get("ours") else ""}</th>'
+                       + "".join(f"<td>{e(str(v))}</td>" for v in o.get("values", [])) + "</tr>"
+                       for o in c.get("options", []))
+        parts.append(f'<h2>{e(c.get("title", "Comparison"))}</h2>' + (f'<p>{e(c["answer"])}</p>' if c.get("answer") else "")
+                     + f'<div class="scroll"><table class="cmp"><thead><tr><th></th>{head}</tr></thead><tbody>{rows}</tbody></table></div>')
+    if d.get("faq"):
+        parts.append("<h2>Frequently asked questions</h2>" + "".join(
+            f'<h3>{e(x.get("q", ""))}</h3><p>{e(x.get("a", ""))}</p>' for x in d["faq"]))
+    parts.append('<p class="book">Feel free to reach out to me if you need help with your project, using this link. '
+                 '<span>(The live post shows this as the booking box.)</span></p>')
+    if d.get("share_caption"):
+        parts.append(f'<p class="meta"><b>Share caption:</b> {e(d["share_caption"])}</p>')
+    parts.append("</article>")
+    parts.append('<section class="answers"><h2>Your thoughts on this post</h2>' + (
+        answer_form(p, open_=True) if p["questions"] else
+        f'<p>No questions were written for this post, so there is no answers form. '
+        f'To change it, tell Claude what to add or edit in <code>{e(p["file"])}</code>.</p>') + "</section>")
+    return page(f'Preview: {d.get("title", p["title"])}', "".join(parts))
 
 
 def write_all():
@@ -180,7 +260,19 @@ class Handler(BaseHTTPRequestHandler):
         self.wfile.write(data)
 
     def do_GET(self):
-        if self.path.split("?")[0] not in ("/", "/index.html"):
+        path = self.path.split("?")[0]
+        m = re.match(r"^/preview/([a-z0-9-]+)/?$", path)
+        if m:
+            p = next((x for x in posts() if x["slug"] == m[1]), None)
+            if not p:
+                return self._send(404, "No post with that slug", "text/plain")
+            if p["status"] == "live":  # live posts always go to the live site
+                self.send_response(302)
+                self.send_header("Location", p["url"])
+                self.end_headers()
+                return
+            return self._send(200, render_preview(p))
+        if path not in ("/", "/index.html"):
             return self._send(404, "Not found", "text/plain")
         self._send(200, render(posts(), served=True))
 
