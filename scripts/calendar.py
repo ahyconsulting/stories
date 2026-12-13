@@ -93,18 +93,28 @@ def write_md(items):
 def render(items, served):
     now = datetime.now(timezone.utc)
     e = html.escape
-    trs = []
-    for p in items:
+    def row(p):
         cell = answer_form(p)
         # Live posts open the live site; anything not live yet opens the local preview
         href, tgt = (p["url"], ' target="_blank" rel="noopener"') if p["status"] == "live" else (f'/preview/{p["slug"]}', "")
         if not served and p["status"] != "live":
             href = f'http://localhost:{PORT}/preview/{p["slug"]}'
-        trs.append(f'<tr class="{p["status"].split()[0]}"><td>{p["day"]}</td><td>{p["when"]}</td>'
-                   f'<td><span class="pill">{p["status"]}</span></td>'
-                   f'<td><a href="{href}"{tgt}>{e(p["title"])}</a>'
-                   f'{"" if p["status"] == "live" else " <span class=preview-tag>preview</span>"}{cell}</td>'
-                   f'<td><code>{p["file"]}</code></td></tr>')
+        return (f'<tr class="{p["status"].split()[0]}"><td>{p["day"]}</td><td>{p["when"]}</td>'
+                f'<td><span class="pill">{p["status"]}</span></td>'
+                f'<td><a href="{href}"{tgt}>{e(p["title"])}</a>'
+                f'{"" if p["status"] == "live" else " <span class=preview-tag>preview</span>"}{cell}</td>'
+                f'<td><code>{p["file"]}</code></td></tr>')
+
+    # Upcoming first, next to go live at the top; published below, newest first
+    upcoming = sorted((p for p in items if p["status"] != "live"), key=lambda p: (p["day"], p["when"]))
+    published = sorted((p for p in items if p["status"] == "live"), key=lambda p: p["day"], reverse=True)
+    head = '<table><thead><tr><th>Date</th><th>Goes live</th><th>Status</th><th>Post</th><th>File</th></tr></thead><tbody>'
+    def table(rows, empty):
+        return head + "".join(map(row, rows)) + "</tbody></table>" if rows else f'<p>{empty}</p>'
+    sections = (f'<h2 id="upcoming">Upcoming ({len(upcoming)})</h2>'
+                + table(upcoming, "Nothing scheduled. The weekly run adds next week's posts.")
+                + f'<h2 id="published">Published ({len(published)})</h2>'
+                + table(published, "Nothing published yet."))
     note = ("" if served else
             '<p class="warn">Opened as a file, so answers can\'t be saved. Open <a href="http://localhost:4390">http://localhost:4390</a> instead.</p>')
     return page("Stories publishing calendar", f"""
@@ -112,7 +122,7 @@ def render(items, served):
 <p>Generated {now:%d %b %Y, %H:%M} UTC. Each post goes live at {PUBLISH_HOUR_UTC}:00 UTC on its date. To move a post, rename its file to the new date.
 Live posts open on the live site. Posts that aren't live yet open a local preview, so you can read them before they go out.
 Open "add your answers" under a post to add your own experience to it.</p>{note}
-<table><thead><tr><th>Date</th><th>Goes live</th><th>Status</th><th>Post</th><th>File</th></tr></thead><tbody>{"".join(trs)}</tbody></table>""")
+{sections}""")
 
 
 def answer_form(p, open_=False):
@@ -146,7 +156,7 @@ def page(title, content):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 body{{font:16px/1.5 -apple-system,system-ui,sans-serif;color:#0b0c0c;margin:2rem auto;max-width:76rem;padding:0 1rem}}
-h1{{margin:0 0 .25rem}} p{{color:#505a5f;margin:.25rem 0 1rem}}
+h1{{margin:0 0 .25rem}} h2#upcoming,h2#published{{margin:2rem 0 .5rem}} p{{color:#505a5f;margin:.25rem 0 1rem}}
 table{{border-collapse:collapse;width:100%}} th,td{{text-align:left;padding:.6rem .75rem;border-bottom:1px solid #b1b4b6;vertical-align:top}}
 th{{font-size:.9rem;color:#505a5f}} td:first-child{{white-space:nowrap;font-weight:600}} td:nth-child(2){{white-space:nowrap}}
 a{{color:#0f4c81}} code{{font-size:.8rem;color:#505a5f}}
