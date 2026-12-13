@@ -94,11 +94,13 @@ So Adobe is still investing, but in a SaaS model. That's good news if you're an 
 
 ## Why stores feel legacy
 
-The Magento stores that feel old tend to share a few traits. The frontend is still Luma, the default theme, built on older JavaScript and heavy on the browser. Upgrades were skipped because each one broke a custom module. Extensions were added for every request and never removed.
+The Magento stores that feel old tend to share a few traits. The frontend is still Luma, the default theme, built on older JavaScript and heavy on the browser. Upgrades were skipped because each one broke a custom module.
 
-None of that is fixed by moving to another platform. You carry the same habits to Shopify, just with apps in place of extensions.
+We've worked on many Magento stores, and when stores feel legacy, it's usually because of the outdated plugins and custom work that was done without considering the core platform's way of doing things. This usually happens when an inexperienced team is given charge of Magento with a lot of customizations. The best time to take out that legacy code is during an upgrade. An upgrade reveals all the loopholes. If an agency is delaying the upgrade, it most likely is due to their own code being the bottleneck.
 
 The frontend is the cheapest part to fix now. [Hyva's theme for Magento](https://www.hyva.io/hyva-theme-license.html) is "now entirely Open Source and Free", according to Hyva's license page. Hyva Checkout and the Hyva Commerce bundle are still paid. When the theme needed a paid license, that fee was one more line in the business case. It's gone now.
+
+Luma was great, 10 years ago. But over time the tech that used to be great became a bottleneck, especially when better tech was available. Hyva filled this gap. And the changes brought immediate changes in speed. We on average observed speed improvements anywhere between 30% and 200%. Speed is not the only advantage Hyva brings, the real benefit is flexibility.
 
 ## When to stay, modernise or leave
 
@@ -111,6 +113,8 @@ We'd stay on Magento and modernise when:
 We'd look at Adobe's SaaS version when you already pay for Adobe Commerce, your custom code is modest, and you want someone else to own upgrades.
 
 We'd move off Magento when the running cost of hosting, upgrades and specialist developers is larger than the value the flexibility gives you, and your needs fit a hosted platform. Our [Shopify vs Magento vs WooCommerce comparison](/shopify-vs-magento-vs-woocommerce-2027/) goes through those trade-offs.
+
+Clients ask me whether to leave Magento. I get this a lot. And usually it's whether to move to Shopify. Shopify has a great marketing team, which usually entices merchants who think Magento is a lot. And running an enterprise eCommerce is a lot. Shopify doesn't solve that problem, it just shifts the customizations from Magento over to custom apps in Shopify. Businesses like these don't get much out of the migration. In the end they lose the freedom. So the idea of migration is soothing, and I've seen many agencies in the industry feeding off of this idea, because it's easy to sell.
 
 ## A first step for this month
 
