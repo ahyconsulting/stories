@@ -10,6 +10,7 @@ key_points:
   - "OpenAI: sites that block OAI-SearchBot are not shown in ChatGPT search answers."
   - "Shopify and Etsy catalogues are already connected to ChatGPT shopping; other merchants can apply to share a feed."
   - "Specific product facts on the page beat clever copy. AI answers match questions to facts."
+  - "In our audits, three of four stores returned a 403 error to Perplexity's crawler, and two blocked ChatGPT's search crawler, through firewall settings, not robots.txt. Nobody had decided that."
 faq:
   - q: "Do I need special schema or an llms.txt file to appear in Google's AI Overviews?"
     a: "No. Google's guidance says you don't need new machine-readable files, AI text files or special schema.org markup. A page has to be indexed and eligible to show with a snippet. Google still recommends structured data as part of normal SEO."
@@ -88,7 +89,7 @@ On the [ChatGPT merchants page](https://chatgpt.com/merchants), OpenAI says Shop
 
 ## The checklist
 
-1. Open your robots.txt. Make sure it doesn't block OAI-SearchBot or Googlebot. Security plugins and CDN bot settings sometimes block them without anyone deciding to.
+1. Open your robots.txt and your firewall or CDN bot settings. Make sure neither blocks OAI-SearchBot or Googlebot.
 2. Fix every error and warning in Google Merchant Center. Titles, GTINs, price, stock, shipping and returns all need to be filled in and accurate.
 3. If you're not on Shopify or Etsy and you sell to US shoppers, apply to share a feed with OpenAI.
 4. Put price, stock status and the key specifications in the page's HTML. If they only appear after JavaScript runs, check with your developer that a crawler can see them.
@@ -96,10 +97,20 @@ On the [ChatGPT merchants page](https://chatgpt.com/merchants), OpenAI says Shop
 6. Answer the real questions on the page: delivery time, returns, compatibility, sizing. An honest FAQ on a product page is content AI answers can quote.
 7. Keep product structured data in place and matching the visible page. A schema price that disagrees with the page price is worse than none.
 
+## What I find missing on product pages
+
+Shipping and returns data, without exception. The four stores we sampled had Product schema with prices, and none said in structured data what delivery costs or what the return policy is. Those are exactly the details an AI answer needs when someone asks "where can I buy X with free returns". After that, from the audits done by the Ahy team: missing GTINs on two of the four stores, no review data on three, and one store whose product schema had no brand, no price on most pages and a 20-character description.
+
+Second issue, and less visible: three of the four stores return a 403 error to Perplexity's crawler, and two block ChatGPT's search crawler, through firewall settings, not robots.txt. Nobody had decided that. It was the default. These audits were all done in the past 2 weeks.
+
 None of this is new. It's what good product pages needed for Google Shopping five years ago. The difference is that AI answers punish thin pages harder, because they only show three products where a results page showed forty. Our older guide on [ecommerce SEO](/how-to-improve-seo-for-ecommerce-website/) covers the foundations underneath.
+
+Some pushback I receive is on SEO investment. Many felt SEO is dead. Even many today feel SEO won't work. And the brands who consistently invested in SEO for all these years had a very smooth segue into AEO benefits and progression. All the blogs, attribution from other blogs, cross links and backlinks, publications with stats and comparisons clearly benefitted those who invested and trusted the process. Business owners expecting immediate returns on every effort, who shut down good SEO work when they didn't find results in 3 months, now have to restart all over again.
 
 ## How to tell if it's working
 
 Since [1 December 2026](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights), Google Search Console's generative AI performance report shows impressions, clicks and click-through rate from AI Overviews and AI Mode, by page. Pick ten product pages, fix them using the checklist, and compare those pages in the report against ten you left alone after six to eight weeks.
+
+I've checked client stores in two ways: which visits AI tools actually send, and whether the pages they send people to are readable by AI crawlers. Over 90 days, on four online stores, AI visits are still small: 0.05% to 0.3% of sessions for three of them, and 3.5% for a UK laptop retailer. But they convert better. On that laptop store, ChatGPT visitors bought at 4.8%, against 1.8% across the site, and they landed on specific model pages, not the home page. On a US lighting store, AI visits converted at 2.2% against 0.8%. I would still treat it as a signal, not a result. One surprise on an outdoor brand: most ChatGPT visits went to its creator affiliate page, not to products. AI knew the brand but wasn't sending buyers. I keep saying, a lot of effort is experimental.
 
 Then go back to the blender. Your product page should state the decibel level, the price and that it fits a small kitchen in words a machine can match to the question.
