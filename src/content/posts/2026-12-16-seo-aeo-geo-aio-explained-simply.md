@@ -10,7 +10,7 @@ key_points:
   - "Google says no special files or schema are needed for its AI features. A page has to be indexed and eligible to show with a snippet, which is SEO."
   - "The research paper that named GEO (2023, accepted to KDD 2024) reported that changes to content could raise visibility in AI answers by up to 40% in its tests."
   - "In our own audits, three of four stores blocked Perplexity's crawler by accident through firewall settings. That one fix matters for GEO and costs nothing."
-  - "Treat the four as one checklist, not four projects or four agencies."
+  - "Treat the four as one checklist, not four projects or four agencies. Apart from the basics, GEO, AEO and AIO work is mostly experimental, because the premise it's built on keeps changing."
 faq:
   - q: "What is the difference between SEO and GEO?"
     a: "SEO (search engine optimisation) is about ranking in a search engine's list of results. GEO (generative engine optimisation) is about being named or cited when an AI tool such as ChatGPT, Perplexity or Gemini writes an answer. Both depend on pages that can be crawled and that state clear, specific facts. GEO adds letting AI crawlers in and being mentioned on other sites the AI reads."
@@ -72,7 +72,7 @@ comparison:
       url: "https://developers.openai.com/api/docs/bots"
   checked: 2026-12-15
 ---
-A café owner in Pune wants a commercial coffee grinder that won't overheat during the morning rush. She asks the question four times without realising it.
+A café owner in Austin wants a commercial coffee grinder that won't overheat during the morning rush. She asks the question four times without realising it.
 
 She types it into Google and gets a list of links. She asks her phone, and it reads one answer aloud. She asks ChatGPT, and it writes a paragraph naming three brands. She searches Google again the next day, and this time an AI-written summary sits above the links.
 
@@ -103,9 +103,11 @@ The work is mostly about how a page is written. Put the question as a heading. A
 
 GEO is the newest term. It comes from a [2023 research paper, "GEO: Generative Engine Optimization"](https://arxiv.org/abs/2311.09735) by Pranjal Aggarwal and five co-authors, accepted to KDD 2024. In their tests, changes to how content was written could boost a source's visibility in AI-generated answers by up to 40%. That was a research benchmark, not a guarantee for your site.
 
-GEO covers three things SEO doesn't stress as much. First, the AI tool's crawler has to be allowed in. [OpenAI says](https://developers.openai.com/api/docs/bots) sites that block OAI-SearchBot won't appear in ChatGPT's search answers. Second, AI tools read about you on other sites, such as reviews, marketplaces and forums, and repeat what they find. Third, specific facts get repeated. A page that says "grinds 1 kg in under 4 minutes, 2-year warranty, ₹38,000" gives an AI something to quote. "Premium performance for busy cafés" doesn't.
+GEO covers three things SEO doesn't stress as much. First, the AI tool's crawler has to be allowed in. [OpenAI says](https://developers.openai.com/api/docs/bots) sites that block OAI-SearchBot won't appear in ChatGPT's search answers. Second, AI tools read about you on other sites, such as reviews, marketplaces and forums, and repeat what they find. Third, specific facts get repeated. A page that says "grinds 2 lb in under 3 minutes, 2-year warranty, $1,450" gives an AI something to quote. "Premium performance for busy cafés" doesn't.
 
 The first point is where we see the most needless losses. When we audited four online stores this month, three returned an error to Perplexity's crawler and two blocked ChatGPT's search crawler. It came from firewall settings, not a decision anyone made. We wrote up those audits in our [product page checklist for AI search](/how-to-optimise-a-product-page-for-ai-search/).
+
+When I've seen a client's business left out of an AI answer, it was mostly because bots are blocked and pages are not crawl friendly. But past SEO efforts would still overcome these challenges, because citations work irrespective of crawling. If they've been referred to in other blog posts or data sources, AI would pick them up.
 
 ## AIO: appearing in Google's own AI answers
 
@@ -121,7 +123,9 @@ Put the four side by side and most of the work is the same. A page that a crawle
 
 The differences are small and practical. AEO adds how you format answers. GEO adds AI crawler access and your reputation on other sites. AIO adds almost nothing beyond good SEO and snippet eligibility, by Google's own account.
 
-That's why we'd be wary of anyone selling GEO or AIO as a separate project with its own budget. Four names don't mean four jobs.
+When clients ask me about this, people usually say "AI ready" and "AI citation ready". People mostly use AEO, GEO and AIO interchangeably, and it's alright, to an extent where the separation is not needed from a strategic direction standpoint.
+
+Many are pitching separate GEO, AEO or AIO packages. I always say the playground and premise on which the GEO, AEO or AIO strategy is built keeps changing, so apart from the basics, the effort in this direction is mostly experimental. If someone claims they've figured it all, they probably don't know any better.
 
 ## Why a business should cover all four
 
@@ -144,4 +148,4 @@ Run this on your five most important pages, starting with the one that makes you
 7. What do review sites, marketplaces and forums say about you? Fix what's wrong at the source.
 8. Once a month, open Search Console's generative AI report and see which pages AI answers show, and which get clicked.
 
-Go back to the café owner and her grinder. If your product page says "1 kg in under 4 minutes, 2-year warranty, ₹38,000" in its first lines, and the crawlers can reach it, she finds you on all four screens. You only had to write it once.
+Go back to the café owner and her grinder. If your product page says "2 lb in under 3 minutes, 2-year warranty, $1,450" in its first lines, and the crawlers can reach it, she finds you on all four screens. You only had to write it once.
