@@ -40,12 +40,13 @@ while :; do
     post=$(ls src/content/posts/*-"$slug".md 2>/dev/null | head -1)
     echo "=== $(date -u) merging answers into $slug"
     if [ -z "$post" ]; then status "$slug" failed "error=No post file for this slug."; continue; fi
-    if [ -n "$(git status --porcelain -- src scripts package.json)" ]; then
+    if [ -n "$(git status --porcelain --untracked-files=no -- src scripts package.json)" ]; then
       status "$slug" failed "error=The repo has uncommitted changes in src or scripts, so nothing was merged."; notify "Merge skipped: uncommitted changes"; continue
     fi
     git fetch -q origin master && git merge -q --ff-only origin/master || {
       status "$slug" failed "error=Could not update from GitHub."; notify "Merge failed: could not update from GitHub"; continue; }
     status "$slug" merging
+    BEFORE=$(git status --porcelain --untracked-files=all -- . ':!_editorial' ":!$post")
     rm -f "_editorial/answers/$slug.note.txt"
     claude -p "$(cat .claude/commands/merge-answers.md)
 
@@ -57,9 +58,11 @@ Write your one-line note to: _editorial/answers/$slug.note.txt" \
       --disallowedTools "Bash(git:*)" || echo "claude exited non-zero; checking what it changed"
 
     CHANGED=$(git status --porcelain -- "$post")
-    OTHER=$(git status --porcelain -- . ':!_editorial' ":!$post")
+    AFTER=$(git status --porcelain --untracked-files=all -- . ':!_editorial' ":!$post")
+    OTHER=$(comm -13 <(printf '%s\n' "$BEFORE" | sort) <(printf '%s\n' "$AFTER" | sort) | sed '/^$/d')
     if [ -n "$OTHER" ]; then
-      git checkout -q -- src scripts 2>/dev/null; git clean -qfd src 2>/dev/null
+      git checkout -q -- src scripts 2>/dev/null
+      printf '%s\n' "$OTHER" | sed -n 's/^?? //p' | while read -r f; do rm -rf -- "$f"; done
       status "$slug" failed "error=The merge changed files other than the post, so it was undone."; notify "Merge undone for $slug"; continue
     fi
     if [ -z "$CHANGED" ]; then status "$slug" failed "error=The post was not changed."; continue; fi
