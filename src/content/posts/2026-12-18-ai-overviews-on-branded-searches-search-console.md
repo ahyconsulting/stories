@@ -91,6 +91,8 @@ Google launched a generative AI performance report in Search Console in [June 20
 
 According to the [help page](https://support.google.com/webmasters/answer/16984139), the report covers AI Overviews and AI Mode together, broken down by page, country, date and device. There's no query dimension. Google's post says it "can't expose individual queries while meeting our strict privacy standards". It doesn't include the Gemini app or Search Labs experiments.
 
+I've looked at it for clients, in Search Console under Performance. AI Performance gives insights on content strategy and SEO direction. As part of Ahy Consulting's growth suggestions and task prioritization, we constantly look at Analytics, Clarity and Search Console with insights to make any adjustments and improvements on the web application.
+
 ## How to check your store
 
 1. Open Search Console, then the generative AI performance report. Sort pages by impressions.
@@ -100,5 +102,11 @@ According to the [help page](https://support.google.com/webmasters/answer/169841
 5. Where it cites someone else, check whether your own site answers that question clearly on a crawlable page. A PDF or a line in the footer is easy for Google to pass over.
 
 Most of the work sits in that last step. If Google cites a forum for your returns policy, the forum got there first with a plain answer. Put that answer on your site, in plain words, on a page Google can index. Our [product page checklist for AI search](/how-to-optimise-a-product-page-for-ai-search/) covers the same idea for products.
+
+## What I tell clients
+
+If a store owner sees brand clicks dropping but sales holding steady, I would ask them to be patient, and trust in the strategic direction of good content and AEO efforts. AI Overview is new and evolving. I expect it to keep changing its algorithm and sources for a good 2-3 years. Until then it's a rocky road. But a good direction will make it all worthwhile.
+
+When a client says their Google traffic has fallen, the first thing I check is recent commits, any changes, tracking pixel, analytics and logs. Check with teams to find a probable cause, and preparedness for immediate action. We don't take traffic falling lightly. Even with a high possibility of a false alarm, the incident receives our attention.
 
 Then search your brand name again next month and see whose page the paragraph cites.
