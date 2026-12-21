@@ -16,7 +16,10 @@ interface Props {
   modified?: Date;
 }
 const { title, description, image, shareImage, type = 'website', noindex = false, graph = [], published, modified } = Astro.props;
-const canonical = new URL(Astro.url.pathname, SITE.url).href;
+// Pages build as about.html etc., but the site and sitemap link to /about, so the canonical drops .html
+const canonicalPath = Astro.url.pathname === '/404.html' ? Astro.url.pathname
+  : Astro.url.pathname.replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, '');
+const canonical = new URL(canonicalPath, SITE.url).href;
 const fullTitle = title === SITE.title ? title : `${title} | ${SITE.shortTitle}`;
 const ogImage = new URL(shareImage ?? image ?? '/assets/images/ahyblacklogo.png', SITE.url).href;
 const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': [...baseGraph(), ...graph] }).replace(/</g, '\\u003c');
